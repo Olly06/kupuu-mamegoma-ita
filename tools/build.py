@@ -15,6 +15,7 @@ import ndspy.rom
 
 from tools.patch_font import patch_nftr
 from tools.patch_font3d import patch_font3d
+from tools.patch_gfx import GFX_PATCHERS
 from tools.db_tool import rebuild_db
 from tools.arm9_tool import patch_arm9_strings, patch_dialogue_spacing
 
@@ -77,6 +78,13 @@ def main() -> None:
         rom.files[f3d_id] = f3d_patched
         print(f"[font] font3d.cat: {len(f3d_orig)} -> {len(f3d_patched)} bytes")
 
+        for cat_name, fn in GFX_PATCHERS.items():
+            cid = rom.filenames.idOf(cat_name)
+            orig_cat = rom.files[cid]
+            patched_cat = fn(orig_cat)
+            rom.files[cid] = patched_cat
+            print(f"[gfx]  {cat_name}: {len(orig_cat)} -> {len(patched_cat)} bytes")
+
     # 2. Patch sasaki.db & event.db
     for db_name, json_name in [("sasaki.db", "sasaki.json"), ("event.db", "event.json")]:
         tr = _load_db_translations(TRANS_DIR / json_name)
@@ -92,7 +100,7 @@ def main() -> None:
     # 3. Patch arm9.bin (dialogue spacing + strings)
     if not args.no_font:
         rom.arm9 = patch_dialogue_spacing(rom.arm9)
-        print("[arm9] dialogue-box spacing patched (12px -> 8px, cols x1.5)")
+        print("[arm9] dialogue-box spacing (8px, cols x1.5), nameplate, and ABC default keyboard patched")
     arm9_tr = _load_arm9_translations(TRANS_DIR / "arm9.json")
     if arm9_tr:
         rom.arm9 = patch_arm9_strings(rom.arm9, arm9_tr, rom.arm9RamAddress)

@@ -119,6 +119,47 @@ def patch_dialogue_spacing(arm9: bytes) -> bytes:
     out[0x0DF998 + 3] = 4
     out[0x0DF998 + 5] = 5
 
+    # Default keyboard tab to ABC (tab 2) in Keyboard::Init (0x086A50: mov r4, r2 -> mov r4, #2)
+    assert struct.unpack_from("<I", out, 0x086A50)[0] == 0xE1A04002
+    struct.pack_into("<I", out, 0x086A50, 0xE3A04002)  # mov r4, #2
+
+    # Patch the 26 unreferenced/indirectly-referenced JP strings in ARM9 string pool in-place
+    # (every Italian string fits strictly inside its original Shift-JIS slot)
+    inplace_extras: dict[int, tuple[int, str]] = {
+        0x0CA607: (5, "Yui"),
+        0x0CA6AD: (7, "Marie"),
+        0x0CA755: (7, "Akane"),
+        0x0CA7F6: (7, "Kota"),
+        0x0CA82E: (7, "Hikaru"),
+        0x0CA87B: (7, "Sasaki"),
+        0x0CCC3B: (52, "Una casetta dove il Mamegoma\npuò entrare!"),
+        0x0CCF3C: (59, "Un bel libro illustrato.\nIl Mamegoma ci gioca sopra."),
+        0x0CD0DB: (61, "Un comodo divanetto.\nIl Mamegoma ci si rilassa."),
+        0x0CD20F: (63, "Una paperella decorativa.\nIl Mamegoma ci sale sopra!"),
+        0x0CD24E: (63, "Una simpatica altalena.\nIl Mamegoma ci gioca sopra!"),
+        0x0CD30B: (65, "Un bel diario.\nIl Mamegoma ci gioca sopra!"),
+        0x0CD34C: (65, "Un grosso dizionario.\nIl Mamegoma ci gioca sopra!"),
+        0x0CD559: (67, "Un vaso di quadrifogli.\nIl Mamegoma ci si appoggia."),
+        0x0CD59C: (67, "Una tazza carina.\nIl Mamegoma ci entra dentro!"),
+        0x0CD5DF: (67, "Un libro di ricette.\nIl Mamegoma ci gioca sopra!"),
+        0x0CD72E: (69, "Un vaso di fiori rosa.\nIl Mamegoma ci si appoggia."),
+        0x0CD773: (69, "Un vaso di fiori gialli.\nIl Mamegoma ci si appoggia."),
+        0x0CD7B8: (69, "Una tazzina elegante.\nIl Mamegoma ci entra dentro!"),
+        0x0CD917: (71, "Un vaso di fiori arancio.\nIl Mamegoma ci si appoggia."),
+        0x0CDA39: (73, "Una macchinina giocattolo.\nIl Mamegoma ci sale sopra!"),
+        0x0CDBF9: (77, "Un bel lettino bianco.\nIl Mamegoma ci dorme beato."),
+        0x0CDD33: (79, "Un bel lettino rosa.\nIl Mamegoma ci dorme beato."),
+        0x0CDD82: (79, "Un bel lettino blu.\nIl Mamegoma ci dorme beato."),
+        0x0CDDD1: (79, "Un bel lettino giallo.\nIl Mamegoma ci dorme beato."),
+        0x0CDE20: (79, "Uno scivolo a elefantino.\nIl Mamegoma ci scivola giù!"),
+    }
+    for foff, (slot_len, text) in inplace_extras.items():
+        enc = encode_game_text(text) + b"\x00"
+        assert len(enc) <= slot_len, f"Extra ARM9 0x{foff:06X}: {len(enc)} > {slot_len}"
+        out[foff : foff + len(enc)] = enc
+        if len(enc) < slot_len:
+            out[foff + len(enc) : foff + slot_len] = b"\x00" * (slot_len - len(enc))
+
     return bytes(out)
 
 
