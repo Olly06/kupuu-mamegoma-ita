@@ -753,7 +753,7 @@ def patch_album_cat(raw: bytes) -> bytes:
         subs[3], subs[4], subs[5],
         [
             ((76, 2, 180, 25),    orange_polka, "ALBUM",          white,   sky_txt,    2),
-            ((114, 30, 174, 44),  orange_bar,   "/ 7 Pag.",       white,   orange_txt, 1),
+            ((114, 33, 174, 45),  orange_bar,   "/ 7 Pag.",       white,   orange_txt, 1),
             ((48, 342, 208, 368), yellow_sun,   "Foto scattata!", sky_txt, orange_txt, 1),
         ],
     )
