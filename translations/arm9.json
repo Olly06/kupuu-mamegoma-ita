@@ -4023,7 +4023,7 @@
     "id": "0x0CCFED",
     "ptrs": 1,
     "jp": "あ！\nすこしだけ　おぼえたみたい。\nもっと　きかせてみてね。",
-    "it": "Oh! Sembra averne\nimparato un po'.\nFaglielo riascoltare!"
+    "it": "Oh!\nNe sa un po'!\nRiascoltiamolo!"
   },
   {
     "id": "0x0CD028",
@@ -4143,7 +4143,7 @@
     "id": "0x0CD6EB",
     "ptrs": 1,
     "jp": "やったぁ！\nこの曲を　おぼえたよ。\nつぎから　うたえるようになるよ。",
-    "it": "Evviva! Ha imparato\nil brano!\nOra potrà cantarlo!"
+    "it": "Evviva!\nBrano imparato!\nOra lo canterà!"
   },
   {
     "id": "0x0CD7FD",
@@ -4251,7 +4251,7 @@
     "id": "0x0CDF10",
     "ptrs": 1,
     "jp": "おぼえた曲を\nまめゴマが　うたうよ。\n\nさいごまで　うたうと\nごきげんが　あがるよ。",
-    "it": "Il Mamegoma canta\ni brani imparati.\n\nSe canta fino in fondo,\nl'umore salirà!"
+    "it": "Il Mamegoma\ncanta i brani\nimparati!\n\nSe finisce,\nsale l'umore!"
   },
   {
     "id": "0x0CDF61",
@@ -4365,7 +4365,7 @@
     "id": "0x0CE542",
     "ptrs": 1,
     "jp": "まめゴマに曲を　きかせるよ。\n\nなんども曲を　きかせると\nまめゴマが　うたをおぼえるよ。",
-    "it": "Fai ascoltare un brano\nal Mamegoma.\n\nAscoltandolo più volte,\nlo imparerà a memoria!"
+    "it": "Fai ascoltare\nun brano al tuo\nMamegoma!\n\nPiù lo ascolta,\npiù lo impara!"
   },
   {
     "id": "0x0CE598",
@@ -4497,7 +4497,7 @@
     "id": "0x0CED2D",
     "ptrs": 1,
     "jp": "ろくおんじかんが　０になると\nろくおんが　おわります。\nストップを　タッチすると\nろくおんが　とまるよ。",
-    "it": "La registrazione finisce\na tempo 0.\nTocca Stop per fermarla\nquando vuoi."
+    "it": "A 0 secondi la\nregistrazione\nfinisce.\nPremi Stop per\nfermarti prima."
   },
   {
     "id": "0x0CED93",
@@ -4509,7 +4509,7 @@
     "id": "0x0CEDF9",
     "ptrs": 1,
     "jp": "曲の　なまえを　つけてね。\n８もじまで　いれられるよ。\nなまえをつけると　つくった曲に\nとうろくされるよ。",
-    "it": "Dai un titolo al brano\n(max 8 caratteri).\nVerrà salvato tra i\ntuoi brani creati."
+    "it": "Dai un nome al\nbrano (max 8\ncaratteri) per\nsalvarlo tra\ni tuoi brani!"
   },
   {
     "id": "0x0CEE61",
@@ -4647,13 +4647,13 @@
     "id": "0x0CF8C1",
     "ptrs": 1,
     "jp": "けんばんで　えんそうしてね。\nろくおんボタンを　タッチすると\nえんそうを　ろくおん　できるよ。\nろくおんした曲を　とうろくすると\nまめゴマに　きかせられるよ。",
-    "it": "Suona la tastiera!\nTocca Registra per salvare\nla melodia: registrandola,\npotrai farla ascoltare\nal tuo Mamegoma."
+    "it": "Suona i tasti!\nPremi Registra\nper salvare la\ntua melodia e\nfarla ascoltare!"
   },
   {
     "id": "0x0CF95C",
     "ptrs": 1,
     "jp": "曲をえらんで　きかせてあげよう！\nまめゴマが　うたをおぼえて\nうたってくれるようになるよ。\n\n$1曲をつくる$0を　タッチすると\nピアノを　ひいて\nじぶんで　曲がつくれるよ。",
-    "it": "Scegli un brano da fargli\nascoltare! Lo imparerà e\nlo canterà per te.\n\nTocca $1Crea brano$0 per\ncomporre la tua melodia\nal piano!"
+    "it": "Scegli un brano\nda far ascoltare\nal tuo Mamegoma!\n\n$1Crea brano$0:\nsuona il piano\ne crea melodie!"
   },
   {
     "id": "0x0CFA01",

@@ -761,6 +761,235 @@ def patch_album_cat(raw: bytes) -> bytes:
     return pack_cat(subs)
 
 
+def _patch_music_spr3(subs: list[bytearray]) -> None:
+    """Patch the shared music section titles sprite sheet (spr_3 in songmenu/compose/songname/singing)."""
+    white = (255, 255, 255, 255)
+    trans = (0, 0, 0, 0)
+    blue_txt = (45, 130, 225, 255)
+    n3, g3, p3 = subs[3], subs[4], subs[5]
+    _replace_cell_label(n3, g3, p3, [0], (0, 0, 87, 23),  trans, "SUONA",      blue_txt, white, scale=2)
+    _replace_cell_label(n3, g3, p3, [1], (0, 0, 87, 23),  trans, "REGISTRA",   blue_txt, white, scale=1)
+    _replace_cell_label(n3, g3, p3, [2], (0, 0, 87, 23),  trans, "VERIFICA",   blue_txt, white, scale=1)
+    _replace_cell_label(n3, g3, p3, [3], (0, 0, 87, 23),  trans, "ASCOLTA",    blue_txt, white, scale=1)
+    _replace_cell_label(n3, g3, p3, [4], (0, 0, 119, 23), trans, "NOME BRANO", blue_txt, white, scale=1)
+    _replace_cell_label(n3, g3, p3, [5], (0, 0, 63, 23),  trans, "CANTO",      blue_txt, white, scale=2)
+    _replace_cell_label(n3, g3, p3, [6], (0, 0, 87, 23),  trans, "INSEGNA",    blue_txt, white, scale=1)
+    _replace_cell_label(n3, g3, p3, [7], (0, 0, 111, 23), trans, "CANTA",      blue_txt, white, scale=2)
+
+
+def patch_songmenu_cat(raw: bytes) -> bytes:
+    """Patch songmenu.cat (Canto): transparent titles + native glossy buttons & tabs."""
+    subs = unpack_cat(raw)
+    white = (255, 255, 255, 255)
+    blue_txt = (45, 130, 225, 255)
+    orange_txt = (225, 115, 25, 255)
+    pink_txt = (230, 60, 145, 255)
+    green_txt = (40, 160, 60, 255)
+    grey_txt = (175, 155, 135, 255)
+
+    _patch_music_spr3(subs)
+
+    # 2. spr_9: ALL glossy pill buttons & tabs with native row gradient
+    ncer, ncgr, nclr = subs[9], subs[10], subs[11]
+    _replace_cell_label(ncer, ncgr, nclr, [0],    (7, 5, 48, 18),  white, "Indietro",   white, blue_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [1, 2], (38, 10, 95, 24), white, "Crea brano", white, pink_txt,   gradient_x=37)
+    _replace_cell_label(ncer, ncgr, nclr, [3],    (8, 16, 63, 29), white, "Ricevuti",   pink_txt,  white,  gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [4],    (8, 8, 63, 22),  white, "Ricevuti",   pink_txt,  white,  gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [5],    (8, 16, 63, 29), white, "Creati",     green_txt, white,  gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [6],    (8, 8, 63, 22),  white, "Creati",     green_txt, white,  gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [10],   (7, 5, 48, 18),  white, "Canta",      white, orange_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [11],   (7, 5, 48, 18),  white, "Ascolta",    white, orange_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [12],   (7, 5, 48, 18),  white, "Esci",       white, blue_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [13],   (7, 5, 48, 18),  white, "Elimina",    white, pink_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [15],   (7, 5, 48, 18),  white, "Sì",         white, pink_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [16],   (7, 5, 48, 18),  white, "No",         white, blue_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [17],   (7, 4, 48, 17),  white, "Canta",      white, grey_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [18],   (7, 4, 48, 17),  white, "Ascolta",    white, grey_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [19],   (7, 5, 48, 18),  white, "Duetto",     white, orange_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [20],   (7, 4, 48, 17),  white, "Duetto",     white, grey_txt,   gradient_x=6)
+
+    return pack_cat(subs)
+
+
+def patch_item_cat(raw: bytes) -> bytes:
+    """Patch item.cat (Borsa): seamless category headers, custom color screen, and all buttons/tabs."""
+    subs = unpack_cat(raw)
+    white = (255, 255, 255, 255)
+    trans = (0, 0, 0, 0)
+    blue_txt = (45, 130, 225, 255)
+    orange_txt = (225, 115, 25, 255)
+    pink_txt = (230, 60, 145, 255)
+    green_txt = (40, 160, 60, 255)
+    grey_txt = (135, 155, 175, 255)
+    sky_txt = (50, 155, 240, 255)
+
+    # 1. bg_3 (256x768): 4 category headers on periwinkle polka dots (keep flowers untouched!)
+    peri_polka = (8, 0, 23, 15)
+    _patch_nscr_pattern(
+        subs[3], subs[4], subs[5],
+        [
+            ((74, 4, 182, 32),             peri_polka, "CIBO",      orange_txt, white, 2),
+            ((86, 192 + 4, 170, 192 + 32), peri_polka, "OGGETTI",   pink_txt,   white, 2),
+            ((58, 384 + 4, 198, 384 + 32), peri_polka, "ACCESSORI", orange_txt, white, 2),
+            ((86, 576 + 4, 170, 576 + 32), peri_polka, "STANZA",    orange_txt, white, 2),
+        ],
+    )
+
+    # 2. bg_6 (256x192): Custom Color header & bottom ribbon
+    yel_gingham = (0, 0, 15, 15)
+    blue_ribbon = (200, 168, 215, 183)  # clean periwinkle polka dots on right side of bottom bar
+    _patch_nscr_pattern(
+        subs[6], subs[7], subs[8],
+        [
+            ((64, 4, 192, 30),   yel_gingham, "COLORE CUSTOM",         pink_txt, white, 1),
+            ((8, 168, 184, 190), blue_ribbon, "Scegli il tuo colore!", pink_txt, white, 1),
+        ],
+    )
+
+    # 3. spr_15: #0 'もどる' -> 'Indietro'
+    _replace_cell_label(subs[15], subs[16], subs[17], [0], (7, 5, 48, 18), white, "Indietro", white, blue_txt, gradient_x=6)
+
+    # 4. spr_12: ALL buttons & sub-tabs with native gradients!
+    ncer, ncgr, nclr = subs[12], subs[13], subs[14]
+    # Main action pills (56x24 / 56x22)
+    _replace_cell_label(ncer, ncgr, nclr, [0], (7, 5, 48, 18), white, "Indietro", white, blue_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [1], (7, 5, 48, 18), white, "Compra",   white, pink_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [2], (7, 4, 48, 17), white, "Compra",   white, grey_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [3], (7, 5, 48, 18), white, "Metti",    white, orange_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [4], (7, 4, 48, 17), white, "Metti",    white, grey_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [5], (7, 5, 48, 18), white, "Indossa",  white, orange_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [6], (7, 4, 48, 17), white, "Indossa",  white, grey_txt,   gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [7], (7, 5, 48, 18), white, "Togli",    white, orange_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [8], (7, 4, 48, 17), white, "Togli",    white, grey_txt,   gradient_x=6)
+    # Custom color mini buttons (#9 active, #10 disabled: 48x13)
+    _replace_cell_label(ncer, ncgr, nclr, [9],  (4, 2, 43, 11), white, "Colore", white, orange_txt, gradient_x=3)
+    _replace_cell_label(ncer, ncgr, nclr, [10], (4, 2, 43, 11), white, "Colore", white, grey_txt,   gradient_x=3)
+    # Main category tab text overlays (transparent! shared with #11/#14/#17/#20!)
+    _replace_cell_label(ncer, ncgr, nclr, [13], (0, 1, 46, 15), trans, "Cibo",    white, blue_txt)
+    _replace_cell_label(ncer, ncgr, nclr, [16], (0, 1, 39, 15), trans, "Oggetti", white, pink_txt)
+    _replace_cell_label(ncer, ncgr, nclr, [19], (5, 1, 51, 15), trans, "Access.", white, orange_txt)
+    _replace_cell_label(ncer, ncgr, nclr, [22], (3, 1, 43, 15), trans, "Stanza",  white, green_txt)
+    # Small 42x20 sub-tab pills (#26..#57) with native row gradient (gradient_x=4)
+    sub_tabs = [
+        ([26, 27], "Cibo",   blue_txt),   ([28], "Cibo",   grey_txt),
+        ([29, 30], "Cucc.",  blue_txt),   ([31], "Cucc.",  grey_txt),
+        ([32, 33], "1 pz",   blue_txt),   ([34], "1 pz",   grey_txt),
+        ([35, 36], "5 pz",   blue_txt),   ([37], "5 pz",   grey_txt),
+        ([38, 39], "10 pz",  blue_txt),   ([40], "10 pz",  grey_txt),
+        ([41],     "Ogg.",   pink_txt),
+        ([42, 43], "Corpo",  orange_txt), ([44], "Corpo",  grey_txt),
+        ([45, 46], "Testa",  orange_txt), ([47], "Testa",  grey_txt),
+        ([48, 49], "Viso",   orange_txt), ([50], "Viso",   grey_txt),
+        ([51, 52], "Cucc.",  orange_txt), ([53], "Cucc.",  grey_txt),
+        ([54, 55], "Tavolo", green_txt),
+        ([56, 57], "Parete", green_txt),
+    ]
+    for idxs, label, col in sub_tabs:
+        _replace_cell_label(ncer, ncgr, nclr, idxs, (5, 4, 36, 15), white, label, white, col, gradient_x=4)
+
+    # Start buttons (#70..#73: 'はじめる' -> 'Inizia!')
+    _replace_cell_label(ncer, ncgr, nclr, [70, 71], (28, 9, 76, 23), white, "Inizia!", white, pink_txt, gradient_x=27)
+    _replace_cell_label(ncer, ncgr, nclr, [72, 73], (12, 9, 76, 23), white, "Inizia!", white, pink_txt, gradient_x=11)
+
+    return pack_cat(subs)
+
+
+def patch_compose_cat(raw: bytes) -> bytes:
+    """Patch compose.cat (Crea brano): titles, piano panel, piano keys (Do..Si), and all glossy buttons."""
+    subs = unpack_cat(raw)
+    white = (255, 255, 255, 255)
+    trans = (0, 0, 0, 0)
+    blue_txt = (45, 130, 225, 255)
+    sky_txt = (50, 165, 240, 255)
+    orange_txt = (225, 115, 25, 255)
+    pink_txt = (230, 60, 145, 255)
+
+    # 1. Shared music titles (spr_3)
+    _patch_music_spr3(subs)
+
+    # 2. bg_6 (256x576): recording/playback timer labels & speed bar
+    blue_bar = (0, 192 + 24, 3, 192 + 27)       # clean solid medium sky-blue
+    white_box = (14, 192 + 34, 19, 192 + 39)    # clean solid pure white inside speed box
+    _patch_nscr_pattern(
+        subs[6], subs[7], subs[8],
+        [
+            ((6, 192 + 2, 84, 192 + 14),    blue_bar,  "Tempo reg.", white,   None, 1),
+            ((6, 192 + 16, 38, 192 + 28),   blue_bar,  "Rest.",      white,   None, 1),
+            ((54, 192 + 16, 84, 192 + 28),  blue_bar,  "sec",        white,   None, 1),
+            ((36, 192 + 31, 118, 192 + 43), white_box, "Velocità",   sky_txt, None, 1),
+            ((8, 192 + 48, 35, 192 + 60),   white_box, "Lento",      sky_txt, None, 1),
+            ((122, 192 + 48, 148, 192 + 60), white_box, "Vel.",      sky_txt, None, 1),
+            ((6, 384 + 2, 84, 384 + 14),    blue_bar,  "Durata",     white,   None, 1),
+            ((54, 384 + 16, 84, 384 + 28),  blue_bar,  "sec",        white,   None, 1),
+        ],
+    )
+
+    # 3. spr_9: glossy pill buttons, piano keys (Do..Si + sharps), and recording/playback banners
+    ncer, ncgr, nclr = subs[9], subs[10], subs[11]
+    _replace_cell_label(ncer, ncgr, nclr, [1],      (8, 6, 50, 19),   white, "Sì",          white, pink_txt,   gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [2],      (8, 6, 50, 19),   white, "No",          white, blue_txt,   gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [3],      (4, 2, 35, 13),   white, "Torna",       white, blue_txt,   gradient_x=3)
+    _replace_cell_label(ncer, ncgr, nclr, [4],      (8, 6, 79, 19),   white, "Salva brano", white, orange_txt, gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [5],      (8, 6, 79, 19),   white, "Ascolta",     white, orange_txt, gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [6],      (8, 6, 79, 19),   white, "Cancella",    white, pink_txt,   gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [57, 58], (10, 10, 68, 25), white, "Registra",    white, pink_txt,   gradient_x=9)
+    _replace_cell_label(ncer, ncgr, nclr, [59],     (10, 10, 68, 25), white, "Stop",        white, pink_txt,   gradient_x=9)
+
+    # Sharp piano keys (#7..#16, 24x26/28)
+    sharps = [
+        ([7, 8],   "Do#"), ([9, 10],  "Re#"), ([11, 12], "Fa#"),
+        ([13, 14], "Sol#"), ([15, 16], "La#"),
+    ]
+    for idxs, lbl in sharps:
+        _replace_cell_label(ncer, ncgr, nclr, [idxs[0]], (3, 7, 20, 20), white, lbl, white, None, gradient_x=2)
+        _replace_cell_label(ncer, ncgr, nclr, [idxs[1]], (3, 9, 20, 22), white, lbl, white, None, gradient_x=2)
+
+    # White piano keys (#17..#32): unpressed has sky-blue text on white; pressed has white text on sky-blue!
+    notes = [
+        ([17, 18], "Do"), ([19, 20], "Re"), ([21, 22], "Mi"), ([23, 24], "Fa"),
+        ([25, 26], "Sol"), ([27, 28], "La"), ([29, 30], "Si"), ([31, 32], "Do"),
+    ]
+    for idxs, lbl in notes:
+        _replace_cell_label(ncer, ncgr, nclr, [idxs[0]], (5, 34, 22, 46), white, lbl, sky_txt, None, gradient_x=4)
+        _replace_cell_label(ncer, ncgr, nclr, [idxs[1]], (5, 36, 22, 48), white, lbl, white,   None, gradient_x=4)
+
+    # Animated banners (#60..#67 Recording & #68..#75 Playing share right-half 'ちゅう' tiles -> use same suffix 'in corso')
+    rainbow = [blue_txt, pink_txt, orange_txt, (40, 175, 65, 255)]
+    _replace_cell_label(ncer, ncgr, nclr, [60], (6, 7, 87, 24), trans, "Reg.  corso!", blue_txt, white, rainbow=rainbow)
+    _replace_cell_label(ncer, ncgr, nclr, [68], (6, 7, 87, 24), trans, "Play  corso!", blue_txt, white, rainbow=rainbow)
+
+    return pack_cat(subs)
+
+
+def patch_songname_cat(raw: bytes) -> bytes:
+    """Patch songname.cat (Nome brano): titles + native glossy buttons."""
+    subs = unpack_cat(raw)
+    white = (255, 255, 255, 255)
+    blue_txt = (45, 130, 225, 255)
+    pink_txt = (230, 60, 145, 255)
+    grey_txt = (130, 175, 215, 255)
+
+    _patch_music_spr3(subs)
+
+    ncer, ncgr, nclr = subs[9], subs[10], subs[11]
+    _replace_cell_label(ncer, ncgr, nclr, [0],    (7, 5, 48, 18),  white, "Indietro", white, blue_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [1, 2], (12, 10, 72, 26), white, "Conferma", white, pink_txt, gradient_x=11)
+    # #3 active & #4 disabled backspace (keep blue left-arrow at x=4..22 intact; sample clean interior from x=23!)
+    _replace_cell_label(ncer, ncgr, nclr, [3],    (24, 5, 51, 24), white, "Canc",     blue_txt, white, gradient_x=23)
+    _replace_cell_label(ncer, ncgr, nclr, [4],    (24, 5, 49, 23), white, "Canc",     grey_txt, white, gradient_x=23)
+    _replace_cell_label(ncer, ncgr, nclr, [10],   (7, 5, 48, 18),  white, "Sì",       white, pink_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [11],   (7, 5, 48, 18),  white, "No",       white, blue_txt, gradient_x=6)
+
+    return pack_cat(subs)
+
+
+def patch_singing_cat(raw: bytes) -> bytes:
+    """Patch singing.cat: shared music section titles."""
+    subs = unpack_cat(raw)
+    _patch_music_spr3(subs)
+    return pack_cat(subs)
+
+
 GFX_PATCHERS = {
     "title.cat": patch_title_cat,
     "load.cat": patch_load_cat,
@@ -769,4 +998,9 @@ GFX_PATCHERS = {
     "note.cat": patch_note_cat,
     "option.cat": patch_option_cat,
     "album.cat": patch_album_cat,
+    "songmenu.cat": patch_songmenu_cat,
+    "item.cat": patch_item_cat,
+    "compose.cat": patch_compose_cat,
+    "songname.cat": patch_songname_cat,
+    "singing.cat": patch_singing_cat,
 }
