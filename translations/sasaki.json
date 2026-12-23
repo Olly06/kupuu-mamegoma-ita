@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "jp": "じかん",
+    "it": "Tempo"
+  },
+  {
+    "id": 2,
+    "jp": "おへやで　まめゴマとふれあって\nいると　クローバーマークが\nへっていくよ。\nクローバーマークが　なくなると\nまめゴマは　ねむくなっちゃうよ。\nミニゲームを１かいやっても\nクローバーマークが１つへるよ。",
+    "it": "Giocando con il Mamegoma\nnella stanza, i quadrifogli\ndiminuiscono man mano.\nQuando finiscono, al Mamegoma\nverrà sonno!\nAnche un minigioco consuma\nun quadrifoglio."
+  },
+  {
+    "id": 3,
+    "jp": "ねる",
+    "it": "Dormire"
+  },
+  {
+    "id": 4,
+    "jp": "ねるボタンをタッチすると\nつぎのしゅうへ　じかんがすすむよ。\nクローバーマークが　なくなったら\nまめゴマがねむるじかんだから\nねるボタンをタッチしてね。\nまめゴマがねむいときに　まめゴマを\nおこすと　きげんが　わるくなるよ。",
+    "it": "Tocca il tasto Dormi per\npassare alla settimana dopo.\nQuando finiscono i quadrifogli,\nè ora della nanna!\nSe svegli il Mamegoma mentre\nha sonno, si arrabbierà."
+  },
+  {
+    "id": 5,
+    "jp": "まめゴマをえらぶ",
+    "it": "Scegliere il Mamegoma"
+  },
+  {
+    "id": 6,
+    "jp": "２ひきのまめゴマがいるときは\nさいごに　タッチした\nまめゴマが　えらばれているよ。\nえらんでいる　まめゴマに\nおうたをおしえたり　ごはんを\nあげたり　できるよ。",
+    "it": "Con due Mamegoma, quello\nselezionato è l'ultimo che\nhai toccato.\nCosì puoi insegnargli una\ncanzone o dargli la pappa!"
+  },
+  {
+    "id": 7,
+    "jp": "ふれあい",
+    "it": "Coccole"
+  },
+  {
+    "id": 8,
+    "jp": "おへやにいる　まめゴマを\nタッチペンで　こすると\nなでることができるよ。\nまめゴマを　タッチして　てが\nつまむアイコンになったら\nそのまま　うえに　スライドすると\nつまみあげられるよ。",
+    "it": "Strofina il Mamegoma con\nil pennino per accarezzarlo.\nToccandolo finché appare\nl'icona della manina e\nscorrendo verso l'alto,\npuoi prenderlo in mano!"
+  },
+  {
+    "id": 9,
+    "jp": "よぶ",
+    "it": "Chiamare"
+  },
+  {
+    "id": 10,
+    "jp": "おへやにいる　まめゴマを\nタッチすると　こっちを\nむいてくれるよ。\nマイクに　いきをふきかけても\nこっちを　むくよ。\nテーブルのうえを　タッチすると\nそのばしょへ　まめゴマが\nいどうするよ。",
+    "it": "Se tocchi il Mamegoma nella\nstanza, si girerà verso di te.\nSi girerà anche se soffi\nnel microfono!\nSe tocchi il tavolo, verrà\nproprio in quel punto."
+  },
+  {
+    "id": 11,
+    "jp": "たべもの",
+    "it": "Cibo"
+  },
+  {
+    "id": 12,
+    "jp": "アイテムボタンをタッチして\nたべものをえらぶと　ごはんを\nあげられるよ。\nなにを　たべさせたかで\nせいちょうの　しかたが　かわるよ。\nたべものが　なくなったら\nまめゴマアイランドの\nショップでかってね。",
+    "it": "Tocca il tasto Oggetti e\nscegli un cibo per nutrirlo.\nCiò che mangia influenza\nil modo in cui crescerà!\nSe finisci le scorte, compra\naltro cibo al negozio\ndell'Isola Mamegoma."
+  },
+  {
+    "id": 13,
+    "jp": "キライなたべもの",
+    "it": "Cibi sgraditi"
+  },
+  {
+    "id": 14,
+    "jp": "キライなたべものをあげると\nいやがって　ごきげんがへるよ。\nキライなたべものは　ノートボタンを\nタッチすると　かくにんできるよ。",
+    "it": "Se gli dai un cibo che non\ngli piace, il suo umore cala.\nTocca il tasto Quaderno per\nvedere quali cibi detesta."
+  },
+  {
+    "id": 15,
+    "jp": "ごきげん",
+    "it": "Umore"
+  },
+  {
+    "id": 16,
+    "jp": "まめゴマとふれあったり\nうたを　おぼえさせたりすると\nごきげんが　あがるよ。\nごきげんが　あがると\nなかよしどが　アップするよ。",
+    "it": "Accarezzando il Mamegoma o\ninsegnandogli canzoni, il suo\numore migliora.\nPiù è felice, più crescerà\nla vostra amicizia!"
+  },
+  {
+    "id": 17,
+    "jp": "びょうき",
+    "it": "Malattia"
+  },
+  {
+    "id": 18,
+    "jp": "ごきげんが　さがりつづけると\nびょうきになるよ。\nびょうきになった　まめゴマは\n１しゅうかん　いっしょに\nあそべないよ。",
+    "it": "Se il suo umore resta basso\na lungo, si ammalerà.\nUn Mamegoma malato non potrà\ngiocare con te per una\nsettimana intera."
+  },
+  {
+    "id": 19,
+    "jp": "おうた",
+    "it": "Canzoni"
+  },
+  {
+    "id": 20,
+    "jp": "おうたボタンをタッチして\n曲を　きかせてあげてね。\n曲は　もらった曲のほかに\nじぶんで　えんそうして　つくる\nことができるよ。",
+    "it": "Tocca il tasto Canzoni per\nfargli ascoltare musica.\nOltre ai brani ricevuti,\npuoi comporre le tue melodie\nsuonando tu stesso!"
+  },
+  {
+    "id": 21,
+    "jp": "曲をおぼえる",
+    "it": "Imparare canzoni"
+  },
+  {
+    "id": 22,
+    "jp": "曲を　さいごまで　きかせると\nまめゴマが　その曲を\nおぼえていくよ。\nほしの　かずだけ　きかせると\nうたを　うたえるように　なるよ。\n",
+    "it": "Fagli ascoltare un brano\nfino alla fine per farglielo\nimparare.\nRiempi tutte le stelline\ne saprà cantarlo da solo!\n"
+  },
+  {
+    "id": 23,
+    "jp": "曲をうたう",
+    "it": "Cantare"
+  },
+  {
+    "id": 24,
+    "jp": "おぼえた　曲は　おうたや\nまめゴマアイランドの\nうたのひろばで　うたえるよ。\nつうしんの　がっしょうでも\nうたえるよ。",
+    "it": "Può cantare i brani imparati\nin stanza o nella Piazza del\nCanto sull'Isola Mamegoma,\ne persino in coro via\nconnessione locale!"
+  },
+  {
+    "id": 25,
+    "jp": "曲をつくる",
+    "it": "Comporre"
+  },
+  {
+    "id": 26,
+    "jp": "おうたで　曲をつくるをタッチすると\nピアノをひいて　えんそうできるよ。\nろくおんボタンを　タッチしてから\nけんばんを　タッチすると\nえんそうした　曲を\nほぞんできるよ。\nじぶんで　つくった曲も\nまめゴマが　おぼえるよ。",
+    "it": "Tocca Crea Canzone per\nsuonare il pianoforte.\nPremi Registra e tocca\ni tasti per salvare la tua\nmelodia.\nAnche le tue canzoni possono\nessere imparate dal Mamegoma!"
+  },
+  {
+    "id": 27,
+    "jp": "せいかく",
+    "it": "Carattere"
+  },
+  {
+    "id": 28,
+    "jp": "「かしこさ」「たくましさ」\n「かわいさ」のバランスで\nせいかくが　きまるよ。\nたべものや　ふれあいかたで\nゴマレベルがへんかするよ。\nおとなになったときのせいかくで\nかおがきまるよ。",
+    "it": "Il carattere dipende da\nIntelligenza, Forza e\nDolcezza.\nCibo e coccole cambiano\nil Livello Goma, e da adulto\nquesto decide il suo musetto!"
+  },
+  {
+    "id": 29,
+    "jp": "おでかけ",
+    "it": "Uscire"
+  },
+  {
+    "id": 30,
+    "jp": "おでかけボタンを　タッチすると\nまめゴマアイランドへ\nくることができるよ。\nまめゴマアイランドでは\nミニゲームをしたり　すいそうで\nおよいだり　いろんなことが\nできるよ。",
+    "it": "Tocca il tasto Esci per\nandare sull'Isola Mamegoma.\nLì potrai fare minigiochi,\nnuotare nell'acquario e\ntante altre attività!"
+  },
+  {
+    "id": 31,
+    "jp": "しゃしん",
+    "it": "Foto"
+  },
+  {
+    "id": 32,
+    "jp": "カメラボタンが　あるばしょでは\nいつでも　しゃしんが　とれるよ。\nアクセサリーを　きせかえて\nかわいいポーズを　とってね。\nしゃしんが　いっぱいになったら\nアルバムボタンを　タッチして\nしゃしんをせいりしてね。",
+    "it": "Dove vedi il tasto Fotocamera\npuoi scattare foto in ogni\nmomento! Mettigli accessori\ne scegli una posa carina.\nSe l'album è pieno, tocca\nAlbum per fare ordine."
+  },
+  {
+    "id": 33,
+    "jp": "しゃしんコンテスト",
+    "it": "Concorso foto"
+  },
+  {
+    "id": 34,
+    "jp": "まいつき　１～２しゅうめは\nしゃしんコンテストを\nひらいているよ。\nアルバムボタンを　タッチして\nすきな　しゃしんを　えらんで\nとうこうするボタンをタッチしてね。\nテーマにあった　しゃしんを\nおくってね。",
+    "it": "Nelle prime 2 settimane di\nogni mese c'è il Concorso!\nApri l'Album, scegli la tua\nfoto migliore e tocca Invia.\nScegli uno scatto adatto\nal tema del mese!"
+  },
+  {
+    "id": 35,
+    "jp": "おみあい",
+    "it": "Incontro"
+  },
+  {
+    "id": 36,
+    "jp": "おとなのまめゴマになって\n２０しゅうたつと\nおみあいできるよ。\nおみあいできるようになったら\nぼくに　こえをかけてみてね。\nつうしんで　おともだちと\nおみあい　することもできるよ。",
+    "it": "Dopo 20 settimane da adulto,\nil Mamegoma può cercare un\npartner! Quando è pronto,\nvieni a parlarmi.\nPuoi farlo incontrare anche\ncon quello di un amico!"
+  },
+  {
+    "id": 37,
+    "jp": "ベビー",
+    "it": "Cucciolo"
+  },
+  {
+    "id": 38,
+    "jp": "ベビーは　ベビーのたべものしか\nたべられないよ。\nごはんを　ちゃんとあげると\nせいちょうが　はやくなるよ。\nベビーは　すいそうで\nおよげなかったり　ミニゲームで\nあそべなかったりするよ。\nはやく　おおきくなるといいね。",
+    "it": "I cuccioli mangiano solo\npappe per cuccioli: nutrili\nbene per farli crescere!\nNon possono ancora nuotare\no fare minigiochi.\nSperiamo cresca in fretta!"
+  },
+  {
+    "id": 39,
+    "jp": "つうしんで　あそぶ",
+    "it": "Gioco locale"
+  },
+  {
+    "id": 40,
+    "jp": "ちかくにいる　おともだちと\nつうしんで　あそべるよ。\nミニゲームで　たいせんしたり\nがっしょうしたり　できるよ。\nまめゴマアイランドから\nつうしんをえらんでね。",
+    "it": "Puoi giocare in locale con\ngli amici vicini!\nSfidatevi nei minigiochi o\ncantate insieme in coro.\nScegli Connessione\ndall'Isola Mamegoma!"
+  }
+]

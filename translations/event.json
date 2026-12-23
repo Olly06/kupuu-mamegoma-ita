@@ -1,0 +1,2032 @@
+[
+  {
+    "id": 1,
+    "jp": "きょうは　とっても　いいてんき。\nみんなに　あうのが　たのしみ。",
+    "it": "Oggi è una giornata stupenda!\nNon vedo l'ora di rivedere tutti."
+  },
+  {
+    "id": 3,
+    "jp": "そとは　ちょっと　あついから\n{MAMEGOMA}を\nすずしいプールで　およがせようかな。",
+    "it": "Fuori fa un po' caldo...\nMagari faccio nuotare\n{MAMEGOMA} nella piscina fresca!"
+  },
+  {
+    "id": 5,
+    "jp": "さむいけど　いいてんきだね。\nきぶんが　いいなぁ。",
+    "it": "Fa freddino, ma c'è un bel sole.\nOggi sono proprio di buon umore!"
+  },
+  {
+    "id": 7,
+    "jp": "ぽかぽかで　きもちいいね。\nみんなは　げんきかな？",
+    "it": "Che bel calduccio piacevole!\nChissà se stanno tutti bene."
+  },
+  {
+    "id": 9,
+    "jp": "かぜが　つめたくなってきたね。\nでも　うちの{MAMEGOMA}は\nげんき　いっぱい。",
+    "it": "Il vento si è fatto\npiù fresco, vero?\nMa il mio {MAMEGOMA}\nè pieno di energie!"
+  },
+  {
+    "id": 11,
+    "jp": "てんきがよくて　きぶんがいいね。",
+    "it": "Che bella giornata,\nmi sento proprio bene!"
+  },
+  {
+    "id": 12,
+    "jp": "ガァ！　ガァ!",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 13,
+    "jp": "こんにちは。\n{PLAYER}。{PAGE}こっちは　アヒルのタカヨシくん。\nみんなは　タカヤンって\nよんでいるみたいだけどね。",
+    "it": "Ciao, {PLAYER}.{PAGE}Lui è l'anatroccolo\nTakayoshi. Tutti però\nlo chiamano Takayan!"
+  },
+  {
+    "id": 14,
+    "jp": "ガァ！　ガァ！　ガァ！",
+    "it": "Qua! Qua! Qua!"
+  },
+  {
+    "id": 15,
+    "jp": "タカヨシくんは　まめゴマの\nおせわも　してくれて　いるんだ。",
+    "it": "Takayoshi mi aiuta anche\na prendermi cura dei\nMamegoma, sai?"
+  },
+  {
+    "id": 16,
+    "jp": "$x010$a005こっちは　ぼくが　おせわしている\nまめゴマの　あかちゃんの\nレモンちゃん。",
+    "it": "$x010$a005E questa è Lemon,\nuna cucciola di Mamegoma\ndi cui mi prendo cura."
+  },
+  {
+    "id": 17,
+    "jp": "まめゴマの　あかちゃんは\nうまくおよげなかったり　たべるものも\nおとなの　まめゴマとは　ちがうんだ。{PAGE}こんど　レモンちゃんとも\nあそんで　あげてね。{PAGE}$e01それじゃあ　まめゴマアイランドで\nまってるね。",
+    "it": "I cuccioli di Mamegoma\nnon sanno nuotare bene\ne mangiano cose diverse\ndai Mamegoma adulti.{PAGE}La prossima volta gioca\nanche con Lemon, ok?{PAGE}$e01Bene, allora ti aspetto\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 19,
+    "jp": "そよかぜが　きもちいいね。",
+    "it": "Che brezza piacevole!"
+  },
+  {
+    "id": 20,
+    "jp": "こんにちは！\nぼくは　ひかるって　いいます。",
+    "it": "Ciao!\nIo mi chiamo Hikaru."
+  },
+  {
+    "id": 21,
+    "jp": "$x010$a008こっちは　キャンディーちゃんです。\nよろしくね。",
+    "it": "$x010$a008E lei è Candy.\nPiacere di conoscerti!"
+  },
+  {
+    "id": 22,
+    "jp": "あっ！\nまめゴマアイランドに　いくんですね？{PAGE}$e01ぼくも　よくいってますから\nまた　あえますね！\nそれじゃ　またあとでね。",
+    "it": "Oh! Stai andando\nsull'Isola Mamegoma?{PAGE}$e01Ci vado spesso anch'io,\nquindi ci rivedremo lì!\nAllora a più tardi!"
+  },
+  {
+    "id": 24,
+    "jp": "てんきがよくて　きぶんがいいね。",
+    "it": "Che bella giornata,\nmi sento proprio bene!"
+  },
+  {
+    "id": 25,
+    "jp": "ハロー！\nわたしは　マリエっていいますの。",
+    "it": "Hello!\nIo sono Marie, piacere."
+  },
+  {
+    "id": 26,
+    "jp": "$x010$a008こっちは　サマンサちゃんですわ。\nよろしくですわ♪",
+    "it": "$x010$a008E lei è Samantha.\nLietissima di conoscerti♪"
+  },
+  {
+    "id": 27,
+    "jp": "まめゴマアイランドに　いきますの？\nマリエも　よくいきますわ。{PAGE}それじゃ！　シ～ユ～。",
+    "it": "Vai sull'Isola Mamegoma?\nAnche Marie ci va spesso!{PAGE}Allora... see you!"
+  },
+  {
+    "id": 29,
+    "jp": "きょうも　いいてんきだね。",
+    "it": "Anche oggi è una\nbellissima giornata!"
+  },
+  {
+    "id": 30,
+    "jp": "こんにちは！\nゆいちゃんだよ！{PAGE}$e01ゆいちゃんは　あかねおねえちゃんの\nいもうとなの。\nよろしくね。{PAGE}$e00あっ！\nまめゴマアイランドにいくの？{PAGE}$e01こんど　ゆいちゃんと\nいっぱいあそんでね～！\nそれじゃ！　またね～♪",
+    "it": "Ciao!\nIo sono Yui!{PAGE}$e01Sono la sorellina di\nAkane. Piacere!{PAGE}$e00Oh! Stai andando\nsull'Isola Mamegoma?{PAGE}$e01La prossima volta gioca\ntanto con Yui, ok?\nAllora ciao ciao♪"
+  },
+  {
+    "id": 32,
+    "jp": "まめゴマアイランドで\nみんなと　いっしょにあそびたいな。",
+    "it": "Che voglia di giocare\ncon tutti sull'Isola\nMamegoma!"
+  },
+  {
+    "id": 33,
+    "jp": "よお!　げんきか？{PAGE}まめゴマアイランドにいくのか？",
+    "it": "Ehi! Come va?{PAGE}Stai andando sull'Isola\nMamegoma?"
+  },
+  {
+    "id": 34,
+    "jp": "$x010$a014ソーダも\n{MAMEGOMA}と\nあそびたがってる　みたいだなぁ。",
+    "it": "$x010$a014Sembra che anche Soda\nabbia voglia di giocare\ncon {MAMEGOMA}!"
+  },
+  {
+    "id": 35,
+    "jp": "{PLAYER}の　いえにも\nソーダをつれて　あそびにいくぜ。\nそれじゃあ　またな！",
+    "it": "Un giorno porterò Soda\na giocare a casa tua,\n{PLAYER}. A presto!"
+  },
+  {
+    "id": 37,
+    "jp": "てんきがよくて\nきぶんがいいね♪",
+    "it": "Che bella giornata,\nmi sento proprio bene♪"
+  },
+  {
+    "id": 38,
+    "jp": "こんにちは！{PAGE}$e00{MAMEGOMA}は　げんき？\nいっぱい　あそんであげてね♪",
+    "it": "Ciao!{PAGE}$e00{MAMEGOMA} sta bene?\nGioca tanto insieme\na lui, mi raccomando♪"
+  },
+  {
+    "id": 39,
+    "jp": "$x010$a004こんど　チェリーちゃんをつれて\n{PLAYER}の　いえに\nあそびに　いくね。",
+    "it": "$x010$a004La prossima volta vengo\na casa tua con Cherry,\n{PLAYER}!"
+  },
+  {
+    "id": 40,
+    "jp": "いっぱい　あそんであげると\nごきげんで　いてくれるよ。{PAGE}それじゃあ　またね！",
+    "it": "Se giochi tanto con lui,\nresterà sempre di ottimo\numore!{PAGE}Allora ci vediamo!"
+  },
+  {
+    "id": 42,
+    "jp": "きょうも　ともだちと\nたくさんあそびたいな。",
+    "it": "Anche oggi voglio giocare\ntanto con gli amici!"
+  },
+  {
+    "id": 43,
+    "jp": "こんにちは！",
+    "it": "Ciao!"
+  },
+  {
+    "id": 44,
+    "jp": "$x000$a008うちは　おとうふやさん　だから\nまめ太の　おやつに\nおとうふを　あげたりするの。",
+    "it": "$x000$a008La mia famiglia ha un\nnegozio di tofu, così\nogni tanto do del tofu\nper merenda a Mameta."
+  },
+  {
+    "id": 45,
+    "jp": "いつも　げんきで　いられるように\nまめ太にあげている　おやつを\nわけてあげるね。",
+    "it": "Te ne do un po' anche\na te, così il tuo\nMamegoma resterà sempre\npieno di energie!"
+  },
+  {
+    "id": 46,
+    "jp": "たべものの　まめかわやとうふを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTofu Mamekawaya!"
+  },
+  {
+    "id": 48,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 49,
+    "jp": "こんにちは。\nげんきそうだね。",
+    "it": "Ciao!\nMi sembri in gran forma."
+  },
+  {
+    "id": 50,
+    "jp": "ガァ！　ガァ！",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 51,
+    "jp": "タカヨシくんも\n{PLAYER}に\nあいさつしてるみたいだね。{PAGE}$e01それじゃあ\nまめゴマアイランドで　まってるね。",
+    "it": "Sembra che anche\nTakayoshi voglia\nsalutarti, {PLAYER}.{PAGE}$e01Allora ti aspetto\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 53,
+    "jp": "おさんぽも　たのしいね。",
+    "it": "Anche fare una passeggiata\nè divertente!"
+  },
+  {
+    "id": 54,
+    "jp": "やあ！　こんにちは！{PAGE}{PLAYER}も\n{MAMEGOMA}も\nげんきそうだね。",
+    "it": "Ehi! Ciao!{PAGE}Sia tu, {PLAYER}, che\n{MAMEGOMA} sembrate\nin splendida forma!"
+  },
+  {
+    "id": 55,
+    "jp": "$x010$a014キャンディーちゃんの\nおやつを　かってきた\nところなんですよ。",
+    "it": "$x010$a014Ho appena comprato una\nmerendina per Candy."
+  },
+  {
+    "id": 56,
+    "jp": "まめゴマアイランドに　いくんですね？{PAGE}そうだ！{PAGE}$e01キャンディーちゃんのおやつが\nあまっているから\n{PLAYER}に　あげますね。",
+    "it": "Vai sull'Isola Mamegoma?{PAGE}Oh, giusto!{PAGE}$e01Ne ho presa qualcuna\nin più per Candy, quindi\nuna la regalo a te,\n{PLAYER}!"
+  },
+  {
+    "id": 57,
+    "jp": "たべものの　おとうふプリンを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nBudino di tofu!"
+  },
+  {
+    "id": 59,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 60,
+    "jp": "あら!\nおひさしぶりですわ！{PAGE}{PLAYER}の\n{MAMEGOMA}も\nげんきそうですわね！",
+    "it": "Oh!\nQuanto tempo!{PAGE}{PLAYER}, anche il tuo\n{MAMEGOMA} sembra\nin gran forma!"
+  },
+  {
+    "id": 61,
+    "jp": "$x010$a008サマンサちゃんも　ヘルシーな\nおやつを　イートして　エブリデイ\nげんきですわ。",
+    "it": "$x010$a008Anche Samantha mangia\nsnack sani every day ed è\nsempre piena di energie!"
+  },
+  {
+    "id": 62,
+    "jp": "そうだ！{PAGE}$e01サマンサちゃんの　ためにかった\nとても　ひょうばんの\nおやつを　わけてあげますわ。",
+    "it": "Ma certo!{PAGE}$e01Voglio dividere con te\nquesto snack famosissimo\nche ho preso per Samantha!"
+  },
+  {
+    "id": 63,
+    "jp": "たべものの　おからケーキを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTorta di okara!"
+  },
+  {
+    "id": 65,
+    "jp": "まめゴマアイランドで\nきょうは　なにしようかなぁ～。",
+    "it": "Chissà cosa faremo oggi\nsull'Isola Mamegoma…"
+  },
+  {
+    "id": 66,
+    "jp": "こんにちは！{PAGE}{PLAYER}の\n{MAMEGOMA}は　げんき？",
+    "it": "Ciao!{PAGE}{PLAYER}, il tuo\n{MAMEGOMA} sta bene?"
+  },
+  {
+    "id": 67,
+    "jp": "$x010$a014まめたんは　とってもげんきだよ！",
+    "it": "$x010$a014Mametan è super carico\ne pieno di energie!"
+  },
+  {
+    "id": 68,
+    "jp": "もっと　もっと　げんきになるもの\nあげるね。{PAGE}$e01はい！　どーぞ！！",
+    "it": "Ti do una cosa che ti\nfarà avere ancora più\nenergie!{PAGE}$e01Ecco, tieni!!"
+  },
+  {
+    "id": 69,
+    "jp": "たべものの　まめかわやとうふを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTofu Mamekawaya!"
+  },
+  {
+    "id": 71,
+    "jp": "きょうも　ともだちと\nたくさん　あそびたいな。",
+    "it": "Anche oggi voglio giocare\ntanto con gli amici!"
+  },
+  {
+    "id": 72,
+    "jp": "こんにちは！\nこのまちは　きにいってくれた？{PAGE}みずが　とても　キレイだから\nうちのおみせでも　おいしい\nおとうふが　つくれるの。{PAGE}ほら　そこもあっちも\nみずが　とても　キレイでしょ。{PAGE}{MAMEGOMA}は\nどう　おもってそうかな？",
+    "it": "Ciao!\nTi piace questa città?{PAGE}Qui l'acqua è così pura\nche nel nostro negozio\nriusciamo a fare un tofu\nbuonissimo!{PAGE}Guarda, l'acqua è\nlimpidissima dappertutto,{PAGE}non trovi? Chissà cosa ne\npensa {MAMEGOMA}?"
+  },
+  {
+    "id": 73,
+    "jp": "こんにちは！\nこのまちは　きにいってくれた？{PAGE}みずが　とても　キレイだから\nうちのおみせでも　おいしい\nおとうふが　つくれるの。{PAGE}ほら　そこもあっちも\nみずが　とても　キレイでしょ。{PAGE}ベビーの　{MAMEGOMA}は\nどう　おもってそうかな？",
+    "it": "Ciao!\nTi piace questa città?{PAGE}Qui l'acqua è così pura\nche nel nostro negozio\nriusciamo a fare un tofu\nbuonissimo!{PAGE}Guarda, l'acqua è\nlimpidissima dappertutto,{PAGE}non trovi? Chissà cosa ne\npensa il cucciolo\n{MAMEGOMA}?"
+  },
+  {
+    "id": 74,
+    "jp": "まちをきにいってるみたい\nいまはおなかすいてるみたい{CHOICE}さすが　{MAMEGOMA}。\nちゃんと　わかってるんだね。{PAGE}うちの　おとうふを　あげるね。{CHOICE}おなかが　すいてるの？\nうーん　いまは　これしかないよ。",
+    "it": "Sembra piacergli molto\nSembra avere fame ora{CHOICE}Grande {MAMEGOMA}!\nHa capito subito quanto\nè speciale questo posto.{PAGE}Ti regalo un po' del\nnostro tofu!{CHOICE}Ha fame?\nMmm, al momento ho solo\nquesto con me…"
+  },
+  {
+    "id": 75,
+    "jp": "まちをきにいってるみたい\nいまはおなかすいてるみたい{CHOICE}へ～。\n{MAMEGOMA}も\nちゃんと　わかってるんだね。{PAGE}そうだ　これを　あげるね。{CHOICE}{MAMEGOMA}は\nくいしんぼう　なんだね。{PAGE}それじゃあ　うちの\nじまんの　おとうふを　あげるね。",
+    "it": "Sembra piacergli molto\nSembra avere fame ora{CHOICE}Oh, davvero?\nAnche {MAMEGOMA} l'ha\ncapito subito!{PAGE}Allora ti regalo questo!{CHOICE}{MAMEGOMA} è proprio\nun golosone, eh?{PAGE}Allora ti regalo il tofu\nspeciale del nostro\nnegozio!"
+  },
+  {
+    "id": 76,
+    "jp": "たべものの　まめかわやとうふを\nもらいました。{CHOICE}たべものの　チンゲンサイを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTofu Mamekawaya!{CHOICE}Hai ricevuto del cibo:\nPak choi!"
+  },
+  {
+    "id": 77,
+    "jp": "たべものの　にんじんを\nもらいました。{CHOICE}たべものの　まめかわやとうふを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nCarota!{CHOICE}Hai ricevuto del cibo:\nTofu Mamekawaya!"
+  },
+  {
+    "id": 79,
+    "jp": "きょうは　まめゴマアイランドに\nだれが　きてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 80,
+    "jp": "こんにちは！",
+    "it": "Ciao!"
+  },
+  {
+    "id": 81,
+    "jp": "わき水町は　まめゴマを\nかっているひとが　たくさんいるの。{PAGE}みんな　とてもしんせつで\nあかるくて\nたのしいひとたち　ばかりなの！{PAGE}{MAMEGOMA}は　おともだちが\nいっぱい　できたのかな？",
+    "it": "A Wakimizu ci sono\ntantissime persone che\nhanno un Mamegoma.{PAGE}Sono tutti gentilissimi,\nsolari e davvero\nsimpatici!{PAGE}{MAMEGOMA} si è già fatto\ntanti amici?"
+  },
+  {
+    "id": 82,
+    "jp": "$x010$a008チェリーちゃんも\n{MAMEGOMA}と\nあそびたいみたいだよ。{PAGE}こんど　チェリーちゃんとも\nいっぱい　あそんでね。",
+    "it": "$x010$a008Sembra che anche Cherry\nvoglia giocare con\n{MAMEGOMA}!{PAGE}La prossima volta gioca\ntanto anche con Cherry!"
+  },
+  {
+    "id": 83,
+    "jp": "それじゃあ　またね。",
+    "it": "Allora a presto!"
+  },
+  {
+    "id": 85,
+    "jp": "まめゴマアイランドで\nみんなと　いっしょに　あそびたいな。",
+    "it": "Che voglia di giocare\ncon tutti sull'Isola\nMamegoma!"
+  },
+  {
+    "id": 86,
+    "jp": "こんにちは。",
+    "it": "Ciao."
+  },
+  {
+    "id": 87,
+    "jp": "ガァ！　ガァ!",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 88,
+    "jp": "ん？　どうしたのタカヨシくん？\nこのまちのこと？{PAGE}このまちは　まめゴマと\nくらすには　いいまちだからね～。",
+    "it": "Mh? Che c'è, Takayoshi?\nParli di questa città?{PAGE}Eh già, è proprio un bel\nposto in cui vivere\ncon un Mamegoma!"
+  },
+  {
+    "id": 89,
+    "jp": "ガァ！　ガァ!　ガァ!",
+    "it": "Qua! Qua! Qua!"
+  },
+  {
+    "id": 90,
+    "jp": "えっ？　どうしたの？{PAGE}{PLAYER}に\nこれを　あげるのかな？",
+    "it": "Eh? Che succede?{PAGE}Vuoi regalare questo\na {PLAYER}?"
+  },
+  {
+    "id": 91,
+    "jp": "おうたの　こいのぼりを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nKoinobori!"
+  },
+  {
+    "id": 93,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 94,
+    "jp": "こんにちは！{PAGE}ねーねー。\nゆいちゃんのおみせで　いちばん\nすきなのはね　おとうふプリンなの。{PAGE}とろける　かんじが　さいこうなの！",
+    "it": "Ciao!{PAGE}Ehi, sai cosa piace di più\na Yui nel nostro negozio?\nIl Budino di tofu!{PAGE}Si scioglie in bocca,\nè troppo buono!"
+  },
+  {
+    "id": 95,
+    "jp": "$x010$a005まめたんも\nおとうふプリンが　すきなんだよ。",
+    "it": "$x010$a005Anche a Mametan piace\ntantissimo il Budino\ndi tofu!"
+  },
+  {
+    "id": 96,
+    "jp": "{MAMEGOMA}は\nおとうふプリン　すき？",
+    "it": "A {MAMEGOMA} piace\nil Budino di tofu?"
+  },
+  {
+    "id": 97,
+    "jp": "あかちゃんの\n{MAMEGOMA}は\nおとうふプリン　すき？",
+    "it": "Al cucciolo {MAMEGOMA}\npiace il Budino di tofu?"
+  },
+  {
+    "id": 98,
+    "jp": "おとうふプリンすきみたい！\nまだ　たべさせてない…{CHOICE}おとうふプリン　おいしいよね。{PAGE}ゆいちゃんの　おみせの\nおとうふ　あげるね。{CHOICE}そっかぁ～。{PAGE}それじゃあ　この　おとうふプリン\nあげるから　たべてみて。",
+    "it": "Sì, sembra adorarlo!\nMai assaggiato…{CHOICE}Il Budino di tofu è\ndavvero delizioso, vero?{PAGE}Ti regalo del tofu del\nnegozio di Yui!{CHOICE}Capisco…{PAGE}Allora ti regalo questo\nBudino di tofu, faglielo\nassaggiare!"
+  },
+  {
+    "id": 99,
+    "jp": "おとうふプリンすきみたい！\nまだ　たべさせてない…{CHOICE}{MAMEGOMA}も　おとうふプリン\nすきなんだ～。{PAGE}それじゃあ　これあげるね。{CHOICE}そっかぁ～。{PAGE}いま　おとうふプリン\nもってないの。{PAGE}かわりに　これを　あげるね。",
+    "it": "Sì, sembra adorarlo!\nMai assaggiato…{CHOICE}Anche a {MAMEGOMA} piace\nil Budino di tofu!{PAGE}Allora ti regalo questo!{CHOICE}Capisco…{PAGE}Purtroppo ora non ho\nBudino di tofu con me.{PAGE}In cambio ti do questo!"
+  },
+  {
+    "id": 100,
+    "jp": "たべものの　まめかわやとうふを\nもらいました。{CHOICE}たべものの　おとうふプリンを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTofu Mamekawaya!{CHOICE}Hai ricevuto del cibo:\nBudino di tofu!"
+  },
+  {
+    "id": 101,
+    "jp": "たべものの　おとうふプリンを\nもらいました。{CHOICE}たべものの　まめかわやとうふを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nBudino di tofu!{CHOICE}Hai ricevuto del cibo:\nTofu Mamekawaya!"
+  },
+  {
+    "id": 103,
+    "jp": "きょうも　ともだちと\nたくさん　あそびたいな。",
+    "it": "Anche oggi voglio giocare\ntanto con gli amici!"
+  },
+  {
+    "id": 104,
+    "jp": "こんにちは！{PAGE}うちのおみせで　わたしが\nすきなのは　おからケーキなんだ。{PAGE}あますぎないから\nみんなにも　にんきなの。{PAGE}おからって　おとうふを\nつくるときにできる　まめを\nしぼったものなの。",
+    "it": "Ciao!{PAGE}La cosa che preferisco\ndel nostro negozio è la\nTorta di okara!{PAGE}Non è troppo dolce,\nper questo piace a tutti.{PAGE}L'okara si ricava dalla\npolpa di soia che rimane\nquando si fa il tofu."
+  },
+  {
+    "id": 105,
+    "jp": "$x010$a008まめ太は　まめでできたものが\nだいすきだから\nおからケーキも　だいすきなの。",
+    "it": "$x010$a008Mameta adora tutto ciò\nche è fatto con la soia,\nquindi va matto per la\nTorta di okara!"
+  },
+  {
+    "id": 106,
+    "jp": "{MAMEGOMA}は\nおからケーキ　すき？",
+    "it": "A {MAMEGOMA} piace\nla Torta di okara?"
+  },
+  {
+    "id": 107,
+    "jp": "あかちゃんの\n{MAMEGOMA}は\nおからケーキ　すき？",
+    "it": "Al cucciolo {MAMEGOMA}\npiace la Torta di okara?"
+  },
+  {
+    "id": 108,
+    "jp": "おからケーキたべさせてみたい\nおとうふプリンのほうが…{CHOICE}ほんと？　それじゃあ\nこれを　あげるね。{CHOICE}おとうふプリンも　おいしいよね。{PAGE}うーん。\nでも　いまは　どっちも　もってないの。{PAGE}かわりに　これを　あげるね。",
+    "it": "Vorrei provarla!\nMeglio il Budino…{CHOICE}Davvero? Allora\nti regalo questa!{CHOICE}Anche il Budino di tofu\nè buonissimo, vero?{PAGE}Mmm, però al momento non\nho nessuno dei due…{PAGE}In cambio ti do questo!"
+  },
+  {
+    "id": 109,
+    "jp": "おからケーキたべさせてみたい\nおとうふプリンのほうが…{CHOICE}{MAMEGOMA}も　たべてみて。\nきっと　きにいると　おもうよ。{CHOICE}おとうふプリンも　おいしいけど\nいまは　どっちも　もってないの。{PAGE}かわりに　これを　あげるね。",
+    "it": "Vorrei provarla!\nMeglio il Budino…{CHOICE}Falla assaggiare anche\na {MAMEGOMA}, sono sicura\nche gli piacerà!{CHOICE}Anche il Budino di tofu\nè buono, ma ora non ho\nnessuno dei due con me.{PAGE}In cambio ti do questo!"
+  },
+  {
+    "id": 110,
+    "jp": "たべものの　おからケーキを\nもらいました。{CHOICE}たべものの　ゆでキャベツを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTorta di okara!{CHOICE}Hai ricevuto del cibo:\nCavolo bollito!"
+  },
+  {
+    "id": 111,
+    "jp": "たべものの　おからケーキを\nもらいました。{CHOICE}たべものの　はんぺんを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTorta di okara!{CHOICE}Hai ricevuto del cibo:\nHanpen!"
+  },
+  {
+    "id": 113,
+    "jp": "きょうも　まめゴマアイランドで\nいっぱい　たのしもう！",
+    "it": "Anche oggi divertiamoci\ntanto sull'Isola Mamegoma!"
+  },
+  {
+    "id": 114,
+    "jp": "こんにちは～！",
+    "it": "Ciao ciao!"
+  },
+  {
+    "id": 115,
+    "jp": "$x010$a008まめたんはね　おとうふプリンも\nおからケーキも　だいすきなの。",
+    "it": "$x010$a008Mametan adora sia il\nBudino di tofu sia la\nTorta di okara!"
+  },
+  {
+    "id": 116,
+    "jp": "そうだ！\n{PLAYER}に\nこれを　あげるね。",
+    "it": "Oh, giusto!\n{PLAYER}, ti regalo\nquesto!"
+  },
+  {
+    "id": 117,
+    "jp": "おうたの　もりのくまさんを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nL'orso nel bosco!"
+  },
+  {
+    "id": 119,
+    "jp": "こんにちは！{PAGE}$e02こんどね　うちのおみせの　くるまを\nかいかえるんだけど・・・\nデザインで　まよってるの。{PAGE}どんな　デザインが　いいかなあ？{PAGE}$e00{MAMEGOMA}は\nどんな　くるまが\nすきそう？",
+    "it": "Ciao!{PAGE}$e02Presto cambieremo l'auto\ndel negozio, ma… non so\nproprio che design\nscegliere.{PAGE}Come potrebbe essere?{PAGE}$e00Che tipo di auto pensi\nche piacerebbe a\n{MAMEGOMA}?"
+  },
+  {
+    "id": 120,
+    "jp": "こんにちは！{PAGE}$e02こんどね　うちのおみせの　くるまを\nかいかえるんだけど・・・\nデザインで　まよってるの。{PAGE}どんな　デザインが　いいかなあ？{PAGE}$e00あかちゃんの　{MAMEGOMA}は\nどんな　くるまが\nすきそう？",
+    "it": "Ciao!{PAGE}$e02Presto cambieremo l'auto\ndel negozio, ma… non so\nproprio che design\nscegliere.{PAGE}Come potrebbe essere?{PAGE}$e00Che tipo di auto pensi\nche piacerebbe al cucciolo\n{MAMEGOMA}?"
+  },
+  {
+    "id": 121,
+    "jp": "小さくてかわいいの！\nとってもおおきいの！{CHOICE}{MAMEGOMA}は\nちいさいのが　すきなんだね。{PAGE}あとで　ゆいといっしょに\nえを　かいて　みるね。\nありがとう！{PAGE}そうだ　これを　あげるね。{CHOICE}うーん。\nおおきいのかぁ・・・。{PAGE}ちょっと　かんがえてみるね。{PAGE}そうだ　これを　あげるね。",
+    "it": "Piccola e carina!\nDavvero grandissima!{CHOICE}A {MAMEGOMA} piacciono\nle cose piccole, vero?{PAGE}Più tardi provo a fare un\ndisegno con Yui. Grazie!{PAGE}Ah, ti regalo questo!{CHOICE}Mmm…\nUna grandissima, eh…{PAGE}Ci penserò su un po'.{PAGE}Ah, ti regalo questo!"
+  },
+  {
+    "id": 122,
+    "jp": "小さくてかわいいの！\nとってもおおきいの！{CHOICE}ちいさすぎても　だめだよね？\nありがとう　さんこうにするね。{PAGE}そうだ　これを　あげるね。{CHOICE}{MAMEGOMA}は\nおおきいのが　いいのね。{PAGE}おおきいと　にもつも\nいっぱい　つめるもんね。\nありがとう　さんこうにするね。{PAGE}そうだ　これを　あげるね。",
+    "it": "Piccola e carina!\nDavvero grandissima!{CHOICE}Però troppo piccola non\nandrebbe bene, vero?\nGrazie del consiglio!{PAGE}Ah, ti regalo questo!{CHOICE}Quindi {MAMEGOMA}\npreferisce una bella auto\ngrande!{PAGE}In effetti così ci stanno\ntanti pacchi. Grazie\ndavvero del consiglio!{PAGE}Ah, ti regalo questo!"
+  },
+  {
+    "id": 123,
+    "jp": "アクセサリー　からだの\n{ITEM}を\nもらいました。{CHOICE}たべものの　プチトマトを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!{CHOICE}Hai ricevuto del cibo:\nPomodorino!"
+  },
+  {
+    "id": 124,
+    "jp": "たべものの　いちごを\nもらいました。{CHOICE}アクセサリー　からだの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nFragola!{CHOICE}Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!"
+  },
+  {
+    "id": 126,
+    "jp": "こんにちは！{PAGE}そういえば　あかねちゃん\nおみせの　くるまで\nまよってるんだって。{PAGE}わたしは　おとうふみたいに\nしろくて　おおきな　くるまが\nいいとおもうなぁ。",
+    "it": "Ciao!{PAGE}A proposito, ho sentito\nche Akane è indecisa\nsull'auto del negozio.{PAGE}Secondo me un'auto grande\ne bianca come il tofu\nsarebbe perfetta!"
+  },
+  {
+    "id": 127,
+    "jp": "$x010$a008チェリーちゃんも\nまめ太くんと　おなじ\nしろい　くるまがいいみたい。",
+    "it": "$x010$a008Anche Cherry sembra\nvolere un'auto bianca,\nproprio come Mameta!"
+  },
+  {
+    "id": 128,
+    "jp": "あかねちゃんは\nどんな　くるまが\nいいのかな？{PAGE}それじゃあ　またね。",
+    "it": "Chissà quale auto\nsceglierà Akane alla fine?{PAGE}Allora a presto!"
+  },
+  {
+    "id": 130,
+    "jp": "きょうも　ともだちと\nたくさん　あそびたいな。",
+    "it": "Anche oggi voglio giocare\ntanto con gli amici!"
+  },
+  {
+    "id": 131,
+    "jp": "こんにちは！{PAGE}そうだ！\nあたらしい　くるまが\nきまったの！{PAGE}まめゴマのかたちをした\n「まめゴマカー」なんだ♪{PAGE}まめ太みたいで\nきにいってるの！{PAGE}{PLAYER}の\nアイデアも　さんこうになったよ。{PAGE}おれいに　このおきがえをあげるね！",
+    "it": "Ciao!{PAGE}Indovina? Abbiamo scelto\nla nostra nuova auto!{PAGE}Ha la forma di un\nMamegoma: è la\n«Mamegoma Car»♪{PAGE}Somiglia proprio a Mameta\ne mi piace tantissimo!{PAGE}Anche la tua idea mi è\nstata utile, {PLAYER}.{PAGE}Per ringraziarti ti regalo\nquesto vestitino!"
+  },
+  {
+    "id": 132,
+    "jp": "アクセサリー　からだの\nイルカ・クリームを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\nDelfino crema!"
+  },
+  {
+    "id": 134,
+    "jp": "きょうも　いいてんきだね。",
+    "it": "Anche oggi è una\nbellissima giornata!"
+  },
+  {
+    "id": 135,
+    "jp": "あら!\nおひさしぶりですわ！{PAGE}$e02サマンサちゃんの　おきがえを\nさがしているのですけど・・・{PAGE}キュートでクールなもの\nごぞんじ？{PAGE}$e00{MAMEGOMA}は\nどんな　おきがえが　おすきですの？",
+    "it": "Oh!\nQuanto tempo!{PAGE}$e02Sto cercando un nuovo\nvestitino per Samantha…{PAGE}Conosci qualcosa che sia\ncute e cool allo stesso\ntempo?{PAGE}$e00Che genere di vestitini\npiacciono a {MAMEGOMA}?"
+  },
+  {
+    "id": 136,
+    "jp": "あら!\nおひさしぶりですわ！{PAGE}$e02サマンサちゃんの　おきがえを\nさがしているのですけど・・・{PAGE}キュートでクールなもの\nごぞんじ？{PAGE}$e00ベイビー\n{MAMEGOMA}は\nどんな　おきがえが　おすきですの？",
+    "it": "Oh!\nQuanto tempo!{PAGE}$e02Sto cercando un nuovo\nvestitino per Samantha…{PAGE}Conosci qualcosa che sia\ncute e cool allo stesso\ntempo?{PAGE}$e00Che genere di vestitini\npiacciono al baby\n{MAMEGOMA}?"
+  },
+  {
+    "id": 137,
+    "jp": "プリティーなの！\nエレガントなの！{CHOICE}うーん。\n{MAMEGOMA}は\nプリティーなのが　おすきですのね。{PAGE}さんこうに　させて　いただきますわ。\nそうそう！\nこれを　あげますわ。{CHOICE}エレガント！\n{MAMEGOMA}に\nあっているかも　しれませんわ。{PAGE}そうだわ！\nこれを　あげますわ。",
+    "it": "Qualcosa di grazioso!\nQualcosa di elegante!{CHOICE}Mmm… Quindi a {MAMEGOMA}\npiacciono i vestitini\ngraziosi!{PAGE}Ne terrò conto, grazie.\nAh, giusto!\nTi regalo questo!{CHOICE}Elegante! Forse starebbe\nbenissimo anche a\n{MAMEGOMA}!{PAGE}Oh, giusto!\nTi regalo questo!"
+  },
+  {
+    "id": 138,
+    "jp": "プリティーなの！\nエレガントなの！{CHOICE}{MAMEGOMA}に\nぴったりな　チョイスですわね。{PAGE}そうだわ！\nこれを　あげますわ。{CHOICE}うーん。\nすきなものと　にあうものは\nちがったりしますわね・・・。{PAGE}そうそう！\nこれを　あげますわ。",
+    "it": "Qualcosa di grazioso!\nQualcosa di elegante!{CHOICE}Una choice perfetta per\n{MAMEGOMA}, direi!{PAGE}Oh, giusto!\nTi regalo questo!{CHOICE}Mmm… A volte ciò che ci\npiace e ciò che ci sta\nbene sono cose diverse…{PAGE}Ah, giusto!\nTi regalo questo!"
+  },
+  {
+    "id": 139,
+    "jp": "たべものの　ケーキを\nもらいました。{CHOICE}アクセサリー　からだの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTorta!{CHOICE}Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!"
+  },
+  {
+    "id": 140,
+    "jp": "アクセサリー　からだの\n{ITEM}を\nもらいました。{CHOICE}たべものの　ケーキを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!{CHOICE}Hai ricevuto del cibo:\nTorta!"
+  },
+  {
+    "id": 142,
+    "jp": "まめゴマアイランドで\nなにして　あそぼうかなぁ～。",
+    "it": "A cosa potrei giocare\nsull'Isola Mamegoma…"
+  },
+  {
+    "id": 143,
+    "jp": "よお！　げんきか？{PAGE}そういえば　さっき　マリエちゃんが\nサマンサちゃんの　あたらしい\nおきがえで　なやんでたぜ。{PAGE}キュートとか　クールとか\nいっていたけど・・・。{PAGE}オレは　カッコイイのが\nいいと　おもうなぁ～。",
+    "it": "Ehi! Come va?{PAGE}Prima ho visto Marie che\nnon sapeva che vestitino\nprendere per Samantha.{PAGE}Diceva «cute» di qua,\n«cool» di là…{PAGE}Io invece penso che un\nlook grintoso sia il\nmigliore!"
+  },
+  {
+    "id": 144,
+    "jp": "$x010$a013ソーダにも\nカッコイイおきがえを\nきせたいな！",
+    "it": "$x010$a013Voglio far mettere un\nvestitino super figo\nanche a Soda!"
+  },
+  {
+    "id": 145,
+    "jp": "それじゃあ　またな！",
+    "it": "Allora ci si vede!"
+  },
+  {
+    "id": 147,
+    "jp": "ハロー！{PAGE}そうそう　このまえ　きいた\nサマンサちゃんの　おきがえ\nいいのが　みつかりましたの！",
+    "it": "Hello!{PAGE}Sai quel vestitino per\nSamantha di cui ti\nparlavo? Ne ho trovato\nuno magnifico!"
+  },
+  {
+    "id": 148,
+    "jp": "$x010$a008サマンサちゃんも\nよろこんでいますわ。",
+    "it": "$x010$a008Anche Samantha ne è\nentusiasta!"
+  },
+  {
+    "id": 149,
+    "jp": "こんど　コンテストに\nきせて　いきますわ♪{PAGE}サマンサちゃんの　ステキなすがたを\nしっかり　みてくださいね♪{PAGE}おれいに　サマンサちゃんの\nおきがえを　わけて　あげますわ！",
+    "it": "Glielo farò indossare alla\nprossima gara♪{PAGE}Mi raccomando, ammira\nquanto sarà splendida\nSamantha♪{PAGE}Per ringraziarti, ti do\nuno dei vestitini di\nSamantha!"
+  },
+  {
+    "id": 150,
+    "jp": "アクセサリー　からだの\nおひめさまのふくを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\nAbito da principessa!"
+  },
+  {
+    "id": 152,
+    "jp": "まめゴマアイランドで\nなにして　あそぼうかなぁ～。",
+    "it": "A cosa potrei giocare\nsull'Isola Mamegoma…"
+  },
+  {
+    "id": 153,
+    "jp": "ガァ！　ガァ!　ガァ！",
+    "it": "Qua! Qua! Qua!"
+  },
+  {
+    "id": 154,
+    "jp": "{PLAYER}\nこんにちは。",
+    "it": "Ciao, {PLAYER}."
+  },
+  {
+    "id": 155,
+    "jp": "ガァ！　ガァ！　ガァ！　ガァ！",
+    "it": "Qua! Qua! Qua! Qua!"
+  },
+  {
+    "id": 156,
+    "jp": "どうしたの？　タカヨシくん。\nなにを　さわいでいるの？",
+    "it": "Che succede, Takayoshi?\nPerché fai tutto questo\nbaccano?"
+  },
+  {
+    "id": 157,
+    "jp": "ガァ！　ガァ!　ガァ！",
+    "it": "Qua! Qua! Qua!"
+  },
+  {
+    "id": 158,
+    "jp": "タカヨシくん　さいきんとっても\nげんき　なんだよね。{PAGE}{PLAYER}\nたちがきてくれて\nきっと　うれしいんだと　おもうよ。{PAGE}じゃあ　またね！",
+    "it": "Ultimamente Takayoshi è\ndavvero pieno di energie.{PAGE}Penso proprio che sia\nfelice di vedere te e\nil tuo Mamegoma, {PLAYER}.{PAGE}Allora a presto!"
+  },
+  {
+    "id": 160,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 161,
+    "jp": "ガァ！　ガァ!",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 162,
+    "jp": "ガァ！　ガァ!",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 163,
+    "jp": "タカヨシくんと　おさんぽを\nしてたんだ。{PAGE}{MAMEGOMA}も\nとっても　きもち　よさそうだね。{PAGE}それじゃあ　また\nまめゴマアイランドでね！",
+    "it": "Stavo facendo una\npasseggiata con Takayoshi.{PAGE}Anche {MAMEGOMA} sembra\ngodersela proprio!{PAGE}Allora ci vediamo\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 165,
+    "jp": "まめゴマアイランドで\nなにして　あそぼうかなぁ～。",
+    "it": "A cosa potrei giocare\nsull'Isola Mamegoma…"
+  },
+  {
+    "id": 166,
+    "jp": "ガァ！　ガァ!　ガァ！　ガァ!",
+    "it": "Qua! Qua! Qua! Qua!"
+  },
+  {
+    "id": 167,
+    "jp": "ガァ！　ガァ！",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 168,
+    "jp": "タカヨシくんは\nいつもげんきなんだよ。{PAGE}しごとが　いそがしいとき\nはげまして　くれてるような\nきがする　ことがあるんだよ。",
+    "it": "Takayoshi è sempre così\npieno di energie!{PAGE}Quando ho tanto lavoro,\nmi sembra quasi che\nprovi a farmi coraggio."
+  },
+  {
+    "id": 169,
+    "jp": "ガァ！　ガァ！　ガァ！",
+    "it": "Qua! Qua! Qua!"
+  },
+  {
+    "id": 170,
+    "jp": "{PLAYER}と\n{MAMEGOMA}も{PAGE}すてきな　パートナーに\nなれると　いいね！{PAGE}ん？　これをあげるのかな？",
+    "it": "Spero che anche tu,\n{PLAYER}, e {MAMEGOMA}{PAGE}diventiate una coppia\nmeravigliosa!{PAGE}Mh? Vuoi regalare questo?"
+  },
+  {
+    "id": 171,
+    "jp": "おうたの　おしょうがつを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nCapodanno!"
+  },
+  {
+    "id": 173,
+    "jp": "まめゴマアイランド　たのしみだな♪",
+    "it": "Non vedo l'ora di andare\nsull'Isola Mamegoma♪"
+  },
+  {
+    "id": 174,
+    "jp": "こんにちは！{PAGE}ちょっと\nそうだんが　あるんです。{PAGE}コンテストにむけて\nキャンディーちゃんの\nおきがえを　つくったんですけど・・・{PAGE}{MAMEGOMA}には\nどんな　おきがえを　きせていますか？",
+    "it": "Ciao!{PAGE}Avrei bisogno di un\npiccolo consiglio.{PAGE}Ho creato un vestitino\nper Candy in vista della\ngara, ma…{PAGE}Tu che genere di vestitini\nfai indossare a\n{MAMEGOMA}?"
+  },
+  {
+    "id": 175,
+    "jp": "こんにちは！{PAGE}ちょっと\nそうだんが　あるんです。{PAGE}コンテストにむけて\nキャンディーちゃんの\nおきがえを　つくったんですけど・・・{PAGE}あかちゃんの\n{MAMEGOMA}には\nどんな　おきがえを　きせていますか？",
+    "it": "Ciao!{PAGE}Avrei bisogno di un\npiccolo consiglio.{PAGE}Ho creato un vestitino\nper Candy in vista della\ngara, ma…{PAGE}Che genere di vestitini\nfai indossare al cucciolo\n{MAMEGOMA}?"
+  },
+  {
+    "id": 176,
+    "jp": "キラピカなおきがえ！\nシンプルなおきがえ！{CHOICE}キラピカな　おきがえですね・・・。{PAGE}さんこうに　なりました。\nこれを　あげますね。{CHOICE}$e00{MAMEGOMA}には\nシンプルなのが　にあいそうですね。{PAGE}さんこうに　なりました。\nこれを　あげますね。",
+    "it": "Uno scintillante!\nUno bello semplice!{CHOICE}Un vestitino scintillante,\neh…{PAGE}Grazie, mi sei stato di\ngrande aiuto. Tieni!{CHOICE}$e00In effetti a {MAMEGOMA}\nuno stile semplice\nstarebbe benissimo.{PAGE}Grazie, mi sei stato di\ngrande aiuto. Tieni!"
+  },
+  {
+    "id": 177,
+    "jp": "キラピカなおきがえ！\nシンプルなおきがえ！{CHOICE}{MAMEGOMA}には\nキラピカな　おきがえも\nにあいそうですね。{PAGE}さんこうに　なりました。\nこれを　あげますね。{CHOICE}シンプルって　いがいと\nむずかしいですよね。{PAGE}$e00さんこうに　なりました。\nこれを　あげますね。",
+    "it": "Uno scintillante!\nUno bello semplice!{CHOICE}In effetti a {MAMEGOMA}\nstarebbe bene anche uno\nscintillante!{PAGE}Grazie, mi sei stato di\ngrande aiuto. Tieni!{CHOICE}Fare qualcosa di semplice\nè più difficile di quanto\nsembri, vero?{PAGE}$e00Grazie, mi sei stato di\ngrande aiuto. Tieni!"
+  },
+  {
+    "id": 178,
+    "jp": "たべものの　プリンを\nもらいました。{CHOICE}アクセサリー　からだの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nBudino!{CHOICE}Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!"
+  },
+  {
+    "id": 179,
+    "jp": "アクセサリー　からだの\n{ITEM}を\nもらいました。{CHOICE}たべものの　プリンを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!{CHOICE}Hai ricevuto del cibo:\nBudino!"
+  },
+  {
+    "id": 181,
+    "jp": "きょうは　まめゴマアイランドで\nなにして　あそぼうかな？",
+    "it": "Chissà cosa faremo oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 182,
+    "jp": "こんにちは！{PAGE}ひかるくんが　おきがえを\nなんども　おなおし　していたよ。{PAGE}いろんな　ところが\nきになってるみたい。{PAGE}{PLAYER}が\nアドバイスしてあげたの？{PAGE}それなら　あんしんだね。",
+    "it": "Ciao!{PAGE}Ho visto Hikaru ritoccare\nil suo vestitino un sacco\ndi volte.{PAGE}Sembra che ci siano tanti\ndettagli che lo\npreoccupano.{PAGE}Gli hai dato un consiglio\ntu, {PLAYER}?{PAGE}Allora posso stare\ntranquilla!"
+  },
+  {
+    "id": 184,
+    "jp": "まめゴマアイランドで\nいっぱい　あそびたいな。",
+    "it": "Voglio giocare tantissimo\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 185,
+    "jp": "やあ！　こんにちは！{PAGE}キャンディーちゃんの　おきがえ\nやっと　きまりましたよ！{PAGE}みんなに　たくさんアイデアを\nだして　もらったから\nとても　うれしかったですよ♪{PAGE}{PLAYER}にも\nアイデアを　もらったから\nおれいに　これを　あげますね！",
+    "it": "Ehi! Ciao!{PAGE}Ho finalmente finito il\nvestitino per Candy!{PAGE}Tutti mi hanno dato tante\nidee, ne sono davvero\nfelice♪{PAGE}Grazie anche a te,\n{PLAYER}! Per ringraziarti\nti regalo questo!"
+  },
+  {
+    "id": 186,
+    "jp": "アクセサリー　からだの\nクマノミを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\nPesce pagliaccio!"
+  },
+  {
+    "id": 188,
+    "jp": "どう？　これ！\nまめ太のおきがえ　つくってみたんだ。",
+    "it": "Che te ne pare?\nHo cucito un vestitino\nper Mameta!"
+  },
+  {
+    "id": 189,
+    "jp": "なれないから　くろうしたけど\nがんばって　つくってみたんだ。{PAGE}もっと　よくなるように\nがんばってみるね。",
+    "it": "Non ci sono abituata, quindi\nè stata dura, ma ce l'ho\nmessa tutta!{PAGE}Mi impegnerò per farlo\nvenire ancora meglio!"
+  },
+  {
+    "id": 191,
+    "jp": "{PLAYER}\nこんにちは！{PAGE}おねえちゃんが\nまめたんの　おきがえを\nず～っと　なおしてるの。{PAGE}{MAMEGOMA}は\nどんな　おきがえが　すきなの？",
+    "it": "Ciao, {PLAYER}!{PAGE}Mia sorella sta ritoccando\nil vestitino di Mametan\nda un sacco di tempo!{PAGE}A {MAMEGOMA} che tipo\ndi vestitini piacciono?"
+  },
+  {
+    "id": 192,
+    "jp": "{PLAYER}\nこんにちは！{PAGE}おねえちゃんが\nまめたんの　おきがえを\nず～っと　なおしてるの。{PAGE}あかちゃんの\n{MAMEGOMA}は\nどんな　おきがえが　すきなの？",
+    "it": "Ciao, {PLAYER}!{PAGE}Mia sorella sta ritoccando\nil vestitino di Mametan\nda un sacco di tempo!{PAGE}Al cucciolo {MAMEGOMA}\nche tipo di vestitini\npiacciono?"
+  },
+  {
+    "id": 193,
+    "jp": "どうぶつきぐるみ\nいろいろなくみあわせ{CHOICE}そっかぁ～。\nどうぶつきぐるみは　かわいいよね。{PAGE}おねえちゃんに　おしえてみるね。{PAGE}これ　アドバイスのおれい。{CHOICE}いろいろ　くみあわせるの？{PAGE}ちょっと　むずかしそうだけど\nおねえちゃんに　おしえてみるね。{PAGE}これ　アドバイスのおれい。",
+    "it": "Costumi da animaletto\nAbbinamenti vari{CHOICE}Capisco! I costumi da\nanimaletto sono davvero\ncarini!{PAGE}Lo dirò subito a mia\nsorella!{PAGE}Ecco un regalino per il\nconsiglio!{CHOICE}Abbinare tante cose\ndiverse?{PAGE}Sembra un po' difficile,\nma lo dirò a mia sorella!{PAGE}Ecco un regalino per il\nconsiglio!"
+  },
+  {
+    "id": 194,
+    "jp": "どうぶつきぐるみ\nいろいろなくみあわせ{CHOICE}どうぶつきぐるみかぁ・・・。{PAGE}いちおう　おねえちゃんに\nおしえてみるね。{PAGE}これ　アドバイスのおれい。{CHOICE}いろいろ　くみあわせてみれば\nいいのも　みつかるかもね。{PAGE}これ　アドバイスのおれい。",
+    "it": "Costumi da animaletto\nAbbinamenti vari{CHOICE}Costumi da animaletto…{PAGE}Va bene, lo riferirò\ncomunque a mia sorella!{PAGE}Ecco un regalino per il\nconsiglio!{CHOICE}Abbinando un po' di cose\nforse trova l'idea giusta!{PAGE}Ecco un regalino per il\nconsiglio!"
+  },
+  {
+    "id": 195,
+    "jp": "アクセサリー　からだの\n{ITEM}を\nもらいました。{CHOICE}たべものの　いくらを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!{CHOICE}Hai ricevuto del cibo:\nUova di salmone!"
+  },
+  {
+    "id": 196,
+    "jp": "たべものの\nマグロのさしみを\nもらいました。{CHOICE}アクセサリー　からだの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nSashimi di tonno!{CHOICE}Hai ricevuto l'accessorio\nper il corpo:\n{ITEM}!"
+  },
+  {
+    "id": 198,
+    "jp": "こんにちは！{PAGE}そういえば　あかねちゃんの\nまめ太くんのおきがえ\nまだ　きまらない　みたいなの。{PAGE}すっごく　なやんでいたから\nちょっと　しんぱい・・・。{PAGE}そうだ！　わたしがつくった\nおきがえ　あげるね。{PAGE}あかねちゃんの　おきがえも\nはやく　きまるといいね。",
+    "it": "Ciao!{PAGE}A proposito, sembra che\nAkane non abbia ancora\ndeciso il vestitino per\nMameta.{PAGE}Era così pensierosa che\nmi preoccupa un po'…{PAGE}Ah, giusto! Ti regalo un\nvestitino che ho fatto io.{PAGE}Spero che anche Akane\ntrovi presto l'idea giusta!"
+  },
+  {
+    "id": 199,
+    "jp": "アクセサリー　からだの\nあざらし・しろを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\nFoca bianca!"
+  },
+  {
+    "id": 201,
+    "jp": "こんにちは！{PAGE}おねえちゃんが\nいなくなっちゃったの！\nどこ　いったのかなぁ～？{PAGE}おきがえが　うまくできないから\nかなしく　なったのかなぁ～。{PAGE}もうすこし　さがしてみるね。\nそれじゃあ　またね。",
+    "it": "Ciao!{PAGE}Mia sorella è sparita!\nDove sarà andata?!{PAGE}Forse si è intristita\nperché il vestitino non\nle veniva bene…{PAGE}Continuo a cercarla.\nAllora a dopo!"
+  },
+  {
+    "id": 203,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 204,
+    "jp": "$e00ハロー！{PAGE}$e02ききました？\nあかねちゃんの　おきがえの　しんさく。\nなかなか　できないみたいですの。{PAGE}そんなに　なやんでいるのでしたら\nサマンサちゃんのを\nわけて　あげましたのに。{PAGE}$e00それじゃあ　シ～ユ～。",
+    "it": "$e00Hello!{PAGE}$e02Hai sentito? Sembra che\nAkane non riesca a finire\nil suo nuovo vestitino.{PAGE}Se è così in difficoltà,\nle avrei volentieri dato\nuno di quelli di Samantha!{PAGE}$e00Allora… see you!"
+  },
+  {
+    "id": 206,
+    "jp": "こんにちは！{PAGE}しんぱいさせて　ごめんね。\nなかなか　いいのが　できなくて\nおちこんじゃってたんだ・・・。",
+    "it": "Ciao!{PAGE}Scusa se ti ho fatto\npreoccupare. Non riuscivo\na farne uno carino e mi\nero buttata un po' giù…"
+  },
+  {
+    "id": 207,
+    "jp": "でもね　できたの！\nまめ太の　おきがえの　しんさく♪{PAGE}こんなに　かわいくできて　\nわれながら　じょうでき♪",
+    "it": "Ma alla fine ce l'ho fatta!\nEcco il nuovo vestitino\nper Mameta♪{PAGE}È venuto così carino che\nne sono proprio fiera♪"
+  },
+  {
+    "id": 208,
+    "jp": "おなじのを　たくさん　つくったから\nわけているの！{PAGE}{PLAYER}にも\nあげるね♪",
+    "it": "Ne ho fatti tanti uguali\ne li sto regalando in giro!{PAGE}Uno è anche per te,\n{PLAYER}♪"
+  },
+  {
+    "id": 209,
+    "jp": "アクセサリー　からだの\nしんかんせんを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nper il corpo:\nShinkansen!"
+  },
+  {
+    "id": 211,
+    "jp": "こんにちは・・・{PAGE}$e02キャンディーちゃんのようすが\nさいきんへんなんですよ。{PAGE}きゅうに　さわぎだしたりして・・・\nこいをしているんでしょうか？{PAGE}こいをすると　おちつかなくなるって\nいうじゃないですか。{PAGE}{MAMEGOMA}は\nそういうこと　ありますか？",
+    "it": "Ciao…{PAGE}$e02Ultimamente Candy si\ncomporta in modo strano.{PAGE}All'improvviso si agita\ntutta… Non sarà mica\ninnamorata?{PAGE}Si dice che quando ci si\ninnamora non si riesce\na stare tranquilli.{PAGE}Succede mai anche a\n{MAMEGOMA}?"
+  },
+  {
+    "id": 212,
+    "jp": "こんにちは・・・{PAGE}$e02キャンディーちゃんのようすが\nさいきんへんなんですよ。{PAGE}きゅうに　さわぎだしたりして・・・\nこいをしているんでしょうか？{PAGE}こいをすると　おちつかなくなるって\nいうじゃないですか。{PAGE}あかちゃんの\n{MAMEGOMA}は\nそういうこと　ありますか？",
+    "it": "Ciao…{PAGE}$e02Ultimamente Candy si\ncomporta in modo strano.{PAGE}All'improvviso si agita\ntutta… Non sarà mica\ninnamorata?{PAGE}Si dice che quando ci si\ninnamora non si riesce\na stare tranquilli.{PAGE}Succede mai anche al\ncucciolo {MAMEGOMA}?"
+  },
+  {
+    "id": 213,
+    "jp": "おちつかないことはあるよ\nまったくないよ{CHOICE}{MAMEGOMA}も\nそんなことが　あるんですか。\nちょっと　いがいですね。{PAGE}$e00さんこうに　なりました。\nそうだ。\nこれ　あげますね。{CHOICE}そうなんですか。\nキャンディーちゃんのは　やっぱり\nこいなのかなぁ・・・。{PAGE}$e00さんこうに　なりました。\nそうだ！\nこれ　あげますね。",
+    "it": "A volte è agitato\nNo, mai successo{CHOICE}Anche {MAMEGOMA} fa così?\nNon me l'aspettavo!{PAGE}$e00Grazie, mi è stato utile.\nAh, tieni questo!{CHOICE}Capisco… Allora forse\nCandy è davvero\ninnamorata…{PAGE}$e00Grazie, mi è stato utile.\nAh, tieni questo!"
+  },
+  {
+    "id": 214,
+    "jp": "おちつかないことはあるよ\nまったくないよ{CHOICE}それは　やっぱり\nこいなんでしょうか？{PAGE}$e00うーん。\nさんこうに　なりました。{PAGE}そうだ！\nこれを　あげますね。{CHOICE}なるほど・・・。{PAGE}$e00さんこうに　なりました。\nそうだ！\nこれを　あげますね。",
+    "it": "A volte è agitato\nNo, mai successo{CHOICE}Allora è davvero amore?!{PAGE}$e00Mmm… Grazie,\nmi è stato utile.{PAGE}Ah, tieni questo!{CHOICE}Capisco…{PAGE}$e00Grazie, mi è stato utile.\nAh, tieni questo!"
+  },
+  {
+    "id": 215,
+    "jp": "たべものの　おとうふプリンを\nもらいました。{CHOICE}たべものの　おからケーキを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nBudino di tofu!{CHOICE}Hai ricevuto del cibo:\nTorta di okara!"
+  },
+  {
+    "id": 216,
+    "jp": "たべものの　おからケーキを\nもらいました。{CHOICE}たべものの　おとうふプリンを\nもらいました。",
+    "it": "Hai ricevuto del cibo:\nTorta di okara!{CHOICE}Hai ricevuto del cibo:\nBudino di tofu!"
+  },
+  {
+    "id": 218,
+    "jp": "$e00こんにちは！{PAGE}$e02ひかるくんが　キャンディーちゃんの\nようすが　へんだって\nこまっていたけど　なんだろうね？{PAGE}え？　こいをしていたからなの？\nまめゴマも　こいをすると\nおちつかなくなるのかな？",
+    "it": "$e00Ciao!{PAGE}$e02Hikaru era preoccupato\nperché Candy si comporta\nin modo strano. Chissà\ncos'ha?{PAGE}Eh? È innamorata?\nAnche i Mamegoma si\nagitano quando si\ninnamorano?"
+  },
+  {
+    "id": 219,
+    "jp": "$x000$a001まめ太は・・・・{PAGE}うーん。\nまめ太には　あんまり\nかんけいなさそうかな。",
+    "it": "$x000$a001E Mameta…{PAGE}Mmm, direi che a Mameta\nnon riguarda proprio!"
+  },
+  {
+    "id": 220,
+    "jp": "$e01それじゃあ　またね。",
+    "it": "$e01Allora a presto!"
+  },
+  {
+    "id": 222,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 223,
+    "jp": "こんにちは！{PAGE}このまえ　そうだんした\nキャンディーちゃんのことですけど\nやっと　おちつきました♪{PAGE}こいが　おわったのかも\nしれませんね・・・。{PAGE}でも　いつもどおり\nげんきになったので\nホッと　していますよ！{PAGE}あっ！　そうだ！\nそうだんに　のってくれたおれいに\nこれを　あげますね！",
+    "it": "Ciao!{PAGE}Sai Candy, di cui ti\nparlavo l'altra volta?\nFinalmente si è calmata♪{PAGE}Forse la sua cotta\nè già finita…{PAGE}Comunque è tornata allegra\ncome sempre, che sollievo!{PAGE}Ah, giusto! Per ringraziarti\ndi avermi ascoltato,\nti regalo questo!"
+  },
+  {
+    "id": 224,
+    "jp": "おうたの　たなばたを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nTanabata!"
+  },
+  {
+    "id": 226,
+    "jp": "こんにちは！",
+    "it": "Ciao!"
+  },
+  {
+    "id": 227,
+    "jp": "$x000$a001きょうは\nハグレゴマのコも\nいっしょなんだよ。",
+    "it": "$x000$a001Oggi con me c'è anche\nun piccolo Haguregoma!"
+  },
+  {
+    "id": 228,
+    "jp": "ガァ！　ガァ!　ガァ！　ガァ!",
+    "it": "Qua! Qua! Qua! Qua!"
+  },
+  {
+    "id": 229,
+    "jp": "タカヨシくんは\nハグレゴマのコと\nしりあいだったみたいだね。{PAGE}それじゃあ　まめゴマアイランドで\nまってるね。",
+    "it": "Sembra che Takayoshi\nconoscesse già questo\nHaguregoma!{PAGE}Allora ti aspetto\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 231,
+    "jp": "こんにちは。",
+    "it": "Ciao."
+  },
+  {
+    "id": 232,
+    "jp": "$x000$a001きょうも　タカヨシくんと\nハグレゴマのコと\nいっしょなんだ。",
+    "it": "$x000$a001Anche oggi sono qui con\nTakayoshi e il piccolo\nHaguregoma."
+  },
+  {
+    "id": 233,
+    "jp": "ガァ！　ガァ!　ガァ！　ガァ!",
+    "it": "Qua! Qua! Qua! Qua!"
+  },
+  {
+    "id": 234,
+    "jp": "どうしたの？{PAGE}{MAMEGOMA}に\nハグレゴマのコのことを　きいてるの？{PAGE}{MAMEGOMA}は\nハグレゴマのコたちと\nなかよくなれそうかな？",
+    "it": "Che succede?{PAGE}Stai chiedendo a\n{MAMEGOMA} cosa pensa\ndell'Haguregoma?{PAGE}Pensi che {MAMEGOMA}\nriuscirà a fare amicizia\ncon gli Haguregoma?"
+  },
+  {
+    "id": 235,
+    "jp": "どうしたの？{PAGE}あかちゃんの\n{MAMEGOMA}に\nハグレゴマのコのことを　きいてるの？{PAGE}{MAMEGOMA}は\nハグレゴマのコたちと\nなかよくなれそうかな？",
+    "it": "Che succede?{PAGE}Stai chiedendo al cucciolo\n{MAMEGOMA} cosa pensa\ndell'Haguregoma?{PAGE}Pensi che {MAMEGOMA}\nriuscirà a fare amicizia\ncon gli Haguregoma?"
+  },
+  {
+    "id": 236,
+    "jp": "なかよくなれそう！\nうん　たぶん…{CHOICE}{MAMEGOMA}は\nハグレゴマのコたちとなかよく\nなれそうだね。{PAGE}そうだ！　これをあげるね。{CHOICE}{MAMEGOMA}も\nハグレゴマのコたちと\nいっしょに　あそんであげてね。{PAGE}そうだ　これをあげるね。",
+    "it": "Sì, di sicuro!\nSì, penso di sì…{CHOICE}Sembra proprio che\n{MAMEGOMA} andrà d'accordo\ncon gli Haguregoma!{PAGE}Ah, ti regalo questo!{CHOICE}Fai giocare anche\n{MAMEGOMA} insieme agli\nHaguregoma, ok?{PAGE}Ah, ti regalo questo!"
+  },
+  {
+    "id": 237,
+    "jp": "なかよくなれそう！\nうん　たぶん…{CHOICE}{MAMEGOMA}も\nハグレゴマのコたちと\nいっしょに　あそんであげてね。{PAGE}そうだ　これをあげるね。{CHOICE}{MAMEGOMA}は\nハグレゴマのコたちとなかよく\nなれそうだね。{PAGE}そうだ！　これをあげるね。",
+    "it": "Sì, di sicuro!\nSì, penso di sì…{CHOICE}Fai giocare anche\n{MAMEGOMA} insieme agli\nHaguregoma, ok?{PAGE}Ah, ti regalo questo!{CHOICE}Sembra proprio che\n{MAMEGOMA} andrà d'accordo\ncon gli Haguregoma!{PAGE}Ah, ti regalo questo!"
+  },
+  {
+    "id": 238,
+    "jp": "インテリア　かべがみの\n{ITEM}を\nもらいました。{CHOICE}インテリア　ゆかの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto un arredo\n(carta da parati):\n{ITEM}!{CHOICE}Hai ricevuto un arredo\n(pavimento):\n{ITEM}!"
+  },
+  {
+    "id": 239,
+    "jp": "インテリア　ゆかの\n{ITEM}を\nもらいました。{CHOICE}インテリア　かべがみの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto un arredo\n(pavimento):\n{ITEM}!{CHOICE}Hai ricevuto un arredo\n(carta da parati):\n{ITEM}!"
+  },
+  {
+    "id": 241,
+    "jp": "ガァ！　ガァ!",
+    "it": "Qua! Qua!"
+  },
+  {
+    "id": 242,
+    "jp": "こんにちは。\nタカヨシくんの　きげんが\nいつもより　いいみたいだなぁ。{PAGE}なにか　いいことあったのかな？",
+    "it": "Ciao.\nTakayoshi sembra di umore\nancora migliore del solito.{PAGE}Sarà successo qualcosa\ndi bello?"
+  },
+  {
+    "id": 243,
+    "jp": "えっ？\nこれを　{PLAYER}に\nあげるのかな？",
+    "it": "Eh?\nVuoi regalare questo\na {PLAYER}?"
+  },
+  {
+    "id": 244,
+    "jp": "おうたの　うみを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nIl mare!"
+  },
+  {
+    "id": 246,
+    "jp": "ハロー！",
+    "it": "Hello!"
+  },
+  {
+    "id": 247,
+    "jp": "$x000$a008マリエのサマンサちゃんは\nベリー　スペシャル　レアな\nはーとゴマなんですの！{PAGE}マリエが　だいじにそだてたから\nすてきな　レディになってますの。",
+    "it": "$x000$a008La Samantha di Marie è\nuna very special e rara\nCuoregoma!{PAGE}Poiché Marie la cresce con\ntanta cura, è diventata\nuna vera lady!"
+  },
+  {
+    "id": 248,
+    "jp": "{MAMEGOMA}は\nサマンサちゃんのこと\nどう　おもってるのかしら？",
+    "it": "Chissà cosa pensa\n{MAMEGOMA} di Samantha?"
+  },
+  {
+    "id": 249,
+    "jp": "ベィビー　{MAMEGOMA}は\nサマンサちゃんのこと\nどう　おもってるのかしら？",
+    "it": "Chissà cosa pensa il baby\n{MAMEGOMA} di Samantha?"
+  },
+  {
+    "id": 250,
+    "jp": "あこがれてる　みたい\nだいすき　みたい{CHOICE}サマンサちゃんのよさが\nわかってくれて　ハッピーですわ。{PAGE}そうだ！　これを　あげますわね。{CHOICE}まあ！\nとってもハッピーですわ。{PAGE}そうだ！　これを　あげますわね。",
+    "it": "Sembra ammirarla\nSembra adorarla{CHOICE}Sono così happy che abbia\ncapito il fascino di\nSamantha!{PAGE}Oh, giusto! Ti regalo\nquesto!{CHOICE}Oh, cielo!\nSono davvero happy!{PAGE}Oh, giusto! Ti regalo\nquesto!"
+  },
+  {
+    "id": 251,
+    "jp": "あこがれてる　みたい\nだいすき　みたい{CHOICE}{MAMEGOMA}に\nそう　おもってもらえると\nうれしいですわ。{PAGE}そうだ！　これを　あげますわね。{CHOICE}まあ！\nとってもハッピーですわ。{PAGE}まめゴマアイランドで\nあそびましょうね。{PAGE}そうだ！　これを　あげますわね。",
+    "it": "Sembra ammirarla\nSembra adorarla{CHOICE}Mi rende davvero felice\nche {MAMEGOMA} la pensi\ncosì!{PAGE}Oh, giusto! Ti regalo\nquesto!{CHOICE}Oh, cielo!\nSono davvero happy!{PAGE}Giochiamo insieme\nsull'Isola Mamegoma!{PAGE}Oh, giusto! Ti regalo\nquesto!"
+  },
+  {
+    "id": 252,
+    "jp": "アクセサリー　かおの\n{ITEM}を\nもらいました。{CHOICE}アクセサリー　あたまの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\nviso: {ITEM}!{CHOICE}Hai ricevuto l'accessorio\ntesta: {ITEM}!"
+  },
+  {
+    "id": 253,
+    "jp": "アクセサリー　あたまの\n{ITEM}を\nもらいました。{CHOICE}アクセサリー　かおの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\ntesta: {ITEM}!{CHOICE}Hai ricevuto l'accessorio\nviso: {ITEM}!"
+  },
+  {
+    "id": 255,
+    "jp": "やあ！　こんにちは！{PAGE}さっき　マリエちゃんが\nサマンサちゃんの\nじまんを　していましたよ。{PAGE}たしかに　はーとゴマは\nめずらしいですからね。",
+    "it": "Ehi! Ciao!{PAGE}Poco fa Marie si stava\nvantando della sua\nSamantha.{PAGE}In effetti un Mamegoma\nCuore è davvero raro."
+  },
+  {
+    "id": 256,
+    "jp": "$x010$a014でも　ぼくは\nじぶんの　キャンディーちゃんが\nいちばん　すきですよ。",
+    "it": "$x010$a014Ma per me la mia\nCandy resta sempre\nla più adorabile di tutte."
+  },
+  {
+    "id": 257,
+    "jp": "それじゃあ　また！",
+    "it": "Allora a presto!"
+  },
+  {
+    "id": 259,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 260,
+    "jp": "ハロー！",
+    "it": "Hello!"
+  },
+  {
+    "id": 261,
+    "jp": "$x000$a000さいきん　サマンサちゃんが\nまめゴマアイランドで\nだいにんきですの♪{PAGE}$x010$a005エレガント　アンド　ビューティフルな\nサマンサちゃんに\nみんな　きがついてくれたんですわ！",
+    "it": "$x000$a000Ultimamente Samantha è\ndiventata popolarissima\nsull'Isola Mamegoma♪{PAGE}$x010$a005Finalmente tutti si sono\naccorti di quanto sia\nelegante e bellissima!"
+  },
+  {
+    "id": 262,
+    "jp": "{PLAYER}も\nサマンサちゃんのよさが\nわかってくれてましたよね。{PAGE}これ　ほんの　きもちだけど\nうけとってくださる？",
+    "it": "Anche tu, {PLAYER},\nhai capito subito il\nfascino di Samantha.{PAGE}È solo un piccolo pensiero,\nma vorresti accettarlo?"
+  },
+  {
+    "id": 263,
+    "jp": "おうたの　きよしこのよるを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nAstro del Ciel!"
+  },
+  {
+    "id": 265,
+    "jp": "$e00こんにちは！{PAGE}$e02まめゴマがすきなおやつは\nなんだとおもう？{PAGE}まめ太は　おとうふが　だいすきなの！{PAGE}$e01なっとうは　どうかな？\nこんど　たべさせて　みようかな！{PAGE}$e00{MAMEGOMA}は\nなっとうすき？",
+    "it": "$e00Ciao!{PAGE}$e02Secondo te qual è la\nmerenda preferita dei\nMamegoma?{PAGE}Mameta va matto per\nil tofu!{PAGE}$e01Chissà se gli piacerebbe\nil natto? La prossima volta\nglielo farò assaggiare!{PAGE}$e00A {MAMEGOMA}\npiace il natto?"
+  },
+  {
+    "id": 266,
+    "jp": "$e00こんにちは！{PAGE}$e02まめゴマがすきなおやつは\nなんだとおもう？{PAGE}まめ太は　おとうふが　だいすきなの！{PAGE}$e01なっとうは　どうかな？\nこんど　たべさせて　みようかな！{PAGE}$e00あかちゃんの\n{MAMEGOMA}は\nなっとうすき？",
+    "it": "$e00Ciao!{PAGE}$e02Secondo te qual è la\nmerenda preferita dei\nMamegoma?{PAGE}Mameta va matto per\nil tofu!{PAGE}$e01Chissà se gli piacerebbe\nil natto? La prossima volta\nglielo farò assaggiare!{PAGE}$e00Al cucciolo {MAMEGOMA}\npiace il natto?"
+  },
+  {
+    "id": 267,
+    "jp": "すき！\nまだ　たべさせてない{CHOICE}そうなんだ！\nまめ太も　たべてくれるかな？{PAGE}それじゃあ　これあげるね。{CHOICE}そっかぁ～。{PAGE}これあげるから　たべさせてみて！",
+    "it": "Sì, gli piace!\nNon l'ha mai provato{CHOICE}Davvero?\nChissà se piacerà anche\na Mameta?{PAGE}Allora tieni, ti regalo\nquesto!{CHOICE}Capisco…{PAGE}Tieni, prova a fargli\nassaggiare questo!"
+  },
+  {
+    "id": 268,
+    "jp": "すき！\nまだ　たべさせてない{CHOICE}ほんと？{PAGE}それじゃあ　これあげるね。{CHOICE}そっかぁ～。{PAGE}おなじ　まめでできた\nこれ　あげるね。",
+    "it": "Sì, gli piace!\nNon l'ha mai provato{CHOICE}Sul serio?{PAGE}Allora tieni, ti regalo\nquesto!{CHOICE}Capisco…{PAGE}È fatto sempre con la soia,\ntieni, ti regalo questo!"
+  },
+  {
+    "id": 269,
+    "jp": "たべものの　まめかわやとうふを\nもらいました。{CHOICE}たべものの　なっとうを\nもらいました。",
+    "it": "Hai ricevuto il cibo:\nTofu Mamekawaya!{CHOICE}Hai ricevuto il cibo:\nNatto!"
+  },
+  {
+    "id": 270,
+    "jp": "たべものの　なっとうを\nもらいました。{CHOICE}たべものの　まめかわやとうふを\nもらいました。",
+    "it": "Hai ricevuto il cibo:\nNatto!{CHOICE}Hai ricevuto il cibo:\nTofu Mamekawaya!"
+  },
+  {
+    "id": 272,
+    "jp": "こんにちは！{PAGE}きのう　おねえちゃんが\nまめたんに　なっとうたべさせたの！{PAGE}$e02ゆいちゃんは　やめてって\nいったんだけど・・・{PAGE}まめたんは　ネバネバが\nきらいなの。{PAGE}$e00まめたんのごきげん　なおるかな？\nそれじゃあ　またね。",
+    "it": "Ciao!{PAGE}Ieri mia sorella ha fatto\nmangiare il natto a\nMametan!{PAGE}$e02Yui le aveva detto di\nnon farlo, ma…{PAGE}A Mametan non piacciono\nle cose appiccicose.{PAGE}$e00Tornerà di buon umore?\nAllora ciao, a presto!"
+  },
+  {
+    "id": 274,
+    "jp": "こんにちは！{PAGE}$e02まめ太に　なっとう　あげたんだけど\nネバネバが\nきらいだった　みたいなの。{PAGE}まめ太は　しばらく　いやがってたけど\nえだまめあげたら　ごきげんをなおして\nくれたんだ。{PAGE}$e01でも　あじは　きにいって\nくれてたみたい。{PAGE}$e00また　そうだんに　のってね。\nあ！　これをあげるね。",
+    "it": "Ciao!{PAGE}$e02Ho dato il natto a Mameta,\nma sembra che non ami\nla consistenza viscida.{PAGE}All'inizio non ne voleva\nsapere, ma con gli edamame\nè tornato di buon umore.{PAGE}$e01Però pare che il sapore\ngli sia piaciuto!{PAGE}$e00Chiedimi ancora consigli,\nmi raccomando! Ah, tieni!"
+  },
+  {
+    "id": 275,
+    "jp": "おうたの　ジングル・ベルを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nJingle Bells!"
+  },
+  {
+    "id": 277,
+    "jp": "ハロー！{PAGE}まめゴマアイランドの\nすいちゅうレースって\nたのしいですわよね。{PAGE}なにか　かつコツって\nありますの？{PAGE}それじゃあ　シ～ユ～！",
+    "it": "Hello!{PAGE}La gara di nuoto\ndell'Isola Mamegoma è\ndavvero divertente!{PAGE}Esiste qualche segreto\nper vincere?{PAGE}Allora, see you!"
+  },
+  {
+    "id": 279,
+    "jp": "よお！\nげんきか？{PAGE}ソーダが　まめゴマアイランドの\nすいちゅうレースで\nかてるように　とっくんしてたんだ。{PAGE}{MAMEGOMA}には\nどんな　さくせんが　いいとおもう？",
+    "it": "Ehi!\nCome va?{PAGE}Mi stavo allenando con\nSoda per vincere la gara\ndi nuoto sull'Isola.{PAGE}Per {MAMEGOMA}, quale\nstrategia pensi sia\nla migliore?"
+  },
+  {
+    "id": 280,
+    "jp": "よお！\nげんきか？{PAGE}ソーダが　まめゴマアイランドの\nすいちゅうレースで\nかてるように　とっくんしてたんだ。{PAGE}あかちゃんの　{MAMEGOMA}は\nまだ　できないか・・・{PAGE}ソーダには　どんな　\nさくせんが　いいとおもう？",
+    "it": "Ehi!\nCome va?{PAGE}Mi stavo allenando con\nSoda per vincere la gara\ndi nuoto sull'Isola.{PAGE}Il cucciolo {MAMEGOMA}\nforse è ancora piccolo…{PAGE}Per Soda, quale strategia\npensi sia la migliore?"
+  },
+  {
+    "id": 281,
+    "jp": "スタートダッシュ\nさいごのおいあげ{CHOICE}$e00なるほど！\nそういう　さくせんも\nありだな！{PAGE}$e01サンキュー！　おれいに\nこれを　やるよ。{CHOICE}$e01さいごに　おいぬくと\nきもちいいよな！{PAGE}$e00サンキュー！　おれいに\nこれを　やるよ。",
+    "it": "Scatto iniziale\nRimonta finale{CHOICE}$e00Capisco!\nAnche questa è una bella\nstrategia!{PAGE}$e01Grazie! Come ringraziamento\nti regalo questo.{CHOICE}$e01Sorpassare all'ultimo dà\nuna gran soddisfazione!{PAGE}$e00Grazie! Come ringraziamento\nti regalo questo."
+  },
+  {
+    "id": 282,
+    "jp": "スタートダッシュ\nさいごのおいあげ{CHOICE}$e01ぶっちぎりで\nかつと　うれしいよな！{PAGE}$e00サンキュー！　おれいに\nこれを　やるよ。{CHOICE}$e00なるほど！\nそういう　さくせんも\nありだな！{PAGE}$e01サンキュー！　おれいに\nこれを　やるよ。",
+    "it": "Scatto iniziale\nRimonta finale{CHOICE}$e01Vincere con un gran\nvantaggio è il massimo!{PAGE}$e00Grazie! Come ringraziamento\nti regalo questo.{CHOICE}$e00Capisco!\nAnche questa è una bella\nstrategia!{PAGE}$e01Grazie! Come ringraziamento\nti regalo questo."
+  },
+  {
+    "id": 283,
+    "jp": "たべものの　プリンを\nもらいました。{CHOICE}たべものの　ケーキを\nもらいました。",
+    "it": "Hai ricevuto il cibo:\nBudino!{CHOICE}Hai ricevuto il cibo:\nTorta!"
+  },
+  {
+    "id": 284,
+    "jp": "たべものの　ケーキを\nもらいました。{CHOICE}たべものの　プリンを\nもらいました。",
+    "it": "Hai ricevuto il cibo:\nTorta!{CHOICE}Hai ricevuto il cibo:\nBudino!"
+  },
+  {
+    "id": 286,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 287,
+    "jp": "よお！\nげんきか？{PAGE}このまえは　サンキューな！\nおかげで　いちばんに　なれたぜ！\n",
+    "it": "Ehi!\nCome va?{PAGE}Grazie per l'altra volta!\nCon il tuo consiglio siamo\narrivati primi!"
+  },
+  {
+    "id": 288,
+    "jp": "$x010$a014とっくんの　せいかがでて\nソーダもよろこんでたよ！",
+    "it": "$x010$a014L'allenamento ha dato\ni suoi frutti e Soda\nera felicissimo!"
+  },
+  {
+    "id": 289,
+    "jp": "これ　いちばんになった\nおれいだよ。",
+    "it": "Tieni, è un regalo per\nringraziarti della vittoria!"
+  },
+  {
+    "id": 290,
+    "jp": "おうたの　ゆきを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nNeve!"
+  },
+  {
+    "id": 292,
+    "jp": "まめゴマアイランド　たのしみだな♪",
+    "it": "Non vedo l'ora di andare\nsull'Isola Mamegoma♪"
+  },
+  {
+    "id": 293,
+    "jp": "こんにちは！{PAGE}まめゴマアイランドに　いくの？\nうたのひろばの　がっしょうって\nとっても　たのしいよね！{PAGE}うちのまめ太は　どのコと\nあいしょうが　いいかなぁ～。{PAGE}{MAMEGOMA}は\nどのコと　うたわせたい？",
+    "it": "Ciao!{PAGE}Vai sull'Isola Mamegoma?\nCantare in coro alla Piazza\ndel Canto è stupendo!{PAGE}Chissà con chi ha più\naffinità il mio Mameta…{PAGE}Tu con chi vorresti far\ncantare {MAMEGOMA}?"
+  },
+  {
+    "id": 294,
+    "jp": "こんにちは！{PAGE}まめゴマアイランドに　いくの？\nうたのひろばの　がっしょうって\nとっても　たのしいよね！{PAGE}うちのまめ太は　どのコと\nあいしょうが　いいかなぁ～。{PAGE}あかちゃんの　{MAMEGOMA}は\nどのコと　うたわせたい？",
+    "it": "Ciao!{PAGE}Vai sull'Isola Mamegoma?\nCantare in coro alla Piazza\ndel Canto è stupendo!{PAGE}Chissà con chi ha più\naffinità il mio Mameta…{PAGE}Tu con chi vorresti far\ncantare il cucciolo\n{MAMEGOMA}?"
+  },
+  {
+    "id": 295,
+    "jp": "まめ太くんかな！？\nチェリーちゃんかな！？{CHOICE}ほんと～？　うれしい♪\nこんど　まめゴマアイランドで\nうたってみようね。{PAGE}そうだ！　これ　あげるね。{CHOICE}なるほど～　チェリーちゃんの\nこえと　ピッタリかもね！{PAGE}そうだ！　これあげるね。",
+    "it": "Forse con Mameta!?\nForse con Cherry!?{CHOICE}Davvero? Che bello♪\nLa prossima volta cantiamo\nsull'Isola Mamegoma!{PAGE}Ah, giusto! Ti regalo\nquesto.{CHOICE}Capisco! Forse la sua voce\nsi sposa benissimo con\nquella di Cherry!{PAGE}Ah, giusto! Ti regalo\nquesto."
+  },
+  {
+    "id": 296,
+    "jp": "まめ太くんかな！？\nチェリーちゃんかな！？{CHOICE}ほんと？　うれしい！\nそういえば　{MAMEGOMA}は\nまめ太とちょっとにてるかもね。{PAGE}そうだ！　これ　あげるね。{CHOICE}そっか～\nこんど　まめゴマアイランドで\nうたってみるといいかもね！{PAGE}そうだ！　これあげるね。",
+    "it": "Forse con Mameta!?\nForse con Cherry!?{CHOICE}Davvero? Ne sono felice!\nA pensarci bene, {MAMEGOMA}\nsomiglia un po' a Mameta.{PAGE}Ah, giusto! Ti regalo\nquesto.{CHOICE}Capisco!\nLa prossima volta proviamo\na cantare sull'Isola!{PAGE}Ah, giusto! Ti regalo\nquesto."
+  },
+  {
+    "id": 298,
+    "jp": "こんにちは！{PAGE}まめゴマアイランドに　いくの？\nうたのひろばの　がっしょうが\nいつも　たのしみなの！{PAGE}チェリーちゃんは　まめ太くんと\nうたうのが　たのしいみたい。{PAGE}それじゃあ　またね。",
+    "it": "Ciao!{PAGE}Vai sull'Isola Mamegoma?\nNon vedo mai l'ora del coro\nalla Piazza del Canto!{PAGE}A Cherry piace tantissimo\ncantare insieme a Mameta.{PAGE}Allora ci vediamo!"
+  },
+  {
+    "id": 300,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 301,
+    "jp": "こんにちは！{PAGE}また　まめゴマアイランドで\nがっしょう　してきたの。{PAGE}チェリーちゃんは　まめ太くんと\nとっても　よく　うたえたよ！{PAGE}ほかのコとも　うまく　うたえたけど\nまめ太くんと　うたうときが\nいちばん　たのしそうだったよ♪{PAGE}そうだ！　これあげるね。\nうけとって。",
+    "it": "Ciao!{PAGE}Siamo appena tornate dal\ncoro sull'Isola Mamegoma.{PAGE}Cherry ha cantato benissimo\ninsieme a Mameta!{PAGE}Ha cantato bene con tutti,\nma con Mameta sembrava\nancora più felice♪{PAGE}Ah, tieni! Questo è per te,\naccettalo pure."
+  },
+  {
+    "id": 302,
+    "jp": "おうたの　ひなまつりを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nFesta delle Bambole!"
+  },
+  {
+    "id": 304,
+    "jp": "こんにちは。\n{PLAYER}の\n{MAMEGOMA}は　げんきそうだね。",
+    "it": "Ciao, {PLAYER}!\nIl tuo {MAMEGOMA} sembra\nproprio in forma!"
+  },
+  {
+    "id": 305,
+    "jp": "$x000$a005きょうは　レモンちゃんと\nおさんぽ　してたんだ！",
+    "it": "$x000$a005Oggi ero a fare una\npasseggiata con Lemon!"
+  },
+  {
+    "id": 306,
+    "jp": "まめゴマの　あかちゃんは\nまだ　わかっていないことが\nおおいんだ。{PAGE}それじゃあ　まめゴマアイランドで\nまっているね。",
+    "it": "Ci sono ancora tante cose\nche non sappiamo sui\ncuccioli di Mamegoma.{PAGE}Allora ti aspetto\nsull'Isola Mamegoma."
+  },
+  {
+    "id": 308,
+    "jp": "やあ！　こんにちは。",
+    "it": "Ehi! Ciao!"
+  },
+  {
+    "id": 309,
+    "jp": "$x010$a001きょうは　キャンディーちゃん\nうたのひろばで　おうたを\nうたっていたんですよ。",
+    "it": "$x010$a001Oggi Candy stava cantando\nuna bella canzone alla\nPiazza del Canto."
+  },
+  {
+    "id": 310,
+    "jp": "{MAMEGOMA}は\nどんな　うたが　すきなんですか？",
+    "it": "Che genere di canzoni\npiace a {MAMEGOMA}?"
+  },
+  {
+    "id": 311,
+    "jp": "あかちゃんの\n{MAMEGOMA}は\nどんな　うたが　すきなんですか？",
+    "it": "Che genere di canzoni\npiace al cucciolo\n{MAMEGOMA}?"
+  },
+  {
+    "id": 312,
+    "jp": "たのしい曲\nしずかな曲{CHOICE}{MAMEGOMA}には\nたのしい曲が　あってるとおもいます。{PAGE}こんど　キャンディーちゃんと\nデュエットしましょう！{PAGE}そうだ　これを　あげますね。{CHOICE}ちょっと　いがいですね。{PAGE}そうだ　これを　あげますね。",
+    "it": "Canzoni allegre\nCanzoni tranquille{CHOICE}Penso proprio che le canzoni\nallegre siano perfette per\n{MAMEGOMA}.{PAGE}La prossima volta facciamo\nun duetto con Candy!{PAGE}Ah, tieni, ti regalo questo.{CHOICE}È un po' sorprendente!{PAGE}Ah, tieni, ti regalo questo."
+  },
+  {
+    "id": 313,
+    "jp": "たのしい曲\nしずかな曲{CHOICE}ちょっと　いがいですね。{PAGE}そうだ　これを　あげますね。{CHOICE}{MAMEGOMA}には\nしずかな曲が　あってるとおもいます。{PAGE}こんど　キャンディーちゃんと\nデュエットしましょう！{PAGE}そうだ　これを　あげますね。",
+    "it": "Canzoni allegre\nCanzoni tranquille{CHOICE}È un po' sorprendente!{PAGE}Ah, tieni, ti regalo questo.{CHOICE}Penso proprio che le canzoni\ntranquille siano perfette\nper {MAMEGOMA}.{PAGE}La prossima volta facciamo\nun duetto con Candy!{PAGE}Ah, tieni, ti regalo questo."
+  },
+  {
+    "id": 314,
+    "jp": "アクセサリー　あたまの\n{ITEM}を\nもらいました。{CHOICE}たべものの　まめまーめを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\ntesta: {ITEM}!{CHOICE}Hai ricevuto il cibo:\nMamemaame!"
+  },
+  {
+    "id": 315,
+    "jp": "たべものの　まめまーめを\nもらいました。{CHOICE}アクセサリー　あたまの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto il cibo:\nMamemaame!{CHOICE}Hai ricevuto l'accessorio\ntesta: {ITEM}!"
+  },
+  {
+    "id": 317,
+    "jp": "こんにちは。",
+    "it": "Ciao."
+  },
+  {
+    "id": 318,
+    "jp": "$x010$a005さいきん　レモンちゃんが\nよく　うたを　うたうように\nなったんだ。{PAGE}こんど　レモンちゃんと　いっしょに\nおうたを　うたってね。",
+    "it": "$x010$a005Ultimamente Lemon ha preso\na cantare molto spesso.{PAGE}La prossima volta cantate\ninsieme a Lemon, va bene?"
+  },
+  {
+    "id": 319,
+    "jp": "そうだ。\nこの　ようふくを　あげるね。",
+    "it": "Ah, giusto.\nTi regalo questo vestitino."
+  },
+  {
+    "id": 320,
+    "jp": "アクセサリー　からだの\nはくちょうを\nもらいました。",
+    "it": "Hai ricevuto l'accessorio\ncorpo: Cigno!"
+  },
+  {
+    "id": 322,
+    "jp": "こんにちは！{PAGE}まめゴマアイランドで\nまいにち　だいすきな　まめゴマと\nいっしょに　あそべて　たのしいよね。{PAGE}なにか　あたらしい　あそびをしたら\nもっと　たのしくなりそうだよね。{PAGE}{MAMEGOMA}は\nどんな　あそびが　すきなの？",
+    "it": "Ciao!{PAGE}È bellissimo giocare ogni\ngiorno con i nostri amati\nMamegoma sull'Isola!{PAGE}Se inventassimo qualche\nnuovo gioco sarebbe ancora\npiù divertente, vero?{PAGE}A {MAMEGOMA} che tipo\ndi giochi piacciono?"
+  },
+  {
+    "id": 323,
+    "jp": "こんにちは！{PAGE}まめゴマアイランドで\nまいにち　だいすきな　まめゴマと\nいっしょに　あそべて　たのしいよね。{PAGE}なにか　あたらしい　あそびをしたら\nもっと　たのしくなりそうだよね。{PAGE}あかちゃんの　{MAMEGOMA}は\nどんな　あそびが　すきなの？",
+    "it": "Ciao!{PAGE}È bellissimo giocare ogni\ngiorno con i nostri amati\nMamegoma sull'Isola!{PAGE}Se inventassimo qualche\nnuovo gioco sarebbe ancora\npiù divertente, vero?{PAGE}Al cucciolo {MAMEGOMA}\nche giochi piacciono?"
+  },
+  {
+    "id": 324,
+    "jp": "こものをつかったあそび\nとにかくからだをうごかす！{CHOICE}{MAMEGOMA}が\nすきそうな　あそびだね。{PAGE}なんか　アイデアが\nうかびそう！{PAGE}おれいに　これを　あげるね。{CHOICE}{MAMEGOMA}にしては\nちょっと　いがいだね。{PAGE}これを　あげるね。",
+    "it": "Giochi con oggetti\nMuoversi tantissimo!{CHOICE}Sembra proprio un gioco\nadatto a {MAMEGOMA}!{PAGE}Mi sta venendo una bella\nidea!{PAGE}Per ringraziarti, ti regalo\nquesto!{CHOICE}Per {MAMEGOMA} è una\nscelta un po' inaspettata!{PAGE}Tieni, questo è per te."
+  },
+  {
+    "id": 325,
+    "jp": "こものをつかったあそび\nとにかくからだをうごかす！{CHOICE}{MAMEGOMA}にしては\nちょっと　いがいだね。{PAGE}これを　あげるね。{CHOICE}{MAMEGOMA}が\nすきそうな　あそびだね。{PAGE}なんか　アイデアが\nうかびそう！{PAGE}おれいに　これを　あげるね。",
+    "it": "Giochi con oggetti\nMuoversi tantissimo!{CHOICE}Per {MAMEGOMA} è una\nscelta un po' inaspettata!{PAGE}Tieni, questo è per te.{CHOICE}Sembra proprio un gioco\nadatto a {MAMEGOMA}!{PAGE}Mi sta venendo una bella\nidea!{PAGE}Per ringraziarti, ti regalo\nquesto!"
+  },
+  {
+    "id": 326,
+    "jp": "こものの\n{ITEM}を\nもらいました。{CHOICE}たべものの　ちゃまめを\nもらいました。",
+    "it": "Hai ricevuto l'oggetto:\n{ITEM}!{CHOICE}Hai ricevuto il cibo:\nChamame!"
+  },
+  {
+    "id": 327,
+    "jp": "たべものの　ちゃまめを\nもらいました。{CHOICE}こものの\n{ITEM}を\nもらいました。",
+    "it": "Hai ricevuto il cibo:\nChamame!{CHOICE}Hai ricevuto l'oggetto:\n{ITEM}!"
+  },
+  {
+    "id": 329,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 330,
+    "jp": "こんにちは！{PAGE}あかねちゃんが　あたらしいあそびを\nかんがえている　みたいなの。{PAGE}わたしは　いまのままでも\nたのしいと\nおもうんだけど・・・。{PAGE}それじゃあ　またね。",
+    "it": "Ciao!{PAGE}Sembra che Akane stia\npensando a un nuovo gioco.{PAGE}Per me è già divertentissimo\ncosì com'è, però…{PAGE}Allora a presto!"
+  },
+  {
+    "id": 332,
+    "jp": "ハロー！\nききましたわ！\nあたらしい　あそびのこと！{PAGE}$e01まめゴマアイランドは\nとても　たのしいけど\nもっと　たのしくなりそうですわね。{PAGE}そうだ！　これを　あげますわ。",
+    "it": "Hello!\nHo sentito la novità\nsul nuovo gioco!{PAGE}$e01L'Isola Mamegoma è già\ndivertente, ma così lo sarà\nancora di più!{PAGE}Oh, giusto! Ti regalo questo."
+  },
+  {
+    "id": 333,
+    "jp": "おうたの　かんきのうたを\nもらいました。",
+    "it": "Hai ricevuto la canzone:\nInno alla Gioia!"
+  },
+  {
+    "id": 335,
+    "jp": "おはよう！\nおはなみに　いこうよ。{PAGE}ぽかぽか　あたたかくて\nさいこうに　きぶんがいいよ。",
+    "it": "Buongiorno!\nAndiamo a vedere i ciliegi\nin fiore!{PAGE}C'è un tepore meraviglioso,\nmi sento davvero benissimo!"
+  },
+  {
+    "id": 336,
+    "jp": "$x013$a000$x110$a104おりこうな　{MAMEGOMA}は\nさくらのはなを　じっくり\nみていたよ。",
+    "it": "$x013$a000$x110$a104Il giudizioso {MAMEGOMA}\nha osservato a lungo i\nfiori di ciliegio."
+  },
+  {
+    "id": 337,
+    "jp": "$x014$a005$x110$a104わんぱくな　{MAMEGOMA}は\nさくらのはなを　みながら\nはしゃぎまわっていたよ。",
+    "it": "$x014$a005$x110$a104Il vivace {MAMEGOMA} ha\ngiocherellato tutto allegro\nsotto i ciliegi in fiore."
+  },
+  {
+    "id": 338,
+    "jp": "$x004$a005$x110$a104あまえんぼうの　{MAMEGOMA}は\nにこにこしながら\nさくらのきを　みていたよ。",
+    "it": "$x004$a005$x110$a104Il coccolone {MAMEGOMA}\nha guardato i ciliegi con\nun gran sorriso."
+  },
+  {
+    "id": 339,
+    "jp": "$x012$a000$x110$a104おおらかな　{MAMEGOMA}は\nさくらのはなを　ぼんやりと\nみつめていたよ。",
+    "it": "$x012$a000$x110$a104Il sereno {MAMEGOMA} ha\nammirato i fiori di ciliegio\ncon aria sognante."
+  },
+  {
+    "id": 340,
+    "jp": "$x004$a008$x110$a104しゃこうてきな　{MAMEGOMA}は\nおはなみに　きているひとに\nあいきょうを　ふりまいていたよ。",
+    "it": "$x004$a008$x110$a104Il socievole {MAMEGOMA} ha\nfatto mille moine a tutte\nle persone alla festa."
+  },
+  {
+    "id": 341,
+    "jp": "$x008$a000$x110$a104マイペースな　{MAMEGOMA}は\nおはなみの　ごちそうを\nもくもくと　たべていたよ。",
+    "it": "$x008$a000$x110$a104Lo spensierato {MAMEGOMA}\nha mangiato in silenzio\ntutte le bontà del picnic."
+  },
+  {
+    "id": 342,
+    "jp": "$x026$a002$x110$a104おっとりな　{MAMEGOMA}は\nごちそうを　たべて\nすぐに　ねていたよ。",
+    "it": "$x026$a002$x110$a104Il placido {MAMEGOMA} si è\naddormentato subito dopo\naver mangiato."
+  },
+  {
+    "id": 343,
+    "jp": "$x010$a005$x110$a104あかちゃんの　{MAMEGOMA}は\nまんかいの　さくらを　みて\nよろこんでいたよ。",
+    "it": "$x010$a005$x110$a104Il cucciolo {MAMEGOMA} era\nfelicissimo di vedere i\nciliegi in piena fioritura."
+  },
+  {
+    "id": 345,
+    "jp": "おはよう！\nきょうは　こどものひだから\nみんなで　あそぼうぜ！",
+    "it": "Buongiorno!\nOggi è la Festa dei Bambini,\ngiochiamo tutti insieme!"
+  },
+  {
+    "id": 346,
+    "jp": "$x023$a001$x110$a105おりこうな　{MAMEGOMA}は\nかぜにゆれる　こいのぼりを\nふしぎそうに　ながめていたよ。",
+    "it": "$x023$a001$x110$a105Il giudizioso {MAMEGOMA}\nammirava incuriosito le\ncarpe al vento."
+  },
+  {
+    "id": 347,
+    "jp": "$x013$a014$x110$a105わんぱくな　{MAMEGOMA}は\nこいのぼりに　のりたそうに\nしていたよ。",
+    "it": "$x013$a014$x110$a105Il vivace {MAMEGOMA}\nsembrava voler salire\nsulle carpe al vento."
+  },
+  {
+    "id": 348,
+    "jp": "$x023$a001$x110$a105あまえんぼうの　{MAMEGOMA}は\nこいのぼりの　おおきなくちが\nちょっと　こわいみたいだったよ。",
+    "it": "$x023$a001$x110$a105Il coccolone {MAMEGOMA}\naveva un po' paura delle\nbocche grandi delle carpe."
+  },
+  {
+    "id": 349,
+    "jp": "$x026$a000$x110$a105おおらかな　{MAMEGOMA}は\nこいのぼりを　みながら\nねむっちゃっていたよ。",
+    "it": "$x026$a000$x110$a105Il sereno {MAMEGOMA} si è\naddormentato guardando le\ncarpe al vento."
+  },
+  {
+    "id": 350,
+    "jp": "$x013$a005$x110$a105しゃこうてきな　{MAMEGOMA}は\nこいのぼりを　みて\nめを　キラキラさせていたよ。",
+    "it": "$x013$a005$x110$a105Il socievole {MAMEGOMA}\naveva gli occhi lucidi di\nstupore davanti alle carpe."
+  },
+  {
+    "id": 351,
+    "jp": "$x011$a001$x110$a105マイペースな　{MAMEGOMA}は\nこいのぼりよりも　かしわもちに\nきょうみしんしんだったよ。",
+    "it": "$x011$a001$x110$a105Lo spensierato {MAMEGOMA}\nera più interessato ai\nkashiwamochi che alle carpe."
+  },
+  {
+    "id": 352,
+    "jp": "$x014$a004$x110$a105おっとりな　{MAMEGOMA}は\nこいのぼりを　ほんものの\nさかなと　かんちがいしていたよ。",
+    "it": "$x014$a004$x110$a105Il placido {MAMEGOMA} ha\nscambiato le carpe al vento\nper dei veri pesci."
+  },
+  {
+    "id": 353,
+    "jp": "$x013$a006$x110$a105あかちゃんの　{MAMEGOMA}は\nおおきな　こいのぼりに\nちょっと　びっくりしていたよ。",
+    "it": "$x013$a006$x110$a105Il cucciolo {MAMEGOMA} era\nun po' sorpreso dalle grandi\ncarpe al vento."
+  },
+  {
+    "id": 355,
+    "jp": "きょうは　たなばただから\nほしぞらを　みに　いきませんか？{PAGE}きっと　おほしさまが\nキレイだと　おもいますよ。",
+    "it": "Oggi è Tanabata: ti va di\nandare a guardare il cielo\nstellato?{PAGE}Sono sicuro che le stelle\nsaranno splendide."
+  },
+  {
+    "id": 356,
+    "jp": "$x014$a001$x110$a114おりこうな　{MAMEGOMA}は\nほしぞらを　ふしぎそうに\nながめていたよ。",
+    "it": "$x014$a001$x110$a114Il giudizioso {MAMEGOMA}\nguardava il cielo stellato\ncon aria incuriosita."
+  },
+  {
+    "id": 357,
+    "jp": "$x010$a004$x110$a114わんぱくな　{MAMEGOMA}は\nほしが　えだまめに\nみえたみたいだったよ。",
+    "it": "$x010$a004$x110$a114Al vivace {MAMEGOMA} le\nstelle sembravano tanti\nedamame luccicanti."
+  },
+  {
+    "id": 358,
+    "jp": "$x013$a014$x110$a114あまえんぼうの　{MAMEGOMA}は\nキラキラひかる　ほしが\nきにいったみたいだったよ。",
+    "it": "$x013$a014$x110$a114Al coccolone {MAMEGOMA}\nsono piaciute tantissimo le\nstelle scintillanti."
+  },
+  {
+    "id": 359,
+    "jp": "$x014$a004$x110$a114おおらかな　{MAMEGOMA}は\nすいこまれそうな　ほしぞらに\nかんどうしたみたいだったよ。",
+    "it": "$x014$a004$x110$a114Il sereno {MAMEGOMA} si è\ncommosso davanti al cielo\nstellato sconfinato."
+  },
+  {
+    "id": 360,
+    "jp": "$x004$a007$x110$a114しゃこうてきな　{MAMEGOMA}は\nながれぼしを　みつけて\nはしゃいでいたよ。",
+    "it": "$x004$a007$x110$a114Il socievole {MAMEGOMA} ha\nesultato vedendo una stella\ncadente."
+  },
+  {
+    "id": 361,
+    "jp": "$x026$a002$x110$a114マイペースな　{MAMEGOMA}は\nほしぞらを　みあげながら\nねむりかけていたよ。",
+    "it": "$x026$a002$x110$a114Lo spensierato {MAMEGOMA}\nsi stava appisolando con\nil naso all'insù."
+  },
+  {
+    "id": 362,
+    "jp": "$x013$a004$x110$a114おっとりな　{MAMEGOMA}は\nあまのがわを　みて\nかんどう　していたみたいだよ。",
+    "it": "$x013$a004$x110$a114Il placido {MAMEGOMA} si è\nincantato a guardare la\nVia Lattea."
+  },
+  {
+    "id": 363,
+    "jp": "$x026$a000$x110$a114あかちゃんの　{MAMEGOMA}は\nあまのがわを　みてたら\nねちゃっていたよ。",
+    "it": "$x026$a000$x110$a114Il cucciolo {MAMEGOMA} si è\naddormentato mentre guardava\nla Via Lattea."
+  },
+  {
+    "id": 365,
+    "jp": "きょうは　わき水町の\nはなびたいかいだよ。{PAGE}チェリーちゃんも　つれていくね。\nたのしみだね。",
+    "it": "Oggi c'è il festival dei\nfuochi d'artificio di\nWakimizu!{PAGE}Porto anche Cherry.\nNon vedo l'ora!"
+  },
+  {
+    "id": 366,
+    "jp": "$x013$a001$x111$a104おりこうな　{MAMEGOMA}は\nいろとりどりの　はなびに\nめを　キラキラさせて　みていたよ。",
+    "it": "$x013$a001$x111$a104Il giudizioso {MAMEGOMA}\nguardava i fuochi colorati\ncon occhi brillanti."
+  },
+  {
+    "id": 367,
+    "jp": "$x004$a005$x111$a104わんぱくな　{MAMEGOMA}は\nはなびのおとに　まけないくらい\nおおきなこえで　はしゃいでいたよ。",
+    "it": "$x004$a005$x111$a104Il vivace {MAMEGOMA} faceva\ntanta festa da superare il\nboato dei fuochi!"
+  },
+  {
+    "id": 368,
+    "jp": "$x010$a004$x111$a104あまえんぼうの　{MAMEGOMA}は\nはなびのおとに　ちょっと\nビックリしていたみたいだったよ。",
+    "it": "$x010$a004$x111$a104Il coccolone {MAMEGOMA} si\nè spaventato un po' per il\nrumore dei fuochi."
+  },
+  {
+    "id": 369,
+    "jp": "$x002$a001$x111$a104おおらかな　{MAMEGOMA}は\nおおきなくちを　あけて\nはなびを　ながめていたよ。",
+    "it": "$x002$a001$x111$a104Il sereno {MAMEGOMA} ha\nammirato i fuochi a bocca\naperta."
+  },
+  {
+    "id": 370,
+    "jp": "$x004$a014$x111$a104しゃこうてきな　{MAMEGOMA}は\nはなびが　あがるたびに\nよろこんで　いたよ。",
+    "it": "$x004$a014$x111$a104Il socievole {MAMEGOMA}\nesultava felice a ogni\nnuovo fuoco d'artificio."
+  },
+  {
+    "id": 371,
+    "jp": "$x023$a004$x111$a104マイペースな　{MAMEGOMA}は\nふしぎそうに\nはなびを　みていたよ。",
+    "it": "$x023$a004$x111$a104Lo spensierato {MAMEGOMA}\nosservava i fuochi con\naria incuriosita."
+  },
+  {
+    "id": 372,
+    "jp": "$x012$a000$x111$a104おっとりな　{MAMEGOMA}は\nはなびの　おおきなおとにも\nびっくり　しなかったよ。",
+    "it": "$x012$a000$x111$a104Il placido {MAMEGOMA} non\nsi è spaventato affatto per\ni botti dei fuochi."
+  },
+  {
+    "id": 373,
+    "jp": "$x000$a005$x111$a104あかちゃんの　{MAMEGOMA}は\nはなびに　おどろいて\nめを　ぱちくりさせていたよ。",
+    "it": "$x000$a005$x111$a104Il cucciolo {MAMEGOMA}\nsbatteva gli occhioni\nstupito dai fuochi."
+  },
+  {
+    "id": 375,
+    "jp": "トリック　オア　トリート！\nみんなで　ハロウィンパーティを\nしませんこと？",
+    "it": "Dolcetto o scherzetto!\nVi va di fare una festa di\nHalloween tutti insieme?"
+  },
+  {
+    "id": 376,
+    "jp": "$x011$a003$x111$a106おりこうな　{MAMEGOMA}は\nかぼちゃのかざりを\nふしぎそうに　みていたよ。",
+    "it": "$x011$a003$x111$a106Il giudizioso {MAMEGOMA}\nguardava incuriosito le\ndecorazioni di zucca."
+  },
+  {
+    "id": 377,
+    "jp": "$x014$a008$x111$a106わんぱくな　{MAMEGOMA}は\nかぼちゃの　おばけのかざりに\nとびかかっていたよ。",
+    "it": "$x014$a008$x111$a106Il vivace {MAMEGOMA} è\nsaltato addosso alla zucca\nfantasma!"
+  },
+  {
+    "id": 378,
+    "jp": "$x022$a010$x111$a106あまえんぼうの　{MAMEGOMA}は\nかぼちゃの　おばけのかざりが\nこわかったみたいだったよ。",
+    "it": "$x022$a010$x111$a106Il coccolone {MAMEGOMA}\naveva paura della zucca\nfantasma."
+  },
+  {
+    "id": 379,
+    "jp": "$x004$a005$x111$a106おおらかな　{MAMEGOMA}は\nかぼちゃの　おばけのかざりが\nなんだか　きにいったみたいだったよ。",
+    "it": "$x004$a005$x111$a106Al sereno {MAMEGOMA} la\nzucca fantasma è sembrata\nmolto simpatica."
+  },
+  {
+    "id": 380,
+    "jp": "$x004$a003$x111$a106しゃこうてきな　{MAMEGOMA}は\nおかしが　もらえるハロウィンが\nきにいったみたいだったよ。",
+    "it": "$x004$a003$x111$a106Al socievole {MAMEGOMA}\nHalloween è piaciuto molto\nper via dei dolcetti!"
+  },
+  {
+    "id": 381,
+    "jp": "$x013$a001$x111$a106マイペースな　{MAMEGOMA}は\nかぼちゃの　かざりつけを\nたべたそうに　みていたよ。",
+    "it": "$x013$a001$x111$a106Lo spensierato {MAMEGOMA}\nguardava le zucche come se\nvolesse mangiarle."
+  },
+  {
+    "id": 382,
+    "jp": "$x022$a010$x111$a106おっとりな　{MAMEGOMA}は\nハロウィンの　ふんいきが\nちょっと　こわいみたいだったよ。",
+    "it": "$x022$a010$x111$a106Al placido {MAMEGOMA}\nl'atmosfera di Halloween\nfaceva un po' paura."
+  },
+  {
+    "id": 383,
+    "jp": "$x021$a000$x111$a106あかちゃんの　{MAMEGOMA}は\nかぼちゃの　おばけのかざりが\nこわかったみたいだよ。",
+    "it": "$x021$a000$x111$a106Il cucciolo {MAMEGOMA}\naveva un po' paura della\nzucca fantasma."
+  },
+  {
+    "id": 385,
+    "jp": "メリークリスマス！{PAGE}みんなで\nクリスマスパーティを　するの。{PAGE}{PLAYER}も\nいっしょに　いこう！",
+    "it": "Buon Natale!{PAGE}Stiamo organizzando una\nfesta di Natale tutti\ninsieme.{PAGE}Vieni anche tu, {PLAYER}!"
+  },
+  {
+    "id": 386,
+    "jp": "$x004$a008$x111$a105おりこうな　{MAMEGOMA}は\nクリスマスソングが\nきにいったみたいだったよ。",
+    "it": "$x004$a008$x111$a105Al giudizioso {MAMEGOMA}\nsono piaciute tanto le\ncanzoni di Natale."
+  },
+  {
+    "id": 387,
+    "jp": "$x004$a012$x111$a105わんぱくな　{MAMEGOMA}は\nケーキのクリームを　つけたまま\nはしゃいでいたよ。",
+    "it": "$x004$a012$x111$a105Il vivace {MAMEGOMA}\nsaltellava felice con la\npanna della torta sul muso."
+  },
+  {
+    "id": 388,
+    "jp": "$x010$a004$x111$a105あまえんぼうの　{MAMEGOMA}は\nクリスマスケーキが\nだいすきみたいだったよ。",
+    "it": "$x010$a004$x111$a105Il coccolone {MAMEGOMA}\nsembrava adorare la torta\ndi Natale."
+  },
+  {
+    "id": 389,
+    "jp": "$x014$a006$x111$a105おおらかな　{MAMEGOMA}は\nクリスマスツリーのまわりを\nうごきまわっていたよ。",
+    "it": "$x014$a006$x111$a105Il sereno {MAMEGOMA}\ngironzolava attorno\nall'albero di Natale."
+  },
+  {
+    "id": 390,
+    "jp": "$x004$a009$x111$a105しゃこうてきな　{MAMEGOMA}は\nクリスマスツリーのしたで\nうたを　うたっていたよ。",
+    "it": "$x004$a009$x111$a105Il socievole {MAMEGOMA}\ncantava allegramente sotto\nl'albero di Natale."
+  },
+  {
+    "id": 391,
+    "jp": "$x004$a008$x111$a105マイペースな　{MAMEGOMA}は\nクリスマスケーキに\nむちゅうだったよ。",
+    "it": "$x004$a008$x111$a105Lo spensierato {MAMEGOMA}\naveva occhi solo per la\ntorta di Natale."
+  },
+  {
+    "id": 392,
+    "jp": "$x012$a008$x111$a105おっとりな　{MAMEGOMA}は\nクリスマスツリーを\nふしぎそうに　みていたよ。",
+    "it": "$x012$a008$x111$a105Il placido {MAMEGOMA}\nosservava incuriosito\nl'albero di Natale."
+  },
+  {
+    "id": 393,
+    "jp": "$x013$a000$x111$a105あかちゃんの　{MAMEGOMA}は\nクリスマスケーキを\nたべたそうに　みていたよ。",
+    "it": "$x013$a000$x111$a105Il cucciolo {MAMEGOMA}\nguardava la torta di Natale\ncon l'acquolina in bocca."
+  },
+  {
+    "id": 395,
+    "jp": "あけまして　おめでとう～♪\nみんなで　いっしょにあそぼーよ？",
+    "it": "Buon anno nuovo♪\nGiochiamo tutti insieme?"
+  },
+  {
+    "id": 396,
+    "jp": "$x013$a006$x104$a108おりこうな　{MAMEGOMA}は\nカルタあそびを　みて\nよろこんでいたよ。",
+    "it": "$x013$a006$x104$a108Il giudizioso {MAMEGOMA}\nsi è divertito a guardare\nil gioco del karuta."
+  },
+  {
+    "id": 397,
+    "jp": "$x014$a006$x104$a108わんぱくな　{MAMEGOMA}は\nコマまわしが　たのしかったみたい。",
+    "it": "$x014$a006$x104$a108Il vivace {MAMEGOMA} si è\ndivertito un mondo con la\ntrottola."
+  },
+  {
+    "id": 398,
+    "jp": "$x010$a005$x104$a108あまえんぼうの　{MAMEGOMA}は\nこたつが　きにいったみたい。",
+    "it": "$x010$a005$x104$a108Al coccolone {MAMEGOMA}\nè piaciuto tantissimo il\ncaldo kotatsu."
+  },
+  {
+    "id": 399,
+    "jp": "$x012$a008$x104$a108おおらかな　{MAMEGOMA}は\nおせちりょうりが\nきにいったみたい。",
+    "it": "$x012$a008$x104$a108Al sereno {MAMEGOMA} sono\npiaciuti molto i piatti di\nCapodanno."
+  },
+  {
+    "id": 400,
+    "jp": "$x014$a005$x104$a108しゃこうてきな　{MAMEGOMA}は\nたこあげが　たのしかったみたい。",
+    "it": "$x014$a005$x104$a108Il socievole {MAMEGOMA} si\nè divertito a far volare\ngli aquiloni."
+  },
+  {
+    "id": 401,
+    "jp": "$x013$a008$x104$a108マイペースな　{MAMEGOMA}は\nきれいな　きものが\nきにいったみたい。",
+    "it": "$x013$a008$x104$a108Allo spensierato {MAMEGOMA}\nsono piaciuti molto i bei\nkimono colorati."
+  },
+  {
+    "id": 402,
+    "jp": "$x004$a004$x104$a108おっとりな　{MAMEGOMA}は\nかがみもちを　みて\nニコニコしていたよ。",
+    "it": "$x004$a004$x104$a108Il placido {MAMEGOMA}\nsorrideva felice guardando\nil kagamimochi."
+  },
+  {
+    "id": 403,
+    "jp": "$x013$a006$x104$a108あかちゃんの　{MAMEGOMA}は\nかがみもちのうえに\nのりたそうだったよ。",
+    "it": "$x013$a006$x104$a108Il cucciolo {MAMEGOMA}\nsembrava voler salire in\ncima al kagamimochi."
+  },
+  {
+    "id": 405,
+    "jp": "ハッピーバレンタイン！{PAGE}みんなで　バレンタインパーティを\nしませんこと？",
+    "it": "Buon San Valentino!{PAGE}Facciamo una festa di San\nValentino tutti insieme?"
+  },
+  {
+    "id": 406,
+    "jp": "$x013$a004$x110$a108おりこうな　{MAMEGOMA}は\nチョコレートの　ラッピングが\nきにいったみたいだったよ。",
+    "it": "$x013$a004$x110$a108Al giudizioso {MAMEGOMA}\nè piaciuto molto l'incarto\ndei cioccolatini."
+  },
+  {
+    "id": 407,
+    "jp": "$x004$a004$x110$a108わんぱくな　{MAMEGOMA}は\nチョコレートの　ラッピングで\nあそんでいたよ。",
+    "it": "$x004$a004$x110$a108Il vivace {MAMEGOMA}\ngiocava felice con la carta\ndei cioccolatini."
+  },
+  {
+    "id": 408,
+    "jp": "$x004$a005$x110$a108あまえんぼうの　{MAMEGOMA}は\nハートのかたちの　チョコレートが\nきにいったみたいだったよ。",
+    "it": "$x004$a005$x110$a108Al coccolone {MAMEGOMA}\nsono piaciuti tantissimo i\ncioccolatini a cuore."
+  },
+  {
+    "id": 409,
+    "jp": "$x014$a004$x110$a108おおらかな　{MAMEGOMA}は\nホワイトチョコが\nきにいったみたいだったよ。",
+    "it": "$x014$a004$x110$a108Al sereno {MAMEGOMA} è\npiaciuto molto il cioccolato\nbianco."
+  },
+  {
+    "id": 410,
+    "jp": "$x014$a005$x110$a108しゃこうてきな　{MAMEGOMA}は\nキラキラひかる　ラッピングが\nきにいったみたいだったよ。",
+    "it": "$x014$a005$x110$a108Al socievole {MAMEGOMA}\nsono piaciuti gli incarti\ntutti scintillanti."
+  },
+  {
+    "id": 411,
+    "jp": "$x004$a005$x110$a108マイペースな　{MAMEGOMA}は\nぜんぶの　チョコレートを\nたべたそうだったよ。",
+    "it": "$x004$a005$x110$a108Lo spensierato {MAMEGOMA}\navrebbe voluto mangiare\ntutti i cioccolatini!"
+  },
+  {
+    "id": 412,
+    "jp": "$x012$a004$x110$a108おっとりな　{MAMEGOMA}は\n１この　チョコレートを\nじっくり　たべていたよ。",
+    "it": "$x012$a004$x110$a108Il placido {MAMEGOMA} si è\ngustato con calma un singolo\ncioccolatino."
+  },
+  {
+    "id": 413,
+    "jp": "$x013$a004$x110$a108あかちゃんの　{MAMEGOMA}は\nチョコレートのかおりが\nすきみたいだったよ。",
+    "it": "$x013$a004$x110$a108Al cucciolo {MAMEGOMA}\npiaceva molto il profumo\ndel cioccolato."
+  },
+  {
+    "id": 415,
+    "jp": "きょうは　ひなまつりだよ。\nみんなで　ひなまつりパーティを\nしない？",
+    "it": "Oggi è la Festa delle\nBambole! Facciamo festa\ntutti insieme?"
+  },
+  {
+    "id": 416,
+    "jp": "$x013$a008$x110$a101おりこうな　{MAMEGOMA}は\nおひなさまを　ふしぎそうに\nみていたよ。",
+    "it": "$x013$a008$x110$a101Il giudizioso {MAMEGOMA}\nosservava incuriosito le\nbambole Hina."
+  },
+  {
+    "id": 417,
+    "jp": "$x004$a005$x110$a101わんぱくな　{MAMEGOMA}は\nひなだんに　のぼりたそうだったよ。",
+    "it": "$x004$a005$x110$a101Il vivace {MAMEGOMA}\nsembrava voler salire\nsull'altare delle bambole."
+  },
+  {
+    "id": 418,
+    "jp": "$x013$a005$x110$a101あまえんぼうの　{MAMEGOMA}は\nおひなさまを　さわりたかったみたい。",
+    "it": "$x013$a005$x110$a101Il coccolone {MAMEGOMA}\nvoleva proprio toccare le\nbambole Hina."
+  },
+  {
+    "id": 419,
+    "jp": "$x012$a008$x110$a101おおらかな　{MAMEGOMA}は\nひなあられが　きにいったみたい。",
+    "it": "$x012$a008$x110$a101Al sereno {MAMEGOMA} sono\npiaciuti tantissimo i\ndolcetti hina-arare."
+  },
+  {
+    "id": 420,
+    "jp": "$x013$a006$x110$a101しゃこうてきな　{MAMEGOMA}は\nおひなさまのまわりを\nうごきまわっていたよ。",
+    "it": "$x013$a006$x110$a101Il socievole {MAMEGOMA}\ngironzolava attorno alle\nbambole Hina."
+  },
+  {
+    "id": 421,
+    "jp": "$x013$a008$x110$a101マイペースな　{MAMEGOMA}は\nおひなさまを　じっと\nみていたよ。",
+    "it": "$x013$a008$x110$a101Lo spensierato {MAMEGOMA}\nfissava incantato le\nbambole Hina."
+  },
+  {
+    "id": 422,
+    "jp": "$x010$a004$x110$a101おっとりな　{MAMEGOMA}は\nおひなさまを　みて\nニコニコしていたよ。",
+    "it": "$x010$a004$x110$a101Il placido {MAMEGOMA}\nsorrideva felice guardando\nle bambole Hina."
+  },
+  {
+    "id": 423,
+    "jp": "$x013$a004$x110$a101あかちゃんの　{MAMEGOMA}は\nひなだんを　みあげて\nかんどうしていたみたいだったよ。",
+    "it": "$x013$a004$x110$a101Il cucciolo {MAMEGOMA}\nguardava dal basso l'altare\ntutto emozionato."
+  },
+  {
+    "id": 425,
+    "jp": "おはよう！{PAGE}かわいい　あかちゃんが\nうまれたって　ホント？{PAGE}おめでとう！！\nずっと　だいじに　そだててあげてね。{PAGE}そうだ！\nまめゴマアイランドデビュー\nさせるといいよ！{PAGE}みんなも　みたいと　おもうよ。",
+    "it": "Buongiorno!{PAGE}È vero che è nato un\nadorabile cucciolo?{PAGE}Congratulazioni!! Prenditi\nsempre cura di lui con\ntanto affetto.{PAGE}Oh, giusto! Portalo a fare\nil suo debutto sull'Isola\nMamegoma!{PAGE}Sono sicuro che tutti\nvorranno vederlo!"
+  },
+  {
+    "id": 427,
+    "jp": "おはよう！{PAGE}{MAMEGOMA}と\n{PLAYER}は　さいこうの\nゆうじょうで　むすばれたね。{PAGE}これからもずっと\nこのコを　だいじにして\nあげてね。",
+    "it": "Buongiorno!{PAGE}Tra {MAMEGOMA} e\n{PLAYER} è nata\nun'amicizia meravigliosa!{PAGE}Continua sempre a volergli\ntanto bene, mi raccomando."
+  },
+  {
+    "id": 429,
+    "jp": "おはよう！\n{MAMEGOMA}は\nおみあいが　できるよ。{PAGE}まめゴマアイランドで\nおみあいが　できるから\nそのときは　ぼくにこえをかけてね。{PAGE}それじゃあ　またね。",
+    "it": "Buongiorno!\n{MAMEGOMA} ora può\nfare un incontro!{PAGE}Puoi organizzare un incontro\nsull'Isola Mamegoma: vieni\na parlarmi quando vuoi.{PAGE}Allora a presto!"
+  },
+  {
+    "id": 431,
+    "jp": "おはよ～。\n{MAMEGOMA}　おおきくなったね！\nりっぱな　おとなのまめゴマだね♪{PAGE}こんど　うちのまめたんと\nまめゴマアイランドで　あそぼうね。",
+    "it": "Buongiorno!\n{MAMEGOMA} è cresciuto!\nOrmai è un vero adulto♪{PAGE}La prossima volta facciamolo\ngiocare con il mio Mametan\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 433,
+    "jp": "おはよう！\n{MAMEGOMA}は　げんきかな？{PAGE}さいきん　まめゴマアイランドに\nこないから　みんな　しんぱい\nしていたよ。{PAGE}きがむいたら　あそびにきてね。\nまってるよ。",
+    "it": "Buongiorno!\n{MAMEGOMA} sta bene?{PAGE}Ultimamente non venivi\nsull'Isola Mamegoma ed\neravamo un po' in pensiero.{PAGE}Quando ti va, passa a\ntrovarci! Ti aspettiamo."
+  },
+  {
+    "id": 435,
+    "jp": "おはよう！\nしゃしんコンテスト　おめでとう！{PAGE}たのしくあそんでいる\nいい　しゃしんだったね！{PAGE}ぼくも　すごくうれしいよ。\nそれじゃ　まめゴマアイランドでね。",
+    "it": "Buongiorno! Congratulazioni\nper il concorso fotografico!{PAGE}Era una foto splendida,\npiena di allegria!{PAGE}Sono davvero felice per te.\nCi vediamo sull'Isola!"
+  },
+  {
+    "id": 437,
+    "jp": "おはよう。\nあさの　おさんぽしてたんだ。{PAGE}また　まめゴマアイランドで\nあそぼうね。",
+    "it": "Buongiorno.\nStavo facendo una\npasseggiata mattutina.{PAGE}Giochiamo ancora insieme\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 439,
+    "jp": "グッドモ～ニング♪\nサマンサちゃんの　おさんぽを\nしていた　ところですわ。{PAGE}また　まめゴマアイランドで\nいっしょに　あそびましょ。",
+    "it": "Good morning♪\nStavo giusto portando a\nspasso Samantha.{PAGE}Giochiamo ancora insieme\nsull'Isola Mamegoma!"
+  },
+  {
+    "id": 441,
+    "jp": "おはよう！\nあさのランニングを　していたんだ。{PAGE}{MAMEGOMA}　げんきそうだな。\nまた　まめゴマアイランドで　あそぼうぜ！",
+    "it": "Buongiorno!\nStavo facendo la mia\ncorsetta mattutina.{PAGE}{MAMEGOMA} sembra in forma!\nCi vediamo sull'Isola\nMamegoma per giocare!"
+  },
+  {
+    "id": 443,
+    "jp": "おはよう。\nきょうは　キャンディーちゃんのきげんが\nとっても　いいんですよ。{PAGE}また　まめゴマアイランドで\nいっしょに　あそびましょう！\nそれでは！",
+    "it": "Buongiorno.\nOggi Candy è davvero di\nottimo umore!{PAGE}Giochiamo ancora insieme\nsull'Isola Mamegoma!\nA presto!"
+  },
+  {
+    "id": 445,
+    "jp": "おはよう！\nあとで　まめゴマアイランドに\nあそびに　いこうと　おもってるんだ。{PAGE}まめたんも　あそびたくて\nウズウズしているよ。",
+    "it": "Buongiorno!\nPiù tardi pensavo di andare\nsull'Isola Mamegoma.{PAGE}Anche Mametan non sta più\nnella pelle dalla voglia\ndi giocare!"
+  },
+  {
+    "id": 447,
+    "jp": "おはよう！\n{MAMEGOMA}は　きょうもげんきだね。{PAGE}じゃあ　まめゴマアイランドで\nまってるね♪",
+    "it": "Buongiorno!\n{MAMEGOMA} è pieno di\nenergie anche oggi!{PAGE}Allora ti aspetto sull'Isola\nMamegoma♪"
+  },
+  {
+    "id": 449,
+    "jp": "あれ？　タカヤンどうしたの？\nあそびにきて　くれたの？{PAGE}タカヤンは　いつもげんきだね。\nまた　いっしょに　あそぼうね。",
+    "it": "Oh? Takayan, che succede?\nSei venuto a trovarmi?{PAGE}Takayan, sei sempre così\npieno di energia!\nGiochiamo ancora insieme!"
+  },
+  {
+    "id": 451,
+    "jp": "こんにちは。{PAGE}こんど　まめゴマアイランドで\nチェリーちゃんといっしょに\nうたおうね。",
+    "it": "Ciao.{PAGE}La prossima volta cantiamo\ninsieme a Cherry sull'Isola\nMamegoma!"
+  },
+  {
+    "id": 453,
+    "jp": "ハロー！{PAGE}さいきん　サマンサちゃんは\nシング　ア　ソングが\nマイブームですの。{PAGE}サマンサちゃんは　うたごえも\nキュートですのよ。{PAGE}こんど　サマンサちゃんと\n{MAMEGOMA}で\nデュエットさせましょ。",
+    "it": "Hello!{PAGE}Ultimamente la nuova\npassione di Samantha è\nil sing a song!{PAGE}Anche la sua voce è davvero\ncute, sai?{PAGE}La prossima volta facciamo\nun duetto tra Samantha e\n{MAMEGOMA}!"
+  },
+  {
+    "id": 455,
+    "jp": "よお！　げんきか？{PAGE}いまソーダに　うたを\nうたわせて　いたんだ。{PAGE}そうだ！\nこんど　いっしょに　うたを\nうたわせようぜ！",
+    "it": "Ehi! Come va?{PAGE}Stavo giusto facendo\ncantare un po' Soda.{PAGE}Oh, giusto! La prossima\nvolta facciamoli cantare\ninsieme!"
+  },
+  {
+    "id": 457,
+    "jp": "こんにちは！{PAGE}キャンディーちゃんは\nうたごえも　かわいいんですよ。{PAGE}こんど　キャンディーちゃんと\nいっしょに　うたってください。",
+    "it": "Ciao!{PAGE}Anche la voce di Candy è\ndavvero adorabile, sai?{PAGE}La prossima volta cantate\ninsieme a Candy!"
+  },
+  {
+    "id": 459,
+    "jp": "こんにちは～！{PAGE}まめたんね　とっても　うたが\nうまくなったんだよ！{PAGE}こんどいっしょに　きいてね！",
+    "it": "Ciaooo!{PAGE}Sai che Mametan è diventato\nbravissimo a cantare?{PAGE}La prossima volta ascoltalo\ncon me!"
+  },
+  {
+    "id": 461,
+    "jp": "{MAMEGOMA}と\n{PARTNER}は\nうまく　おみあい　できるかな？",
+    "it": "Chissà se l'incontro tra\n{MAMEGOMA} e {PARTNER}\nandrà bene?"
+  },
+  {
+    "id": 463,
+    "jp": "{FRIEND}の\n{PARTNER}が\nあそびにきました。",
+    "it": "Da {FRIEND} è venuto\na trovarti {PARTNER}!"
+  },
+  {
+    "id": 465,
+    "jp": "ここは　きれいなみずが\nとっても　いっぱいある　わき水町。",
+    "it": "Questa è Wakimizu, una\ncittadina ricca di acqua\nlimpida e pura."
+  },
+  {
+    "id": 466,
+    "jp": "みずにすむ　いきものが\nたくさん　あつまっています。",
+    "it": "Qui vivono tantissime\ncreature che amano l'acqua."
+  },
+  {
+    "id": 467,
+    "jp": "もちろん　まめゴマも\nいっぱい　います。",
+    "it": "E naturalmente ci sono\nanche tantissimi Mamegoma!"
+  },
+  {
+    "id": 469,
+    "jp": "みずが　きれいで\nすてきな　まちだなぁ。{PAGE}このまちのひとは　まめゴマを\nそだてているひとが　おおいみたい。{PAGE}まめゴマ　そだててみたいな{WAIT30}・{WAIT30}・{WAIT30}・\nあれ？",
+    "it": "Che acqua limpida!\nQuesta città è proprio\nmeravigliosa.{PAGE}Sembra che qui tantissime\npersone crescano un Mamegoma.{PAGE}Mi piacerebbe tanto\ncrescere un Mamegoma{WAIT30}.{WAIT30}.{WAIT30}.\nEh?"
+  },
+  {
+    "id": 470,
+    "jp": "まめゴマアイランドで　まめゴマを\nそだてたいひとを\nぼしゅうしてるんだ・・・！{PAGE}いってみようっと！",
+    "it": "Cercano persone che vogliano\nallevare un Mamegoma\nsull'Isola Mamegoma…!{PAGE}Proviamo ad andare!"
+  },
+  {
+    "id": 472,
+    "jp": "いらっしゃい。\nまめゴマを　そだてたいの？{PAGE}それじゃあ　てつづきを　するから\nきみのことを　おしえてね。",
+    "it": "Benvenuto.\nVuoi allevare un Mamegoma?{PAGE}Allora compiliamo i moduli:\nparlami un po' di te."
+  },
+  {
+    "id": 474,
+    "jp": "{PLAYER}かぁ。{PAGE}うん。{PAGE}{PLAYER}なら\nあんしんして　まめゴマを\nまかせられそうだね。{PAGE}それじゃあ　このなかから\nすきな　まめゴマを　１ぴき\nえらんでね。",
+    "it": "{PLAYER}, quindi.{PAGE}Sì.{PAGE}A {PLAYER} posso affidare\nun Mamegoma in tutta\ntranquillità.{PAGE}Bene, scegli pure il\nMamegoma che preferisci\ntra questi."
+  },
+  {
+    "id": 476,
+    "jp": "うん。\n{PLAYER}に\nぴったりのコを　えらんだね。",
+    "it": "Sì.\nHai scelto il compagno\nperfetto per te, {PLAYER}."
+  },
+  {
+    "id": 477,
+    "jp": "それじゃあ　このコに\nなまえを　つけてあげてね。",
+    "it": "Ora scegli un bel nome\nper questo piccolino."
+  },
+  {
+    "id": 479,
+    "jp": "{MAMEGOMA}かぁ・・・。{PAGE}うん！　いいなまえだね。\n{MAMEGOMA}も\nきにいっているみたいだね。",
+    "it": "{MAMEGOMA}, eh…{PAGE}Sì! È proprio un bel nome.\nSembra che piaccia molto\nanche a {MAMEGOMA}!"
+  },
+  {
+    "id": 480,
+    "jp": "それじゃあ　ちょっと\nまめゴマの　かいかたについて\nおしえるね。",
+    "it": "Allora ti spiego in breve\ncome prenderti cura di un\nMamegoma."
+  },
+  {
+    "id": 482,
+    "jp": "どうだった？\nむずかしかったかな？{PAGE}でも\n{PLAYER}なら\nすぐに　なれるとおもうよ。",
+    "it": "Com'è andata?\nEra difficile?{PAGE}Ma sono sicuro che tu,\n{PLAYER}, ci prenderai\nsubito la mano."
+  },
+  {
+    "id": 483,
+    "jp": "この　まめゴマアイランドには\nまめゴマを　かっているひとが\nあそびにきてるんだよ。{PAGE}ちょっと　あそびに　きているコに\nこえを　かけてみるね。\nみんな　ちょっといいかな？",
+    "it": "Qui sull'Isola Mamegoma\nvengono a giocare tante\npersone con i loro Mamegoma.{PAGE}Chiamo subito qualcuno\ndegli amici che sono qui.\nRagazzi, avete un minuto?"
+  },
+  {
+    "id": 485,
+    "jp": "佐々木さん　どうしたの？\nあれ？　あたらしい　おともだち？{PAGE}わたしは　あかね　よろしくね。",
+    "it": "Che c'è, signor Sasaki?\nOh! Abbiamo una nuova\namicizia?{PAGE}Io sono Akane, piacere!"
+  },
+  {
+    "id": 486,
+    "jp": "$x000$a001こっちが　わたしの　かっている\nまめ太。{PAGE}$x010$a005ほら　まめ太　あたらしい\nおともだちだよ！",
+    "it": "$x000$a001E questo qui è il mio\nMamegoma, Mameta.{PAGE}$x010$a005Dai Mameta, saluta la\nnuova conoscenza!"
+  },
+  {
+    "id": 487,
+    "jp": "わたしのうちは「まめかわや」っていう\nおとうふやさんなの。{PAGE}まめゴマに　おとうふも\nたべさせてあげてね。",
+    "it": "La mia famiglia ha un\nnegozio di tofu chiamato\n«Mamekawaya».{PAGE}Mi raccomando, fai provare\nil tofu al tuo Mamegoma!"
+  },
+  {
+    "id": 488,
+    "jp": "オレは　こーた　よろしく。\nまめゴマアイランドには　いろんな\nまめゴマが　あそびにきているんだ。",
+    "it": "Io sono Kota, piacere!\nSull'Isola Mamegoma vengono\ntantissimi Mamegoma diversi."
+  },
+  {
+    "id": 489,
+    "jp": "$x010$a013こいつは　オレが　かっている\nソーダ。よろしくな。",
+    "it": "$x010$a013Questo invece è il mio\nSoda. Piacere!"
+  },
+  {
+    "id": 490,
+    "jp": "こんど　ソーダと　いっしょに\nあそぼうぜ！",
+    "it": "La prossima volta giochiamo\ninsieme a Soda!"
+  },
+  {
+    "id": 491,
+    "jp": "さくら　です。\nよろしくね。",
+    "it": "Io sono Sakura.\nPiacere di conoscerti!"
+  },
+  {
+    "id": 492,
+    "jp": "$x010$a008こっちは　わたしの　かっている\nまめゴマの　チェリーちゃん。\nよろしくね。",
+    "it": "$x010$a008E questa è la mia Mamegoma,\nCherry. Piacere!"
+  },
+  {
+    "id": 493,
+    "jp": "まめゴマアイランドでは　ミニゲームや\nきねんさつえいが　できたり\nまめゴマのごはん　とかも　かえるの。{PAGE}わからないことがあったら\n佐々木さんに　きいてみてね。",
+    "it": "Sull'Isola Mamegoma puoi\nfare minigiochi, foto\nricordo e comprare cibo.{PAGE}Se hai qualche dubbio,\nchiedi pure al signor\nSasaki!"
+  },
+  {
+    "id": 495,
+    "jp": "みんな　まめゴマを　かっているんだよ。\nなかよくしてあげてね。{PAGE}それじゃあ　{MAMEGOMA}を\nおうちに　つれていって\nあそんで　あげてね。",
+    "it": "Tutti loro allevano un\nMamegoma. Vedrai che\nandrete d'accordo!{PAGE}Ora porta {MAMEGOMA}\na casa con te e giocate\ntanto insieme."
+  },
+  {
+    "id": 497,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 498,
+    "jp": "{PLAYER}\nこんにちは。\nげんきそうだね。",
+    "it": "Ciao, {PLAYER}.\nSembri proprio in forma!"
+  },
+  {
+    "id": 499,
+    "jp": "$x000$a001きょう　まちを　おさんぽしていたら\nこのコが　すいろを　およいでいたんだ。",
+    "it": "$x000$a001Oggi, mentre passeggiavo in\ncittà, ho visto questo\npiccolo nuotare nel canale."
+  },
+  {
+    "id": 500,
+    "jp": "すこし　ケガを　しているみたいだから\nまめゴマアイランドへ\nつれていく　ところなんだ。{PAGE}それじゃあ　またね。",
+    "it": "Sembra leggermente ferito,\nquindi lo sto portando\nsull'Isola Mamegoma.{PAGE}Allora a presto!"
+  },
+  {
+    "id": 502,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 503,
+    "jp": "$x000$a001このコのこと\nおぼえているかい？{PAGE}このコたちは　にんげんに\nかわれている　まめゴマじゃなくて{PAGE}このまちの　すいろで\nじぶんたちだけで　くらしている\nハグレゴマみたいなんだ。",
+    "it": "$x000$a001Ti ricordi di questo\npiccolino?{PAGE}Non è un Mamegoma allevato\ndalle persone…{PAGE}Sembra essere un Mamegoma\nrandagio che vive libero\nnei canali della città."
+  },
+  {
+    "id": 504,
+    "jp": "たまに　まめゴマアイランドにも\nあそびにきているから\n{PLAYER}も　あそんでね。",
+    "it": "Ogni tanto passa a giocare\nsull'Isola Mamegoma: gioca\ncon lui anche tu, {PLAYER}!"
+  },
+  {
+    "id": 506,
+    "jp": "きょうは　まめゴマアイランドに\nだれがきてるかな？",
+    "it": "Chissà chi c'è oggi\nsull'Isola Mamegoma?"
+  },
+  {
+    "id": 507,
+    "jp": "$x000$a001このコのこと\nおぼえているかい？",
+    "it": "$x000$a001Ti ricordi di questo\npiccolino?"
+  },
+  {
+    "id": 508,
+    "jp": "$x000$a001$x100$a103きょうは　このコといっしょに\nおよいでいる　まめゴマが\nいたんだよ。",
+    "it": "$x000$a001$x100$a103Oggi c'era un altro\nMamegoma che nuotava\ninsieme a lui!"
+  },
+  {
+    "id": 509,
+    "jp": "$x010$a004$x100$a108ほかにも　そっくりな　なかまがいて\nみんなとっても　なかが\nよさそうなんだ。",
+    "it": "$x010$a004$x100$a108Ha anche altri compagni\nidentici a lui e sembrano\nandare molto d'accordo."
+  },
+  {
+    "id": 510,
+    "jp": "みんなで　くらしているのかな？\nなんだか　かわいいね。",
+    "it": "Chissà se vivono tutti\ninsieme? Che tenerezza!"
+  }
+]

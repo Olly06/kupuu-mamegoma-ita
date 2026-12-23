@@ -1,0 +1,13 @@
+# ROM originali, build compilate e backup binari (non tracciare su Git)
+*.nds
+*.zip
+*.sav
+rom/
+out/
+backups/
+
+# Ambiente Python e file temporanei di lavoro
+.venv/
+__pycache__/
+*.pyc
+work/

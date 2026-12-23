@@ -1,0 +1,4760 @@
+[
+  {
+    "id": "0x0CA5AD",
+    "ptrs": 1,
+    "jp": "こ",
+    "it": "pz"
+  },
+  {
+    "id": "0x0CA5B0",
+    "ptrs": 1,
+    "jp": "★",
+    "it": "★"
+  },
+  {
+    "id": "0x0CA5B6",
+    "ptrs": 1,
+    "jp": "Ｇ",
+    "it": "G"
+  },
+  {
+    "id": "0x0CA5B9",
+    "ptrs": 1,
+    "jp": "☆",
+    "it": "☆"
+  },
+  {
+    "id": "0x0CA5D0",
+    "ptrs": 1,
+    "jp": "カメ",
+    "it": "Tartaruga"
+  },
+  {
+    "id": "0x0CA5D5",
+    "ptrs": 2,
+    "jp": "そら",
+    "it": "Cielo"
+  },
+  {
+    "id": "0x0CA5DF",
+    "ptrs": 2,
+    "jp": "もり",
+    "it": "Bosco"
+  },
+  {
+    "id": "0x0CA5E9",
+    "ptrs": 1,
+    "jp": "ピピ",
+    "it": "Pipi"
+  },
+  {
+    "id": "0x0CA5EE",
+    "ptrs": 1,
+    "jp": "くま",
+    "it": "Orso"
+  },
+  {
+    "id": "0x0CA5F3",
+    "ptrs": 1,
+    "jp": "サメ",
+    "it": "Squalo"
+  },
+  {
+    "id": "0x0CA5F8",
+    "ptrs": 1,
+    "jp": "つる",
+    "it": "Gru"
+  },
+  {
+    "id": "0x0CA5FD",
+    "ptrs": 2,
+    "jp": "うみ",
+    "it": "Mare"
+  },
+  {
+    "id": "0x0CA602",
+    "ptrs": 2,
+    "jp": "しろ",
+    "it": "Bianco"
+  },
+  {
+    "id": "0x0CA60C",
+    "ptrs": 5,
+    "jp": "なし",
+    "it": "Nessuno"
+  },
+  {
+    "id": "0x0CA611",
+    "ptrs": 1,
+    "jp": "さん",
+    "it": "-san"
+  },
+  {
+    "id": "0x0CA616",
+    "ptrs": 1,
+    "jp": "モモ",
+    "it": "Momo"
+  },
+  {
+    "id": "0x0CA61B",
+    "ptrs": 1,
+    "jp": "ラン",
+    "it": "Ran"
+  },
+  {
+    "id": "0x0CA620",
+    "ptrs": 1,
+    "jp": "%s月",
+    "it": "Mese %s"
+  },
+  {
+    "id": "0x0CA625",
+    "ptrs": 1,
+    "jp": "%s日",
+    "it": "Giorno %s"
+  },
+  {
+    "id": "0x0CA62A",
+    "ptrs": 1,
+    "jp": "ゆき",
+    "it": "Neve"
+  },
+  {
+    "id": "0x0CA62F",
+    "ptrs": 1,
+    "jp": "ポポ",
+    "it": "Popo"
+  },
+  {
+    "id": "0x0CA634",
+    "ptrs": 1,
+    "jp": "くん",
+    "it": "-kun"
+  },
+  {
+    "id": "0x0CA63E",
+    "ptrs": 1,
+    "jp": "トト",
+    "it": "Toto"
+  },
+  {
+    "id": "0x0CA643",
+    "ptrs": 1,
+    "jp": "つち",
+    "it": "Terra"
+  },
+  {
+    "id": "0x0CA648",
+    "ptrs": 1,
+    "jp": "いけ",
+    "it": "Stagno"
+  },
+  {
+    "id": "0x0CA64D",
+    "ptrs": 2,
+    "jp": "ゆき",
+    "it": "Neve"
+  },
+  {
+    "id": "0x0CA652",
+    "ptrs": 1,
+    "jp": "フグ",
+    "it": "Pesce palla"
+  },
+  {
+    "id": "0x0CA657",
+    "ptrs": 1,
+    "jp": "あめ",
+    "it": "Pioggia"
+  },
+  {
+    "id": "0x0CA65C",
+    "ptrs": 1,
+    "jp": "%sこ",
+    "it": "%s pz"
+  },
+  {
+    "id": "0x0CA661",
+    "ptrs": 4,
+    "jp": "うみ",
+    "it": "Mare"
+  },
+  {
+    "id": "0x0CA66B",
+    "ptrs": 1,
+    "jp": "ダイ",
+    "it": "Dai"
+  },
+  {
+    "id": "0x0CA670",
+    "ptrs": 1,
+    "jp": "ぶた",
+    "it": "Maiale"
+  },
+  {
+    "id": "0x0CA675",
+    "ptrs": 1,
+    "jp": "ゾウ",
+    "it": "Elefante"
+  },
+  {
+    "id": "0x0CA67A",
+    "ptrs": 1,
+    "jp": "ルナ",
+    "it": "Luna"
+  },
+  {
+    "id": "0x0CA67F",
+    "ptrs": 1,
+    "jp": "ウシ",
+    "it": "Mucca"
+  },
+  {
+    "id": "0x0CA684",
+    "ptrs": 1,
+    "jp": "レオ",
+    "it": "Leo"
+  },
+  {
+    "id": "0x0CA689",
+    "ptrs": 1,
+    "jp": "ヒナ",
+    "it": "Hina"
+  },
+  {
+    "id": "0x0CA68E",
+    "ptrs": 1,
+    "jp": "0シホ",
+    "it": "0Shiho"
+  },
+  {
+    "id": "0x0CA694",
+    "ptrs": 1,
+    "jp": "0ルリ",
+    "it": "0Ruri"
+  },
+  {
+    "id": "0x0CA69A",
+    "ptrs": 1,
+    "jp": "0リカ",
+    "it": "0Rika"
+  },
+  {
+    "id": "0x0CA6A0",
+    "ptrs": 1,
+    "jp": "0ミカ",
+    "it": "0Mika"
+  },
+  {
+    "id": "0x0CA6A6",
+    "ptrs": 1,
+    "jp": "タイル",
+    "it": "Piastrelle"
+  },
+  {
+    "id": "0x0CA6B4",
+    "ptrs": 1,
+    "jp": "メロン",
+    "it": "Melone"
+  },
+  {
+    "id": "0x0CA6BB",
+    "ptrs": 1,
+    "jp": "マルス",
+    "it": "Mars"
+  },
+  {
+    "id": "0x0CA6C2",
+    "ptrs": 1,
+    "jp": "シャチ",
+    "it": "Orca"
+  },
+  {
+    "id": "0x0CA6C9",
+    "ptrs": 1,
+    "jp": "ミルル",
+    "it": "Miruru"
+  },
+  {
+    "id": "0x0CA6D7",
+    "ptrs": 2,
+    "jp": "ベビー",
+    "it": "Cucciolo"
+  },
+  {
+    "id": "0x0CA6DE",
+    "ptrs": 1,
+    "jp": "モグラ",
+    "it": "Talpa"
+  },
+  {
+    "id": "0x0CA6E5",
+    "ptrs": 1,
+    "jp": "スイカ",
+    "it": "Anguria"
+  },
+  {
+    "id": "0x0CA6EC",
+    "ptrs": 1,
+    "jp": "やめる",
+    "it": "Esci"
+  },
+  {
+    "id": "0x0CA6F3",
+    "ptrs": 1,
+    "jp": "みなと",
+    "it": "Porto"
+  },
+  {
+    "id": "0x0CA6FA",
+    "ptrs": 1,
+    "jp": "セレブ",
+    "it": "Lusso"
+  },
+  {
+    "id": "0x0CA701",
+    "ptrs": 1,
+    "jp": "パンダ",
+    "it": "Panda"
+  },
+  {
+    "id": "0x0CA708",
+    "ptrs": 1,
+    "jp": "スモモ",
+    "it": "Sumomo"
+  },
+  {
+    "id": "0x0CA70F",
+    "ptrs": 1,
+    "jp": "チョコ",
+    "it": "Choco"
+  },
+  {
+    "id": "0x0CA716",
+    "ptrs": 1,
+    "jp": "リリィ",
+    "it": "Lily"
+  },
+  {
+    "id": "0x0CA71D",
+    "ptrs": 1,
+    "jp": "かとう",
+    "it": "Kato"
+  },
+  {
+    "id": "0x0CA724",
+    "ptrs": 1,
+    "jp": "こブタ",
+    "it": "Maialino"
+  },
+  {
+    "id": "0x0CA72B",
+    "ptrs": 1,
+    "jp": "ソラン",
+    "it": "Soran"
+  },
+  {
+    "id": "0x0CA732",
+    "ptrs": 1,
+    "jp": "ちゃん",
+    "it": "-chan"
+  },
+  {
+    "id": "0x0CA739",
+    "ptrs": 1,
+    "jp": "カリン",
+    "it": "Karin"
+  },
+  {
+    "id": "0x0CA740",
+    "ptrs": 2,
+    "jp": "さくら",
+    "it": "Sakura"
+  },
+  {
+    "id": "0x0CA747",
+    "ptrs": 1,
+    "jp": "こゾウ",
+    "it": "Elefantino"
+  },
+  {
+    "id": "0x0CA74E",
+    "ptrs": 1,
+    "jp": "ラッコ",
+    "it": "Lontra"
+  },
+  {
+    "id": "0x0CA75C",
+    "ptrs": 1,
+    "jp": "あきち",
+    "it": "Spiazzo"
+  },
+  {
+    "id": "0x0CA763",
+    "ptrs": 1,
+    "jp": "ミカン",
+    "it": "Mandarino"
+  },
+  {
+    "id": "0x0CA76A",
+    "ptrs": 1,
+    "jp": "ハニー",
+    "it": "Honey"
+  },
+  {
+    "id": "0x0CA771",
+    "ptrs": 1,
+    "jp": "じしょ",
+    "it": "Dizionario"
+  },
+  {
+    "id": "0x0CA778",
+    "ptrs": 1,
+    "jp": "えほん",
+    "it": "Libro ill."
+  },
+  {
+    "id": "0x0CA77F",
+    "ptrs": 1,
+    "jp": "いくら",
+    "it": "Ikura"
+  },
+  {
+    "id": "0x0CA786",
+    "ptrs": 1,
+    "jp": "カエデ",
+    "it": "Kaede"
+  },
+  {
+    "id": "0x0CA78D",
+    "ptrs": 1,
+    "jp": "こぐま",
+    "it": "Orsetto"
+  },
+  {
+    "id": "0x0CA794",
+    "ptrs": 2,
+    "jp": "アルト",
+    "it": "Alto"
+  },
+  {
+    "id": "0x0CA79B",
+    "ptrs": 2,
+    "jp": "れもん",
+    "it": "Limone"
+  },
+  {
+    "id": "0x0CA7A2",
+    "ptrs": 1,
+    "jp": "まごい",
+    "it": "Carpa nera"
+  },
+  {
+    "id": "0x0CA7A9",
+    "ptrs": 1,
+    "jp": "パフェ",
+    "it": "Parfait"
+  },
+  {
+    "id": "0x0CA7B0",
+    "ptrs": 1,
+    "jp": "おしろ",
+    "it": "Castello"
+  },
+  {
+    "id": "0x0CA7B7",
+    "ptrs": 1,
+    "jp": "おかゆ",
+    "it": "Pappa"
+  },
+  {
+    "id": "0x0CA7BE",
+    "ptrs": 1,
+    "jp": "ヘレン",
+    "it": "Helen"
+  },
+  {
+    "id": "0x0CA7C5",
+    "ptrs": 1,
+    "jp": "カモメ",
+    "it": "Gabbiano"
+  },
+  {
+    "id": "0x0CA7CC",
+    "ptrs": 1,
+    "jp": "はくい",
+    "it": "Camice"
+  },
+  {
+    "id": "0x0CA7D3",
+    "ptrs": 1,
+    "jp": "キリン",
+    "it": "Giraffa"
+  },
+  {
+    "id": "0x0CA7DA",
+    "ptrs": 1,
+    "jp": "たたみ",
+    "it": "Tatami"
+  },
+  {
+    "id": "0x0CA7E1",
+    "ptrs": 2,
+    "jp": "プリン",
+    "it": "Budino"
+  },
+  {
+    "id": "0x0CA7EF",
+    "ptrs": 1,
+    "jp": "マリモ",
+    "it": "Marimo"
+  },
+  {
+    "id": "0x0CA7FD",
+    "ptrs": 1,
+    "jp": "エリー",
+    "it": "Ellie"
+  },
+  {
+    "id": "0x0CA804",
+    "ptrs": 1,
+    "jp": "ピアン",
+    "it": "Pian"
+  },
+  {
+    "id": "0x0CA80B",
+    "ptrs": 1,
+    "jp": "ケーキ",
+    "it": "Torta"
+  },
+  {
+    "id": "0x0CA812",
+    "ptrs": 2,
+    "jp": "いちご",
+    "it": "Fragola"
+  },
+  {
+    "id": "0x0CA819",
+    "ptrs": 1,
+    "jp": "ぷりん",
+    "it": "Budino"
+  },
+  {
+    "id": "0x0CA820",
+    "ptrs": 2,
+    "jp": "ナース",
+    "it": "Infermiera"
+  },
+  {
+    "id": "0x0CA827",
+    "ptrs": 1,
+    "jp": "チーズ",
+    "it": "Formaggio"
+  },
+  {
+    "id": "0x0CA835",
+    "ptrs": 1,
+    "jp": "コロン",
+    "it": "Koron"
+  },
+  {
+    "id": "0x0CA83C",
+    "ptrs": 1,
+    "jp": "イチゴ",
+    "it": "Fragola"
+  },
+  {
+    "id": "0x0CA843",
+    "ptrs": 1,
+    "jp": "チルル",
+    "it": "Chiruru"
+  },
+  {
+    "id": "0x0CA84A",
+    "ptrs": 1,
+    "jp": "あひる",
+    "it": "Papera"
+  },
+  {
+    "id": "0x0CA851",
+    "ptrs": 1,
+    "jp": "カエル",
+    "it": "Rana"
+  },
+  {
+    "id": "0x0CA858",
+    "ptrs": 1,
+    "jp": "にっき",
+    "it": "Diario"
+  },
+  {
+    "id": "0x0CA85F",
+    "ptrs": 1,
+    "jp": "フリー",
+    "it": "Libero"
+  },
+  {
+    "id": "0x0CA866",
+    "ptrs": 1,
+    "jp": "ミーメ",
+    "it": "Miime"
+  },
+  {
+    "id": "0x0CA86D",
+    "ptrs": 1,
+    "jp": "ひごい",
+    "it": "Carpa rossa"
+  },
+  {
+    "id": "0x0CA874",
+    "ptrs": 1,
+    "jp": "クジラ",
+    "it": "Balena"
+  },
+  {
+    "id": "0x0CA882",
+    "ptrs": 1,
+    "jp": "0ノリコ",
+    "it": "0Noriko"
+  },
+  {
+    "id": "0x0CA88A",
+    "ptrs": 1,
+    "jp": "2すずき",
+    "it": "2Suzuki"
+  },
+  {
+    "id": "0x0CA892",
+    "ptrs": 1,
+    "jp": "0アオイ",
+    "it": "0Aoi"
+  },
+  {
+    "id": "0x0CA89A",
+    "ptrs": 1,
+    "jp": "0モモコ",
+    "it": "0Momoko"
+  },
+  {
+    "id": "0x0CA8A2",
+    "ptrs": 1,
+    "jp": "0かすみ",
+    "it": "0Kasumi"
+  },
+  {
+    "id": "0x0CA8AA",
+    "ptrs": 1,
+    "jp": "0アイコ",
+    "it": "0Aiko"
+  },
+  {
+    "id": "0x0CA8B2",
+    "ptrs": 1,
+    "jp": "1テルヤ",
+    "it": "1Teruya"
+  },
+  {
+    "id": "0x0CA8BA",
+    "ptrs": 1,
+    "jp": "0さつき",
+    "it": "0Satsuki"
+  },
+  {
+    "id": "0x0CA8C2",
+    "ptrs": 1,
+    "jp": "1ヒロシ",
+    "it": "1Hiroshi"
+  },
+  {
+    "id": "0x0CA8CA",
+    "ptrs": 1,
+    "jp": "0メグミ",
+    "it": "0Megumi"
+  },
+  {
+    "id": "0x0CA8D2",
+    "ptrs": 1,
+    "jp": "2たむら",
+    "it": "2Tamura"
+  },
+  {
+    "id": "0x0CA8DA",
+    "ptrs": 1,
+    "jp": "0ハナエ",
+    "it": "0Hanae"
+  },
+  {
+    "id": "0x0CA8EA",
+    "ptrs": 1,
+    "jp": "1シンゴ",
+    "it": "1Shingo"
+  },
+  {
+    "id": "0x0CA8F2",
+    "ptrs": 1,
+    "jp": "0ちさと",
+    "it": "0Chisato"
+  },
+  {
+    "id": "0x0CA8FA",
+    "ptrs": 1,
+    "jp": "0ノリカ",
+    "it": "0Norika"
+  },
+  {
+    "id": "0x0CA902",
+    "ptrs": 1,
+    "jp": "0レイナ",
+    "it": "0Reina"
+  },
+  {
+    "id": "0x0CA90A",
+    "ptrs": 1,
+    "jp": "1ナオキ",
+    "it": "1Naoki"
+  },
+  {
+    "id": "0x0CA912",
+    "ptrs": 1,
+    "jp": "2ふじい",
+    "it": "2Fujii"
+  },
+  {
+    "id": "0x0CA91A",
+    "ptrs": 1,
+    "jp": "2うえだ",
+    "it": "2Ueda"
+  },
+  {
+    "id": "0x0CA922",
+    "ptrs": 1,
+    "jp": "2かつみ",
+    "it": "2Katsumi"
+  },
+  {
+    "id": "0x0CA92A",
+    "ptrs": 1,
+    "jp": "2はまい",
+    "it": "2Hamai"
+  },
+  {
+    "id": "0x0CA932",
+    "ptrs": 1,
+    "jp": "0ケイコ",
+    "it": "0Keiko"
+  },
+  {
+    "id": "0x0CA93A",
+    "ptrs": 1,
+    "jp": "0セイコ",
+    "it": "0Seiko"
+  },
+  {
+    "id": "0x0CA942",
+    "ptrs": 1,
+    "jp": "0チアキ",
+    "it": "0Chiaki"
+  },
+  {
+    "id": "0x0CA94A",
+    "ptrs": 1,
+    "jp": "2ほんだ",
+    "it": "2Honda"
+  },
+  {
+    "id": "0x0CA952",
+    "ptrs": 1,
+    "jp": "2まつだ",
+    "it": "2Matsuda"
+  },
+  {
+    "id": "0x0CA95A",
+    "ptrs": 1,
+    "jp": "2にしだ",
+    "it": "2Nishida"
+  },
+  {
+    "id": "0x0CA962",
+    "ptrs": 1,
+    "jp": "2いまい",
+    "it": "2Imai"
+  },
+  {
+    "id": "0x0CA96A",
+    "ptrs": 1,
+    "jp": "2おかだ",
+    "it": "2Okada"
+  },
+  {
+    "id": "0x0CA972",
+    "ptrs": 1,
+    "jp": "なっとう",
+    "it": "Natto"
+  },
+  {
+    "id": "0x0CA97B",
+    "ptrs": 1,
+    "jp": "サンダー",
+    "it": "Thunder"
+  },
+  {
+    "id": "0x0CA984",
+    "ptrs": 1,
+    "jp": "７月うみ",
+    "it": "Mare Lug."
+  },
+  {
+    "id": "0x0CA98D",
+    "ptrs": 1,
+    "jp": "おりこう",
+    "it": "Bravo"
+  },
+  {
+    "id": "0x0CA996",
+    "ptrs": 1,
+    "jp": "ごまゴマ",
+    "it": "Gomagoma"
+  },
+  {
+    "id": "0x0CA99F",
+    "ptrs": 1,
+    "jp": "わんぱく",
+    "it": "Monello"
+  },
+  {
+    "id": "0x0CA9A8",
+    "ptrs": 1,
+    "jp": "おおらか",
+    "it": "Sereno"
+  },
+  {
+    "id": "0x0CA9B1",
+    "ptrs": 1,
+    "jp": "ごままる",
+    "it": "Gomamaru"
+  },
+  {
+    "id": "0x0CA9BA",
+    "ptrs": 1,
+    "jp": "おっとり",
+    "it": "Calmo"
+  },
+  {
+    "id": "0x0CA9C3",
+    "ptrs": 1,
+    "jp": "えだまめ",
+    "it": "Edamame"
+  },
+  {
+    "id": "0x0CA9CC",
+    "ptrs": 1,
+    "jp": "はんぺん",
+    "it": "Hanpen"
+  },
+  {
+    "id": "0x0CA9D5",
+    "ptrs": 1,
+    "jp": "サファリ",
+    "it": "Safari"
+  },
+  {
+    "id": "0x0CA9DE",
+    "ptrs": 1,
+    "jp": "ソプラノ",
+    "it": "Soprano"
+  },
+  {
+    "id": "0x0CA9E7",
+    "ptrs": 1,
+    "jp": "かお　%s",
+    "it": "Viso %s"
+  },
+  {
+    "id": "0x0CA9F0",
+    "ptrs": 1,
+    "jp": "ティアラ",
+    "it": "Tiara"
+  },
+  {
+    "id": "0x0CA9F9",
+    "ptrs": 1,
+    "jp": "コッピー",
+    "it": "Koppi"
+  },
+  {
+    "id": "0x0CAA02",
+    "ptrs": 1,
+    "jp": "おうかん",
+    "it": "Corona"
+  },
+  {
+    "id": "0x0CAA0B",
+    "ptrs": 1,
+    "jp": "シーソー",
+    "it": "Altalena"
+  },
+  {
+    "id": "0x0CAA14",
+    "ptrs": 1,
+    "jp": "ちくりん",
+    "it": "Bosco bambù"
+  },
+  {
+    "id": "0x0CAA1D",
+    "ptrs": 1,
+    "jp": "にんぎょ",
+    "it": "Sirena"
+  },
+  {
+    "id": "0x0CAA26",
+    "ptrs": 1,
+    "jp": "くうこう",
+    "it": "Aeroporto"
+  },
+  {
+    "id": "0x0CAA2F",
+    "ptrs": 1,
+    "jp": "パステル",
+    "it": "Pastello"
+  },
+  {
+    "id": "0x0CAA38",
+    "ptrs": 2,
+    "jp": "たなばた",
+    "it": "Tanabata"
+  },
+  {
+    "id": "0x0CAA41",
+    "ptrs": 1,
+    "jp": "にんじん",
+    "it": "Carota"
+  },
+  {
+    "id": "0x0CAA4A",
+    "ptrs": 1,
+    "jp": "カニかま",
+    "it": "Surimi"
+  },
+  {
+    "id": "0x0CAA53",
+    "ptrs": 1,
+    "jp": "メレンゲ",
+    "it": "Meringa"
+  },
+  {
+    "id": "0x0CAA5C",
+    "ptrs": 1,
+    "jp": "みるきぃ",
+    "it": "Milky"
+  },
+  {
+    "id": "0x0CAA65",
+    "ptrs": 1,
+    "jp": "クラウン",
+    "it": "Crown"
+  },
+  {
+    "id": "0x0CAA6E",
+    "ptrs": 1,
+    "jp": "クマノミ",
+    "it": "Pesce clown"
+  },
+  {
+    "id": "0x0CAA77",
+    "ptrs": 1,
+    "jp": "ハコフグ",
+    "it": "Pesce cofano"
+  },
+  {
+    "id": "0x0CAA80",
+    "ptrs": 1,
+    "jp": "ニワトリ",
+    "it": "Gallina"
+  },
+  {
+    "id": "0x0CAA89",
+    "ptrs": 1,
+    "jp": "ほしぞら",
+    "it": "Stellato"
+  },
+  {
+    "id": "0x0CAA92",
+    "ptrs": 1,
+    "jp": "はなゴマ",
+    "it": "Hanagoma"
+  },
+  {
+    "id": "0x0CAA9B",
+    "ptrs": 1,
+    "jp": "ゆかた♂",
+    "it": "Yukata ♂"
+  },
+  {
+    "id": "0x0CAAA4",
+    "ptrs": 1,
+    "jp": "ゆかた♀",
+    "it": "Yukata ♀"
+  },
+  {
+    "id": "0x0CAAAD",
+    "ptrs": 1,
+    "jp": "すっぴん",
+    "it": "Naturale"
+  },
+  {
+    "id": "0x0CAAB6",
+    "ptrs": 1,
+    "jp": "べにゴマ",
+    "it": "Benigoma"
+  },
+  {
+    "id": "0x0CAABF",
+    "ptrs": 1,
+    "jp": "ダチョウ",
+    "it": "Struzzo"
+  },
+  {
+    "id": "0x0CAAC8",
+    "ptrs": 1,
+    "jp": "とこのま",
+    "it": "Tokonoma"
+  },
+  {
+    "id": "0x0CAAD1",
+    "ptrs": 1,
+    "jp": "シロップ",
+    "it": "Sciroppo"
+  },
+  {
+    "id": "0x0CAADA",
+    "ptrs": 1,
+    "jp": "みずゴマ",
+    "it": "Mizugoma"
+  },
+  {
+    "id": "0x0CAAE3",
+    "ptrs": 1,
+    "jp": "うたゴマ",
+    "it": "Utagoma"
+  },
+  {
+    "id": "0x0CAAEC",
+    "ptrs": 1,
+    "jp": "あかはな",
+    "it": "Naso rosso"
+  },
+  {
+    "id": "0x0CAAF5",
+    "ptrs": 1,
+    "jp": "ダイバー",
+    "it": "Sub"
+  },
+  {
+    "id": "0x0CAAFE",
+    "ptrs": 1,
+    "jp": "ひげゴマ",
+    "it": "Higegoma"
+  },
+  {
+    "id": "0x0CAB07",
+    "ptrs": 1,
+    "jp": "もーゴマ",
+    "it": "Moogoma"
+  },
+  {
+    "id": "0x0CAB10",
+    "ptrs": 1,
+    "jp": "くろゴマ",
+    "it": "Kurogoma"
+  },
+  {
+    "id": "0x0CAB19",
+    "ptrs": 1,
+    "jp": "ぶりゴマ",
+    "it": "Burigoma"
+  },
+  {
+    "id": "0x0CAB22",
+    "ptrs": 1,
+    "jp": "ふとまゆ",
+    "it": "Sopr. folte"
+  },
+  {
+    "id": "0x0CAB2B",
+    "ptrs": 1,
+    "jp": "すみゴマ",
+    "it": "Sumigoma"
+  },
+  {
+    "id": "0x0CAB34",
+    "ptrs": 1,
+    "jp": "くろはな",
+    "it": "Naso nero"
+  },
+  {
+    "id": "0x0CAB3D",
+    "ptrs": 1,
+    "jp": "そらゴマ",
+    "it": "Soragoma"
+  },
+  {
+    "id": "0x0CAB46",
+    "ptrs": 1,
+    "jp": "たこのり",
+    "it": "Giro polpo"
+  },
+  {
+    "id": "0x0CAB4F",
+    "ptrs": 1,
+    "jp": "がくぼう",
+    "it": "Berretto"
+  },
+  {
+    "id": "0x0CAB58",
+    "ptrs": 1,
+    "jp": "しろくま",
+    "it": "Orso polare"
+  },
+  {
+    "id": "0x0CAB61",
+    "ptrs": 1,
+    "jp": "ちゃまめ",
+    "it": "Chamame"
+  },
+  {
+    "id": "0x0CAB6A",
+    "ptrs": 1,
+    "jp": "しろゴマ",
+    "it": "Shirogoma"
+  },
+  {
+    "id": "0x0CAB73",
+    "ptrs": 1,
+    "jp": "しろまゆ",
+    "it": "Sopr. bian."
+  },
+  {
+    "id": "0x0CAB7C",
+    "ptrs": 1,
+    "jp": "ハッピー",
+    "it": "Happy"
+  },
+  {
+    "id": "0x0CAB85",
+    "ptrs": 1,
+    "jp": "せいうち",
+    "it": "Tricheco"
+  },
+  {
+    "id": "0x0CAB8E",
+    "ptrs": 1,
+    "jp": "こパンダ",
+    "it": "Pandino"
+  },
+  {
+    "id": "0x0CAB97",
+    "ptrs": 3,
+    "jp": "クッキー",
+    "it": "Biscotto"
+  },
+  {
+    "id": "0x0CABA0",
+    "ptrs": 1,
+    "jp": "タカヤン",
+    "it": "Takayan"
+  },
+  {
+    "id": "0x0CABA9",
+    "ptrs": 1,
+    "jp": "フラップ",
+    "it": "Flap"
+  },
+  {
+    "id": "0x0CABB2",
+    "ptrs": 1,
+    "jp": "ささのは",
+    "it": "Ramo bambù"
+  },
+  {
+    "id": "0x0CABBB",
+    "ptrs": 2,
+    "jp": "ほうせき",
+    "it": "Gioiello"
+  },
+  {
+    "id": "0x0CABC4",
+    "ptrs": 1,
+    "jp": "ポロロン",
+    "it": "Pororon"
+  },
+  {
+    "id": "0x0CABCD",
+    "ptrs": 1,
+    "jp": "どうぶつ",
+    "it": "Animali"
+  },
+  {
+    "id": "0x0CABD6",
+    "ptrs": 3,
+    "jp": "%sの　%s",
+    "it": "%s: %s"
+  },
+  {
+    "id": "0x0CABDF",
+    "ptrs": 1,
+    "jp": "たべもの",
+    "it": "Cibo"
+  },
+  {
+    "id": "0x0CABE8",
+    "ptrs": 1,
+    "jp": "せつぶん",
+    "it": "Setsubun"
+  },
+  {
+    "id": "0x0CABF1",
+    "ptrs": 2,
+    "jp": "フラワー",
+    "it": "Fiori"
+  },
+  {
+    "id": "0x0CABFA",
+    "ptrs": 1,
+    "jp": "ムッキー",
+    "it": "Mukki"
+  },
+  {
+    "id": "0x0CAC03",
+    "ptrs": 1,
+    "jp": "おつきみ",
+    "it": "Luna piena"
+  },
+  {
+    "id": "0x0CAC0C",
+    "ptrs": 1,
+    "jp": "あまゴマ",
+    "it": "Amagoma"
+  },
+  {
+    "id": "0x0CAC15",
+    "ptrs": 1,
+    "jp": "スポーツ",
+    "it": "Sport"
+  },
+  {
+    "id": "0x0CAC1E",
+    "ptrs": 1,
+    "jp": "６月あめ",
+    "it": "Pioggia Giu."
+  },
+  {
+    "id": "0x0CAC27",
+    "ptrs": 1,
+    "jp": "いちゴマ",
+    "it": "Ichigoma"
+  },
+  {
+    "id": "0x0CAC30",
+    "ptrs": 1,
+    "jp": "しおゴマ",
+    "it": "Shiogoma"
+  },
+  {
+    "id": "0x0CAC39",
+    "ptrs": 1,
+    "jp": "ほしゴマ",
+    "it": "Hoshigoma"
+  },
+  {
+    "id": "0x0CAC42",
+    "ptrs": 1,
+    "jp": "しまゴマ",
+    "it": "Shimagoma"
+  },
+  {
+    "id": "0x0CAC4B",
+    "ptrs": 1,
+    "jp": "はむゴマ",
+    "it": "Hamugoma"
+  },
+  {
+    "id": "0x0CAC54",
+    "ptrs": 1,
+    "jp": "みけゴマ",
+    "it": "Mikegoma"
+  },
+  {
+    "id": "0x0CAC5D",
+    "ptrs": 1,
+    "jp": "ふじゴマ",
+    "it": "Fujigoma"
+  },
+  {
+    "id": "0x0CAC66",
+    "ptrs": 1,
+    "jp": "2くすのき",
+    "it": "2Kusunoki"
+  },
+  {
+    "id": "0x0CAC70",
+    "ptrs": 1,
+    "jp": "2むらまつ",
+    "it": "2Muramatsu"
+  },
+  {
+    "id": "0x0CAC7A",
+    "ptrs": 1,
+    "jp": "2こばやし",
+    "it": "2Kobayashi"
+  },
+  {
+    "id": "0x0CAC84",
+    "ptrs": 1,
+    "jp": "2さいとう",
+    "it": "2Saito"
+  },
+  {
+    "id": "0x0CAC8E",
+    "ptrs": 1,
+    "jp": "1たいぞう",
+    "it": "1Taizo"
+  },
+  {
+    "id": "0x0CAC98",
+    "ptrs": 1,
+    "jp": "2やまもと",
+    "it": "2Yamamoto"
+  },
+  {
+    "id": "0x0CACA2",
+    "ptrs": 1,
+    "jp": "%sの\n%s%s",
+    "it": "%s:\n%s%s"
+  },
+  {
+    "id": "0x0CACAC",
+    "ptrs": 1,
+    "jp": "2しらとり",
+    "it": "2Shiratori"
+  },
+  {
+    "id": "0x0CACB6",
+    "ptrs": 1,
+    "jp": "2そりまち",
+    "it": "2Sorimachi"
+  },
+  {
+    "id": "0x0CACC0",
+    "ptrs": 1,
+    "jp": "2つるおか",
+    "it": "2Tsuruoka"
+  },
+  {
+    "id": "0x0CACCA",
+    "ptrs": 1,
+    "jp": "2とどろき",
+    "it": "2Todoroki"
+  },
+  {
+    "id": "0x0CACD4",
+    "ptrs": 1,
+    "jp": "2ふるかわ",
+    "it": "2Furukawa"
+  },
+  {
+    "id": "0x0CACDE",
+    "ptrs": 1,
+    "jp": "2いのうえ",
+    "it": "2Inoue"
+  },
+  {
+    "id": "0x0CACE8",
+    "ptrs": 1,
+    "jp": "1ユースケ",
+    "it": "1Yusuke"
+  },
+  {
+    "id": "0x0CACF2",
+    "ptrs": 1,
+    "jp": "2えのもと",
+    "it": "2Enomoto"
+  },
+  {
+    "id": "0x0CACFC",
+    "ptrs": 1,
+    "jp": "2しまむら",
+    "it": "2Shimamura"
+  },
+  {
+    "id": "0x0CAD06",
+    "ptrs": 1,
+    "jp": "1としひこ",
+    "it": "1Toshihiko"
+  },
+  {
+    "id": "0x0CAD10",
+    "ptrs": 1,
+    "jp": "2きたおか",
+    "it": "2Kitaoka"
+  },
+  {
+    "id": "0x0CAD1A",
+    "ptrs": 1,
+    "jp": "びょういん",
+    "it": "Ospedale"
+  },
+  {
+    "id": "0x0CAD25",
+    "ptrs": 1,
+    "jp": "いしだたみ",
+    "it": "Ciottoli"
+  },
+  {
+    "id": "0x0CAD30",
+    "ptrs": 1,
+    "jp": "れもんゴマ",
+    "it": "Lemongoma"
+  },
+  {
+    "id": "0x0CAD3B",
+    "ptrs": 1,
+    "jp": "ひかるくん",
+    "it": "Hikaru-kun"
+  },
+  {
+    "id": "0x0CAD46",
+    "ptrs": 1,
+    "jp": "あひるマグ",
+    "it": "Tazza papera"
+  },
+  {
+    "id": "0x0CAD51",
+    "ptrs": 1,
+    "jp": "おんなのこ",
+    "it": "Femmina"
+  },
+  {
+    "id": "0x0CAD5C",
+    "ptrs": 1,
+    "jp": "おとこのこ",
+    "it": "Maschio"
+  },
+  {
+    "id": "0x0CAD67",
+    "ptrs": 1,
+    "jp": "佐々木さん",
+    "it": "Sasaki-san"
+  },
+  {
+    "id": "0x0CAD72",
+    "ptrs": 1,
+    "jp": "ハグレゴマ",
+    "it": "Haguregoma"
+  },
+  {
+    "id": "0x0CAD7D",
+    "ptrs": 1,
+    "jp": "マイペース",
+    "it": "Rilassato"
+  },
+  {
+    "id": "0x0CAD88",
+    "ptrs": 1,
+    "jp": "ものしりで",
+    "it": "Sapiente e"
+  },
+  {
+    "id": "0x0CAD93",
+    "ptrs": 1,
+    "jp": "あかいお花",
+    "it": "Fiore rosso"
+  },
+  {
+    "id": "0x0CAD9E",
+    "ptrs": 2,
+    "jp": "コックさん",
+    "it": "Cuoco"
+  },
+  {
+    "id": "0x0CADA9",
+    "ptrs": 1,
+    "jp": "ソファー３",
+    "it": "Divano 3"
+  },
+  {
+    "id": "0x0CADB4",
+    "ptrs": 1,
+    "jp": "フランソワ",
+    "it": "Francois"
+  },
+  {
+    "id": "0x0CADBF",
+    "ptrs": 1,
+    "jp": "こもの　%s",
+    "it": "Access. %s"
+  },
+  {
+    "id": "0x0CADCA",
+    "ptrs": 3,
+    "jp": "クローバー",
+    "it": "Quadrifoglio"
+  },
+  {
+    "id": "0x0CADD5",
+    "ptrs": 1,
+    "jp": "ソファー２",
+    "it": "Divano 2"
+  },
+  {
+    "id": "0x0CADE0",
+    "ptrs": 1,
+    "jp": "すべりだい",
+    "it": "Scivolo"
+  },
+  {
+    "id": "0x0CADEB",
+    "ptrs": 1,
+    "jp": "ソファー１",
+    "it": "Divano 1"
+  },
+  {
+    "id": "0x0CADF6",
+    "ptrs": 1,
+    "jp": "さくらんぼ",
+    "it": "Ciliegie"
+  },
+  {
+    "id": "0x0CAE01",
+    "ptrs": 1,
+    "jp": "きょうかい",
+    "it": "Chiesa"
+  },
+  {
+    "id": "0x0CAE0C",
+    "ptrs": 1,
+    "jp": "きょうしつ",
+    "it": "Classe"
+  },
+  {
+    "id": "0x0CAE17",
+    "ptrs": 1,
+    "jp": "みかんゴマ",
+    "it": "Goma Mikan"
+  },
+  {
+    "id": "0x0CAE22",
+    "ptrs": 1,
+    "jp": "くもとにじ",
+    "it": "Nubi e iride"
+  },
+  {
+    "id": "0x0CAE2D",
+    "ptrs": 1,
+    "jp": "こーたくん",
+    "it": "Kota"
+  },
+  {
+    "id": "0x0CAE38",
+    "ptrs": 1,
+    "jp": "つきとほし",
+    "it": "Luna e stelle"
+  },
+  {
+    "id": "0x0CAE43",
+    "ptrs": 1,
+    "jp": "プレゼント",
+    "it": "Regalo"
+  },
+  {
+    "id": "0x0CAE4E",
+    "ptrs": 1,
+    "jp": "あおいくも",
+    "it": "Nuvole blu"
+  },
+  {
+    "id": "0x0CAE59",
+    "ptrs": 2,
+    "jp": "ウサギさん",
+    "it": "Coniglietto"
+  },
+  {
+    "id": "0x0CAE64",
+    "ptrs": 1,
+    "jp": "あたま　%s",
+    "it": "Testa %s"
+  },
+  {
+    "id": "0x0CAE6F",
+    "ptrs": 1,
+    "jp": "ベビー　%s",
+    "it": "Cucciolo %s"
+  },
+  {
+    "id": "0x0CAE7A",
+    "ptrs": 1,
+    "jp": "くじらゴマ",
+    "it": "Goma Balena"
+  },
+  {
+    "id": "0x0CAE85",
+    "ptrs": 2,
+    "jp": "こいのぼり",
+    "it": "Koinobori"
+  },
+  {
+    "id": "0x0CAE90",
+    "ptrs": 1,
+    "jp": "レストラン",
+    "it": "Ristorante"
+  },
+  {
+    "id": "0x0CAE9B",
+    "ptrs": 1,
+    "jp": "ゆいちゃん",
+    "it": "Yui"
+  },
+  {
+    "id": "0x0CAEA6",
+    "ptrs": 1,
+    "jp": "はくちょう",
+    "it": "Cigno"
+  },
+  {
+    "id": "0x0CAEB1",
+    "ptrs": 1,
+    "jp": "カスタムＬ",
+    "it": "Custom L"
+  },
+  {
+    "id": "0x0CAEBC",
+    "ptrs": 2,
+    "jp": "クマちゃん",
+    "it": "Orsetto"
+  },
+  {
+    "id": "0x0CAEC7",
+    "ptrs": 1,
+    "jp": "サンタふく",
+    "it": "Abito Santa"
+  },
+  {
+    "id": "0x0CAED2",
+    "ptrs": 1,
+    "jp": "ドンファン",
+    "it": "Don Juan"
+  },
+  {
+    "id": "0x0CAEDD",
+    "ptrs": 1,
+    "jp": "カスタムＳ",
+    "it": "Custom S"
+  },
+  {
+    "id": "0x0CAEE8",
+    "ptrs": 1,
+    "jp": "マドレーヌ",
+    "it": "Madeleine"
+  },
+  {
+    "id": "0x0CAEF3",
+    "ptrs": 1,
+    "jp": "サンタぼう",
+    "it": "Cappello Santa"
+  },
+  {
+    "id": "0x0CAEFE",
+    "ptrs": 1,
+    "jp": "カスタムＭ",
+    "it": "Custom M"
+  },
+  {
+    "id": "0x0CAF09",
+    "ptrs": 1,
+    "jp": "ねこのひげ",
+    "it": "Baffi gatto"
+  },
+  {
+    "id": "0x0CAF14",
+    "ptrs": 1,
+    "jp": "ごまっちぃ",
+    "it": "Gomacchi"
+  },
+  {
+    "id": "0x0CAF1F",
+    "ptrs": 1,
+    "jp": "おちゃかい",
+    "it": "Festa del tè"
+  },
+  {
+    "id": "0x0CAF2A",
+    "ptrs": 1,
+    "jp": "ソファー４",
+    "it": "Divano 4"
+  },
+  {
+    "id": "0x0CAF35",
+    "ptrs": 1,
+    "jp": "プチトマト",
+    "it": "Pomodorino"
+  },
+  {
+    "id": "0x0CAF40",
+    "ptrs": 1,
+    "jp": "はーとゴマ",
+    "it": "Goma Cuore"
+  },
+  {
+    "id": "0x0CAF4B",
+    "ptrs": 1,
+    "jp": "なすのへた",
+    "it": "Stelo melanzana"
+  },
+  {
+    "id": "0x0CAF56",
+    "ptrs": 1,
+    "jp": "アルテミス",
+    "it": "Artemis"
+  },
+  {
+    "id": "0x0CAF61",
+    "ptrs": 1,
+    "jp": "クラゲのり",
+    "it": "Giro medusa"
+  },
+  {
+    "id": "0x0CAF6C",
+    "ptrs": 1,
+    "jp": "てんしのわ",
+    "it": "Aureola"
+  },
+  {
+    "id": "0x0CAF77",
+    "ptrs": 1,
+    "jp": "１ぽんのけ",
+    "it": "1 ciuffo"
+  },
+  {
+    "id": "0x0CAF82",
+    "ptrs": 1,
+    "jp": "２ほんのけ",
+    "it": "2 ciuffi"
+  },
+  {
+    "id": "0x0CAF8D",
+    "ptrs": 1,
+    "jp": "３ぼんのけ",
+    "it": "3 ciuffi"
+  },
+  {
+    "id": "0x0CAF98",
+    "ptrs": 1,
+    "jp": "４ほんのけ",
+    "it": "4 ciuffi"
+  },
+  {
+    "id": "0x0CAFA3",
+    "ptrs": 2,
+    "jp": "ぼくじょう",
+    "it": "Fattoria"
+  },
+  {
+    "id": "0x0CAFAE",
+    "ptrs": 1,
+    "jp": "サングラス",
+    "it": "Occhiali sole"
+  },
+  {
+    "id": "0x0CAFB9",
+    "ptrs": 1,
+    "jp": "げんきまゆ",
+    "it": "Sopracc. vispe"
+  },
+  {
+    "id": "0x0CAFC4",
+    "ptrs": 1,
+    "jp": "しろいひげ",
+    "it": "Baffi bianchi"
+  },
+  {
+    "id": "0x0CAFCF",
+    "ptrs": 1,
+    "jp": "ふかしいも",
+    "it": "Patata dolce"
+  },
+  {
+    "id": "0x0CAFDA",
+    "ptrs": 1,
+    "jp": "しろこぐま",
+    "it": "Orsetto polare"
+  },
+  {
+    "id": "0x0CAFE5",
+    "ptrs": 1,
+    "jp": "エリザベス",
+    "it": "Elizabeth"
+  },
+  {
+    "id": "0x0CAFF0",
+    "ptrs": 1,
+    "jp": "ごまたろう",
+    "it": "Gomataro"
+  },
+  {
+    "id": "0x0CAFFB",
+    "ptrs": 1,
+    "jp": "まめまーめ",
+    "it": "Mamemame"
+  },
+  {
+    "id": "0x0CB006",
+    "ptrs": 1,
+    "jp": "じゃがいも",
+    "it": "Patata"
+  },
+  {
+    "id": "0x0CB011",
+    "ptrs": 3,
+    "jp": "%s%sの　%s",
+    "it": "%s%s: %s"
+  },
+  {
+    "id": "0x0CB01C",
+    "ptrs": 1,
+    "jp": "カトリーヌ",
+    "it": "Catherine"
+  },
+  {
+    "id": "0x0CB027",
+    "ptrs": 1,
+    "jp": "まめじろう",
+    "it": "Mamejiro"
+  },
+  {
+    "id": "0x0CB032",
+    "ptrs": 2,
+    "jp": "ひなまつり",
+    "it": "Hinamatsuri"
+  },
+  {
+    "id": "0x0CB03D",
+    "ptrs": 1,
+    "jp": "からだ　%s",
+    "it": "Corpo %s"
+  },
+  {
+    "id": "0x0CB048",
+    "ptrs": 1,
+    "jp": "ひなまつり",
+    "it": "Hinamatsuri"
+  },
+  {
+    "id": "0x0CB053",
+    "ptrs": 1,
+    "jp": "こいのぼり",
+    "it": "Koinobori"
+  },
+  {
+    "id": "0x0CB05E",
+    "ptrs": 1,
+    "jp": "ぱんだゴマ",
+    "it": "Goma Panda"
+  },
+  {
+    "id": "0x0CB069",
+    "ptrs": 1,
+    "jp": "なつまつり",
+    "it": "Festa estiva"
+  },
+  {
+    "id": "0x0CB074",
+    "ptrs": 1,
+    "jp": "ハロウィン",
+    "it": "Halloween"
+  },
+  {
+    "id": "0x0CB07F",
+    "ptrs": 1,
+    "jp": "さくらゴマ",
+    "it": "Goma Sakura"
+  },
+  {
+    "id": "0x0CB08A",
+    "ptrs": 1,
+    "jp": "クリスマス",
+    "it": "Natale"
+  },
+  {
+    "id": "0x0CB095",
+    "ptrs": 1,
+    "jp": "すみれゴマ",
+    "it": "Goma Viola"
+  },
+  {
+    "id": "0x0CB0A0",
+    "ptrs": 2,
+    "jp": "ちょうちょ",
+    "it": "Farfalla"
+  },
+  {
+    "id": "0x0CB0AB",
+    "ptrs": 1,
+    "jp": "%s%sの\n%s%s",
+    "it": "%s%s:\n%s%s"
+  },
+  {
+    "id": "0x0CB0B7",
+    "ptrs": 1,
+    "jp": "ふじさんゴマ",
+    "it": "Goma Fuji"
+  },
+  {
+    "id": "0x0CB0C4",
+    "ptrs": 1,
+    "jp": "ももはむゴマ",
+    "it": "Goma Criceto"
+  },
+  {
+    "id": "0x0CB0D1",
+    "ptrs": 1,
+    "jp": "さくらちゃん",
+    "it": "Sakura"
+  },
+  {
+    "id": "0x0CB0DE",
+    "ptrs": 1,
+    "jp": "ちゃとらゴマ",
+    "it": "Goma Tigrato"
+  },
+  {
+    "id": "0x0CB0EB",
+    "ptrs": 1,
+    "jp": "まっちゃゴマ",
+    "it": "Goma Matcha"
+  },
+  {
+    "id": "0x0CB0F8",
+    "ptrs": 1,
+    "jp": "えんどうゴマ",
+    "it": "Goma Pisello"
+  },
+  {
+    "id": "0x0CB105",
+    "ptrs": 1,
+    "jp": "マリエちゃん",
+    "it": "Marie"
+  },
+  {
+    "id": "0x0CB112",
+    "ptrs": 1,
+    "jp": "いぬミミちゃ",
+    "it": "Orec. cane br."
+  },
+  {
+    "id": "0x0CB11F",
+    "ptrs": 1,
+    "jp": "まるミミしろ",
+    "it": "Orec. tonde bia."
+  },
+  {
+    "id": "0x0CB12C",
+    "ptrs": 1,
+    "jp": "あまえんぼう",
+    "it": "Coccolone"
+  },
+  {
+    "id": "0x0CB139",
+    "ptrs": 1,
+    "jp": "しゃこうてき",
+    "it": "Socievole"
+  },
+  {
+    "id": "0x0CB146",
+    "ptrs": 1,
+    "jp": "きれいずきで",
+    "it": "Ordinato e"
+  },
+  {
+    "id": "0x0CB153",
+    "ptrs": 1,
+    "jp": "どりょくかで",
+    "it": "Impegnato e"
+  },
+  {
+    "id": "0x0CB160",
+    "ptrs": 2,
+    "jp": "チューリップ",
+    "it": "Tulipano"
+  },
+  {
+    "id": "0x0CB16D",
+    "ptrs": 2,
+    "jp": "おしょうがつ",
+    "it": "Capodanno"
+  },
+  {
+    "id": "0x0CB17A",
+    "ptrs": 2,
+    "jp": "ぶんぶんぶん",
+    "it": "Bzz Bzz Bzz"
+  },
+  {
+    "id": "0x0CB187",
+    "ptrs": 2,
+    "jp": "かえるのうた",
+    "it": "Canto della rana"
+  },
+  {
+    "id": "0x0CB194",
+    "ptrs": 2,
+    "jp": "かんきのうた",
+    "it": "Inno alla Gioia"
+  },
+  {
+    "id": "0x0CB1A1",
+    "ptrs": 1,
+    "jp": "ゆでキャベツ",
+    "it": "Cavolo bollito"
+  },
+  {
+    "id": "0x0CB1AE",
+    "ptrs": 1,
+    "jp": "まじょのふく",
+    "it": "Abito strega"
+  },
+  {
+    "id": "0x0CB1BB",
+    "ptrs": 1,
+    "jp": "たべもの　%s",
+    "it": "Cibo %s"
+  },
+  {
+    "id": "0x0CB1C8",
+    "ptrs": 1,
+    "jp": "パイナップル",
+    "it": "Ananas"
+  },
+  {
+    "id": "0x0CB1D5",
+    "ptrs": 1,
+    "jp": "テーブル　%s",
+    "it": "Tavolo %s"
+  },
+  {
+    "id": "0x0CB1E2",
+    "ptrs": 1,
+    "jp": "かべがみ　%s",
+    "it": "Parete %s"
+  },
+  {
+    "id": "0x0CB1EF",
+    "ptrs": 1,
+    "jp": "２月せつぶん",
+    "it": "Feb: Setsubun"
+  },
+  {
+    "id": "0x0CB1FC",
+    "ptrs": 1,
+    "jp": "イチゴミルク",
+    "it": "Latte fragola"
+  },
+  {
+    "id": "0x0CB209",
+    "ptrs": 1,
+    "jp": "つぶしたまめ",
+    "it": "Purea di fagioli"
+  },
+  {
+    "id": "0x0CB216",
+    "ptrs": 1,
+    "jp": "ベビープリン",
+    "it": "Budino cucciolo"
+  },
+  {
+    "id": "0x0CB223",
+    "ptrs": 1,
+    "jp": "%s%sが・・・",
+    "it": "%s%s..."
+  },
+  {
+    "id": "0x0CB230",
+    "ptrs": 1,
+    "jp": "きいろいはな",
+    "it": "Fiore giallo"
+  },
+  {
+    "id": "0x0CB23D",
+    "ptrs": 1,
+    "jp": "しろいベッド",
+    "it": "Letto bianco"
+  },
+  {
+    "id": "0x0CB24A",
+    "ptrs": 1,
+    "jp": "ジェニファー",
+    "it": "Jennifer"
+  },
+  {
+    "id": "0x0CB257",
+    "ptrs": 1,
+    "jp": "バナナミルク",
+    "it": "Latte banana"
+  },
+  {
+    "id": "0x0CB264",
+    "ptrs": 1,
+    "jp": "しろいアヒル",
+    "it": "Papera bianca"
+  },
+  {
+    "id": "0x0CB271",
+    "ptrs": 2,
+    "jp": "りゅうひょう",
+    "it": "Banchisa"
+  },
+  {
+    "id": "0x0CB27E",
+    "ptrs": 1,
+    "jp": "おはなばたけ",
+    "it": "Campo di fiori"
+  },
+  {
+    "id": "0x0CB28B",
+    "ptrs": 1,
+    "jp": "すいぞくかん",
+    "it": "Acquario"
+  },
+  {
+    "id": "0x0CB298",
+    "ptrs": 1,
+    "jp": "ピンクのはな",
+    "it": "Fiore rosa"
+  },
+  {
+    "id": "0x0CB2A5",
+    "ptrs": 1,
+    "jp": "８月おまつり",
+    "it": "Ago: Festival"
+  },
+  {
+    "id": "0x0CB2B2",
+    "ptrs": 1,
+    "jp": "うさぎのマグ",
+    "it": "Tazza coniglio"
+  },
+  {
+    "id": "0x0CB2BF",
+    "ptrs": 1,
+    "jp": "うたのひろば",
+    "it": "Piazza canto"
+  },
+  {
+    "id": "0x0CB2CC",
+    "ptrs": 1,
+    "jp": "ピンクのくも",
+    "it": "Nuvole rosa"
+  },
+  {
+    "id": "0x0CB2D9",
+    "ptrs": 1,
+    "jp": "タータンあか",
+    "it": "Tartan rosso"
+  },
+  {
+    "id": "0x0CB2E6",
+    "ptrs": 1,
+    "jp": "チンゲンサイ",
+    "it": "Bok choy"
+  },
+  {
+    "id": "0x0CB2F3",
+    "ptrs": 1,
+    "jp": "おかしのくに",
+    "it": "Regno dei dolci"
+  },
+  {
+    "id": "0x0CB300",
+    "ptrs": 1,
+    "jp": "うんどうぎ♀",
+    "it": "Tuta sport (F)"
+  },
+  {
+    "id": "0x0CB30D",
+    "ptrs": 1,
+    "jp": "ガーデニング",
+    "it": "Giardinaggio"
+  },
+  {
+    "id": "0x0CB31A",
+    "ptrs": 1,
+    "jp": "おゆうぎかい",
+    "it": "Recita"
+  },
+  {
+    "id": "0x0CB327",
+    "ptrs": 1,
+    "jp": "９月おつきみ",
+    "it": "Set: Festa Luna"
+  },
+  {
+    "id": "0x0CB334",
+    "ptrs": 1,
+    "jp": "イルカ・あお",
+    "it": "Delfino blu"
+  },
+  {
+    "id": "0x0CB341",
+    "ptrs": 1,
+    "jp": "まろももゴマ",
+    "it": "Goma Pesca"
+  },
+  {
+    "id": "0x0CB34E",
+    "ptrs": 1,
+    "jp": "タータンあお",
+    "it": "Tartan blu"
+  },
+  {
+    "id": "0x0CB35B",
+    "ptrs": 1,
+    "jp": "アテンダント",
+    "it": "Hostess"
+  },
+  {
+    "id": "0x0CB368",
+    "ptrs": 1,
+    "jp": "うんどうぎ♂",
+    "it": "Tuta sport (M)"
+  },
+  {
+    "id": "0x0CB375",
+    "ptrs": 1,
+    "jp": "セーラーふく",
+    "it": "Abito marinaio"
+  },
+  {
+    "id": "0x0CB382",
+    "ptrs": 1,
+    "jp": "ハチのパンツ",
+    "it": "Calzoni ape"
+  },
+  {
+    "id": "0x0CB38F",
+    "ptrs": 1,
+    "jp": "てんしのふく",
+    "it": "Abito angelo"
+  },
+  {
+    "id": "0x0CB39C",
+    "ptrs": 1,
+    "jp": "あくまのふく",
+    "it": "Abito diavolo"
+  },
+  {
+    "id": "0x0CB3A9",
+    "ptrs": 1,
+    "jp": "オニのパンツ",
+    "it": "Calzoni oni"
+  },
+  {
+    "id": "0x0CB3B6",
+    "ptrs": 1,
+    "jp": "よろしくね！",
+    "it": "Piacere!"
+  },
+  {
+    "id": "0x0CB3C3",
+    "ptrs": 1,
+    "jp": "あかいはっぱ",
+    "it": "Foglia rossa"
+  },
+  {
+    "id": "0x0CB3D0",
+    "ptrs": 1,
+    "jp": "うさミミそら",
+    "it": "Orec. con. blu"
+  },
+  {
+    "id": "0x0CB3DD",
+    "ptrs": 1,
+    "jp": "リボン・あか",
+    "it": "Fiocco rosso"
+  },
+  {
+    "id": "0x0CB3EA",
+    "ptrs": 1,
+    "jp": "ピンクのお花",
+    "it": "Fiore rosa"
+  },
+  {
+    "id": "0x0CB3F7",
+    "ptrs": 1,
+    "jp": "きいろいお花",
+    "it": "Fiore giallo"
+  },
+  {
+    "id": "0x0CB404",
+    "ptrs": 1,
+    "jp": "カップケーキ",
+    "it": "Cupcake"
+  },
+  {
+    "id": "0x0CB411",
+    "ptrs": 1,
+    "jp": "ねこミミくろ",
+    "it": "Orec. gatto nere"
+  },
+  {
+    "id": "0x0CB41E",
+    "ptrs": 1,
+    "jp": "ねこミミしろ",
+    "it": "Orec. gatto bia."
+  },
+  {
+    "id": "0x0CB42B",
+    "ptrs": 1,
+    "jp": "うさミミしろ",
+    "it": "Orec. con. bia."
+  },
+  {
+    "id": "0x0CB438",
+    "ptrs": 1,
+    "jp": "まるミミくろ",
+    "it": "Orec. tonde nere"
+  },
+  {
+    "id": "0x0CB445",
+    "ptrs": 1,
+    "jp": "まるミミちゃ",
+    "it": "Orec. tonde br."
+  },
+  {
+    "id": "0x0CB452",
+    "ptrs": 1,
+    "jp": "いぬミミくろ",
+    "it": "Orec. cane nere"
+  },
+  {
+    "id": "0x0CB45F",
+    "ptrs": 1,
+    "jp": "チョコレート",
+    "it": "Cioccolato"
+  },
+  {
+    "id": "0x0CB46C",
+    "ptrs": 1,
+    "jp": "いぬミミしろ",
+    "it": "Orec. cane bia."
+  },
+  {
+    "id": "0x0CB479",
+    "ptrs": 1,
+    "jp": "くまさんマグ",
+    "it": "Tazza orsetto"
+  },
+  {
+    "id": "0x0CB486",
+    "ptrs": 1,
+    "jp": "すいへいさん",
+    "it": "Marinaio"
+  },
+  {
+    "id": "0x0CB493",
+    "ptrs": 1,
+    "jp": "ボンボンあか",
+    "it": "Pon-pon rosso"
+  },
+  {
+    "id": "0x0CB4A0",
+    "ptrs": 1,
+    "jp": "オニのツノ１",
+    "it": "Corna oni 1"
+  },
+  {
+    "id": "0x0CB4AD",
+    "ptrs": 1,
+    "jp": "オニのツノ２",
+    "it": "Corna oni 2"
+  },
+  {
+    "id": "0x0CB4BA",
+    "ptrs": 1,
+    "jp": "あくまのツノ",
+    "it": "Corna diavolo"
+  },
+  {
+    "id": "0x0CB4C7",
+    "ptrs": 1,
+    "jp": "ベビーミルク",
+    "it": "Latte cucciolo"
+  },
+  {
+    "id": "0x0CB4D4",
+    "ptrs": 1,
+    "jp": "しかくメガネ",
+    "it": "Occhiali quadri"
+  },
+  {
+    "id": "0x0CB4E1",
+    "ptrs": 1,
+    "jp": "ほしのめがね",
+    "it": "Occhiali stella"
+  },
+  {
+    "id": "0x0CB4EE",
+    "ptrs": 1,
+    "jp": "りりしいまゆ",
+    "it": "Sopracc. fiere"
+  },
+  {
+    "id": "0x0CB4FB",
+    "ptrs": 1,
+    "jp": "おいしゃさん",
+    "it": "Dottore"
+  },
+  {
+    "id": "0x0CB508",
+    "ptrs": 1,
+    "jp": "せんすいかん",
+    "it": "Sottomarino"
+  },
+  {
+    "id": "0x0CB515",
+    "ptrs": 1,
+    "jp": "なまクリーム",
+    "it": "Panna montata"
+  },
+  {
+    "id": "0x0CB522",
+    "ptrs": 2,
+    "jp": "きらきらぼし",
+    "it": "Stella stellina"
+  },
+  {
+    "id": "0x0CB52F",
+    "ptrs": 1,
+    "jp": "はたらくひと",
+    "it": "Lavoratore"
+  },
+  {
+    "id": "0x0CB53C",
+    "ptrs": 1,
+    "jp": "おしょうがつ",
+    "it": "Capodanno"
+  },
+  {
+    "id": "0x0CB549",
+    "ptrs": 1,
+    "jp": "どうぶつえん",
+    "it": "Zoo"
+  },
+  {
+    "id": "0x0CB556",
+    "ptrs": 1,
+    "jp": "まろちゃゴマ",
+    "it": "Goma Bruno"
+  },
+  {
+    "id": "0x0CB563",
+    "ptrs": 1,
+    "jp": "あかねちゃん",
+    "it": "Akane"
+  },
+  {
+    "id": "0x0CB570",
+    "ptrs": 1,
+    "jp": "ふじごまゴマ",
+    "it": "Goma Glicine"
+  },
+  {
+    "id": "0x0CB57D",
+    "ptrs": 1,
+    "jp": "おからケーキ",
+    "it": "Torta okara"
+  },
+  {
+    "id": "0x0CB58A",
+    "ptrs": 1,
+    "jp": "あおぱんだゴマ",
+    "it": "Goma Panda Blu"
+  },
+  {
+    "id": "0x0CB599",
+    "ptrs": 1,
+    "jp": "くろーばーゴマ",
+    "it": "Goma Quadrifoglio"
+  },
+  {
+    "id": "0x0CB5A8",
+    "ptrs": 1,
+    "jp": "ふつうのとうふ",
+    "it": "Tofu normale"
+  },
+  {
+    "id": "0x0CB5B7",
+    "ptrs": 1,
+    "jp": "げんじつてきで",
+    "it": "Realista e"
+  },
+  {
+    "id": "0x0CB5C6",
+    "ptrs": 1,
+    "jp": "ロマンチストで",
+    "it": "Romantico e"
+  },
+  {
+    "id": "0x0CB5D5",
+    "ptrs": 1,
+    "jp": "しましまみずぎ",
+    "it": "Costume a righe"
+  },
+  {
+    "id": "0x0CB5E4",
+    "ptrs": 2,
+    "jp": "もりのくまさん",
+    "it": "L'orso nel bosco"
+  },
+  {
+    "id": "0x0CB5F3",
+    "ptrs": 2,
+    "jp": "ジングル・ベル",
+    "it": "Jingle Bells"
+  },
+  {
+    "id": "0x0CB602",
+    "ptrs": 2,
+    "jp": "きよしこのよる",
+    "it": "Astro del Ciel"
+  },
+  {
+    "id": "0x0CB611",
+    "ptrs": 1,
+    "jp": "うずらのたまご",
+    "it": "Uovo di quaglia"
+  },
+  {
+    "id": "0x0CB620",
+    "ptrs": 2,
+    "jp": "おたんじょうび",
+    "it": "Compleanno"
+  },
+  {
+    "id": "0x0CB62F",
+    "ptrs": 1,
+    "jp": "おとうふプリン",
+    "it": "Budino di tofu"
+  },
+  {
+    "id": "0x0CB63E",
+    "ptrs": 1,
+    "jp": "マグロのさしみ",
+    "it": "Sashimi di tonno"
+  },
+  {
+    "id": "0x0CB64D",
+    "ptrs": 1,
+    "jp": "コーヒーミルク",
+    "it": "Caffellatte"
+  },
+  {
+    "id": "0x0CB65C",
+    "ptrs": 1,
+    "jp": "トマトジュース",
+    "it": "Succo pomodoro"
+  },
+  {
+    "id": "0x0CB66B",
+    "ptrs": 1,
+    "jp": "やさいジュース",
+    "it": "Succo verdure"
+  },
+  {
+    "id": "0x0CB67A",
+    "ptrs": 1,
+    "jp": "ベビーおとうふ",
+    "it": "Tofu cucciolo"
+  },
+  {
+    "id": "0x0CB689",
+    "ptrs": 1,
+    "jp": "オレンジのはな",
+    "it": "Fiore arancio"
+  },
+  {
+    "id": "0x0CB698",
+    "ptrs": 1,
+    "jp": "ピンクのベッド",
+    "it": "Letto rosa"
+  },
+  {
+    "id": "0x0CB6A7",
+    "ptrs": 1,
+    "jp": "きいろのベッド",
+    "it": "Letto giallo"
+  },
+  {
+    "id": "0x0CB6B6",
+    "ptrs": 1,
+    "jp": "レースのカップ",
+    "it": "Tazza di pizzo"
+  },
+  {
+    "id": "0x0CB6C5",
+    "ptrs": 1,
+    "jp": "もっているかず",
+    "it": "Quantità"
+  },
+  {
+    "id": "0x0CB6D4",
+    "ptrs": 1,
+    "jp": "リボンのカップ",
+    "it": "Tazza fiocco"
+  },
+  {
+    "id": "0x0CB6E3",
+    "ptrs": 1,
+    "jp": "おんぷのカップ",
+    "it": "Tazza note"
+  },
+  {
+    "id": "0x0CB6F2",
+    "ptrs": 1,
+    "jp": "ピンクのアヒル",
+    "it": "Papera rosa"
+  },
+  {
+    "id": "0x0CB701",
+    "ptrs": 1,
+    "jp": "ブルーのアヒル",
+    "it": "Papera blu"
+  },
+  {
+    "id": "0x0CB710",
+    "ptrs": 1,
+    "jp": "ゆきのふうけい",
+    "it": "Paesaggio neve"
+  },
+  {
+    "id": "0x0CB71F",
+    "ptrs": 1,
+    "jp": "おとめのおへや",
+    "it": "Stanza ragazza"
+  },
+  {
+    "id": "0x0CB72E",
+    "ptrs": 1,
+    "jp": "きょうぎじょう",
+    "it": "Stadio"
+  },
+  {
+    "id": "0x0CB73D",
+    "ptrs": 1,
+    "jp": "きいろのアヒル",
+    "it": "Papera gialla"
+  },
+  {
+    "id": "0x0CB74C",
+    "ptrs": 1,
+    "jp": "３月ひなまつり",
+    "it": "Mar: Hinamatsuri"
+  },
+  {
+    "id": "0x0CB75B",
+    "ptrs": 1,
+    "jp": "４月にゅうがく",
+    "it": "Apr: Scuola"
+  },
+  {
+    "id": "0x0CB76A",
+    "ptrs": 1,
+    "jp": "５月こいのぼり",
+    "it": "Mag: Koinobori"
+  },
+  {
+    "id": "0x0CB779",
+    "ptrs": 1,
+    "jp": "１０月スポーツ",
+    "it": "Ott: Sport"
+  },
+  {
+    "id": "0x0CB788",
+    "ptrs": 1,
+    "jp": "ブルーのベッド",
+    "it": "Letto blu"
+  },
+  {
+    "id": "0x0CB797",
+    "ptrs": 1,
+    "jp": "あおいキラキラ",
+    "it": "Scintille blu"
+  },
+  {
+    "id": "0x0CB7A6",
+    "ptrs": 1,
+    "jp": "ペンギン・あお",
+    "it": "Pinguino blu"
+  },
+  {
+    "id": "0x0CB7B5",
+    "ptrs": 1,
+    "jp": "アザラシ・しろ",
+    "it": "Foca bianca"
+  },
+  {
+    "id": "0x0CB7C4",
+    "ptrs": 1,
+    "jp": "アザラシ・ごま",
+    "it": "Foca maculata"
+  },
+  {
+    "id": "0x0CB7D3",
+    "ptrs": 1,
+    "jp": "はいいろレンガ",
+    "it": "Mattoni grigi"
+  },
+  {
+    "id": "0x0CB7E2",
+    "ptrs": 1,
+    "jp": "ギンガムピンク",
+    "it": "Quadretti rosa"
+  },
+  {
+    "id": "0x0CB7F1",
+    "ptrs": 1,
+    "jp": "しんかんせん１",
+    "it": "Shinkansen 1"
+  },
+  {
+    "id": "0x0CB800",
+    "ptrs": 1,
+    "jp": "しんかんせん２",
+    "it": "Shinkansen 2"
+  },
+  {
+    "id": "0x0CB80F",
+    "ptrs": 1,
+    "jp": "はなよめのふく",
+    "it": "Abito sposa"
+  },
+  {
+    "id": "0x0CB81E",
+    "ptrs": 1,
+    "jp": "はなむこのふく",
+    "it": "Abito sposo"
+  },
+  {
+    "id": "0x0CB82D",
+    "ptrs": 1,
+    "jp": "がくせいふく♂",
+    "it": "Divisa sc. (M)"
+  },
+  {
+    "id": "0x0CB83C",
+    "ptrs": 1,
+    "jp": "おうさまのふく",
+    "it": "Abito da re"
+  },
+  {
+    "id": "0x0CB84B",
+    "ptrs": 1,
+    "jp": "ニットぼうあお",
+    "it": "Berretto blu"
+  },
+  {
+    "id": "0x0CB85A",
+    "ptrs": 1,
+    "jp": "パイロットぼう",
+    "it": "Casco pilota"
+  },
+  {
+    "id": "0x0CB869",
+    "ptrs": 1,
+    "jp": "おびなのきもの",
+    "it": "Kimono principe"
+  },
+  {
+    "id": "0x0CB878",
+    "ptrs": 1,
+    "jp": "めびなのきもの",
+    "it": "Kimono dama"
+  },
+  {
+    "id": "0x0CB887",
+    "ptrs": 1,
+    "jp": "セーター・あお",
+    "it": "Maglione blu"
+  },
+  {
+    "id": "0x0CB896",
+    "ptrs": 1,
+    "jp": "おとめのふく１",
+    "it": "Abito ragazza 1"
+  },
+  {
+    "id": "0x0CB8A5",
+    "ptrs": 1,
+    "jp": "おとめのふく２",
+    "it": "Abito ragazza 2"
+  },
+  {
+    "id": "0x0CB8B4",
+    "ptrs": 1,
+    "jp": "はなよめベール",
+    "it": "Velo da sposa"
+  },
+  {
+    "id": "0x0CB8C3",
+    "ptrs": 1,
+    "jp": "チェックハット",
+    "it": "Cappello quadri"
+  },
+  {
+    "id": "0x0CB8D2",
+    "ptrs": 1,
+    "jp": "リボン・ピンク",
+    "it": "Fiocco rosa"
+  },
+  {
+    "id": "0x0CB8E1",
+    "ptrs": 1,
+    "jp": "リボン・きいろ",
+    "it": "Fiocco giallo"
+  },
+  {
+    "id": "0x0CB8F0",
+    "ptrs": 1,
+    "jp": "スポーツぼう♀",
+    "it": "Capp. sport (F)"
+  },
+  {
+    "id": "0x0CB8FF",
+    "ptrs": 1,
+    "jp": "スポーツぼう♂",
+    "it": "Capp. sport (M)"
+  },
+  {
+    "id": "0x0CB90E",
+    "ptrs": 1,
+    "jp": "みどりのはっぱ",
+    "it": "Foglia verde"
+  },
+  {
+    "id": "0x0CB91D",
+    "ptrs": 1,
+    "jp": "うさミミさくら",
+    "it": "Orec. con. rosa"
+  },
+  {
+    "id": "0x0CB92C",
+    "ptrs": 1,
+    "jp": "まるミミさくら",
+    "it": "Orec. tonde rosa"
+  },
+  {
+    "id": "0x0CB93B",
+    "ptrs": 1,
+    "jp": "メイドさんクロ",
+    "it": "Cameriera nera"
+  },
+  {
+    "id": "0x0CB94A",
+    "ptrs": 1,
+    "jp": "アイスのコーン",
+    "it": "Cono gelato"
+  },
+  {
+    "id": "0x0CB959",
+    "ptrs": 1,
+    "jp": "おたんじょうび",
+    "it": "Compleanno"
+  },
+  {
+    "id": "0x0CB968",
+    "ptrs": 1,
+    "jp": "まじょのぼうし",
+    "it": "Cappello strega"
+  },
+  {
+    "id": "0x0CB977",
+    "ptrs": 1,
+    "jp": "サッカーボール",
+    "it": "Pallone calcio"
+  },
+  {
+    "id": "0x0CB986",
+    "ptrs": 1,
+    "jp": "ボンボンきいろ",
+    "it": "Pon-pon giallo"
+  },
+  {
+    "id": "0x0CB995",
+    "ptrs": 1,
+    "jp": "トナカイのつの",
+    "it": "Corna di renna"
+  },
+  {
+    "id": "0x0CB9A4",
+    "ptrs": 1,
+    "jp": "キツネのおめん",
+    "it": "Maschera volpe"
+  },
+  {
+    "id": "0x0CB9B3",
+    "ptrs": 1,
+    "jp": "ウサギのおめん",
+    "it": "Maschera lepre"
+  },
+  {
+    "id": "0x0CB9C2",
+    "ptrs": 1,
+    "jp": "おびなのぼうし",
+    "it": "Capp. principe"
+  },
+  {
+    "id": "0x0CB9D1",
+    "ptrs": 1,
+    "jp": "ひめのかつら１",
+    "it": "Parrucca dama 1"
+  },
+  {
+    "id": "0x0CB9E0",
+    "ptrs": 1,
+    "jp": "ひめのかつら２",
+    "it": "Parrucca dama 2"
+  },
+  {
+    "id": "0x0CB9EF",
+    "ptrs": 1,
+    "jp": "ひめのかつら３",
+    "it": "Parrucca dama 3"
+  },
+  {
+    "id": "0x0CB9FE",
+    "ptrs": 1,
+    "jp": "だんしゃくひげ",
+    "it": "Baffi barone"
+  },
+  {
+    "id": "0x0CBA0D",
+    "ptrs": 1,
+    "jp": "まんまるメガネ",
+    "it": "Occhiali tondi"
+  },
+  {
+    "id": "0x0CBA1C",
+    "ptrs": 1,
+    "jp": "ガリベンメガネ",
+    "it": "Occhiali studio"
+  },
+  {
+    "id": "0x0CBA2B",
+    "ptrs": 1,
+    "jp": "ハートのめがね",
+    "it": "Occhiali cuore"
+  },
+  {
+    "id": "0x0CBA3A",
+    "ptrs": 1,
+    "jp": "ベビータイツき",
+    "it": "Collant gialli"
+  },
+  {
+    "id": "0x0CBA49",
+    "ptrs": 1,
+    "jp": "ペンギンのヒナ",
+    "it": "Cucc. pinguino"
+  },
+  {
+    "id": "0x0CBA58",
+    "ptrs": 1,
+    "jp": "ひとりでうたう",
+    "it": "Canta da solo"
+  },
+  {
+    "id": "0x0CBA67",
+    "ptrs": 1,
+    "jp": "イルカ・ピンク",
+    "it": "Delfino rosa"
+  },
+  {
+    "id": "0x0CBA76",
+    "ptrs": 1,
+    "jp": "ひとりでおよぐ",
+    "it": "Nuota da solo"
+  },
+  {
+    "id": "0x0CBA85",
+    "ptrs": 1,
+    "jp": "がくせいふく♀",
+    "it": "Divisa sc. (F)"
+  },
+  {
+    "id": "0x0CBA94",
+    "ptrs": 1,
+    "jp": "ハートとダイヤ",
+    "it": "Cuori e quadri"
+  },
+  {
+    "id": "0x0CBAA3",
+    "ptrs": 1,
+    "jp": "にゅうがくしき",
+    "it": "Primo di scuola"
+  },
+  {
+    "id": "0x0CBAB2",
+    "ptrs": 1,
+    "jp": "ももぱんだゴマ",
+    "it": "Pandagoma rosa"
+  },
+  {
+    "id": "0x0CBAC1",
+    "ptrs": 1,
+    "jp": "ちゃぱんだゴマ",
+    "it": "Pandagoma noce"
+  },
+  {
+    "id": "0x0CBAD0",
+    "ptrs": 1,
+    "jp": "ユーモアがあって",
+    "it": "Ha umorismo"
+  },
+  {
+    "id": "0x0CBAE1",
+    "ptrs": 1,
+    "jp": "プライドがたかい",
+    "it": "Orgoglioso"
+  },
+  {
+    "id": "0x0CBAF2",
+    "ptrs": 1,
+    "jp": "？？？？？？？？",
+    "it": "????????"
+  },
+  {
+    "id": "0x0CBB03",
+    "ptrs": 1,
+    "jp": "まめかわやとうふ",
+    "it": "Tofu Mamekawaya"
+  },
+  {
+    "id": "0x0CBB14",
+    "ptrs": 1,
+    "jp": "オレンジジュース",
+    "it": "Succo d'arancia"
+  },
+  {
+    "id": "0x0CBB25",
+    "ptrs": 1,
+    "jp": "まめゴマハウス１",
+    "it": "Casa Mamegoma 1"
+  },
+  {
+    "id": "0x0CBB36",
+    "ptrs": 1,
+    "jp": "まめゴマハウス３",
+    "it": "Casa Mamegoma 3"
+  },
+  {
+    "id": "0x0CBB47",
+    "ptrs": 1,
+    "jp": "まめゴマハウス４",
+    "it": "Casa Mamegoma 4"
+  },
+  {
+    "id": "0x0CBB58",
+    "ptrs": 1,
+    "jp": "チューリップマグ",
+    "it": "Tazza tulipano"
+  },
+  {
+    "id": "0x0CBB69",
+    "ptrs": 1,
+    "jp": "くるまのおもちゃ",
+    "it": "Macchinina"
+  },
+  {
+    "id": "0x0CBB7A",
+    "ptrs": 1,
+    "jp": "クッキングブック",
+    "it": "Libro di cucina"
+  },
+  {
+    "id": "0x0CBB8B",
+    "ptrs": 1,
+    "jp": "メルヘンなおしろ",
+    "it": "Castello fatato"
+  },
+  {
+    "id": "0x0CBB9C",
+    "ptrs": 1,
+    "jp": "ベビーのおへや１",
+    "it": "Cameretta 1"
+  },
+  {
+    "id": "0x0CBBAD",
+    "ptrs": 1,
+    "jp": "ベビーのおへや２",
+    "it": "Cameretta 2"
+  },
+  {
+    "id": "0x0CBBBE",
+    "ptrs": 1,
+    "jp": "１月おしょうがつ",
+    "it": "Gen: Capodanno"
+  },
+  {
+    "id": "0x0CBBCF",
+    "ptrs": 1,
+    "jp": "インフィニティー",
+    "it": "Infinito"
+  },
+  {
+    "id": "0x0CBBE0",
+    "ptrs": 1,
+    "jp": "１１月ハロウィン",
+    "it": "Nov: Halloween"
+  },
+  {
+    "id": "0x0CBBF1",
+    "ptrs": 1,
+    "jp": "１２月クリスマス",
+    "it": "Dic: Natale"
+  },
+  {
+    "id": "0x0CBC02",
+    "ptrs": 1,
+    "jp": "みどりのみずたま",
+    "it": "Pois verdi"
+  },
+  {
+    "id": "0x0CBC13",
+    "ptrs": 1,
+    "jp": "オレンジキラキラ",
+    "it": "Arancio glitter"
+  },
+  {
+    "id": "0x0CBC24",
+    "ptrs": 1,
+    "jp": "ペンギン・ピンク",
+    "it": "Pinguino rosa"
+  },
+  {
+    "id": "0x0CBC35",
+    "ptrs": 1,
+    "jp": "まめゴマハウス２",
+    "it": "Casa Mamegoma 2"
+  },
+  {
+    "id": "0x0CBC46",
+    "ptrs": 1,
+    "jp": "イルカ・クリーム",
+    "it": "Delfino crema"
+  },
+  {
+    "id": "0x0CBC57",
+    "ptrs": 1,
+    "jp": "イワトビペンギン",
+    "it": "Pinguino ciuffo"
+  },
+  {
+    "id": "0x0CBC68",
+    "ptrs": 1,
+    "jp": "ギンガムみずいろ",
+    "it": "Quadri celesti"
+  },
+  {
+    "id": "0x0CBC79",
+    "ptrs": 1,
+    "jp": "クローバーみどり",
+    "it": "Quadrif. verdi"
+  },
+  {
+    "id": "0x0CBC8A",
+    "ptrs": 1,
+    "jp": "クローバーすみれ",
+    "it": "Quadrif. viola"
+  },
+  {
+    "id": "0x0CBC9B",
+    "ptrs": 1,
+    "jp": "はなもようブルー",
+    "it": "Fiori blu"
+  },
+  {
+    "id": "0x0CBCAC",
+    "ptrs": 1,
+    "jp": "はなもようピンク",
+    "it": "Fiori rosa"
+  },
+  {
+    "id": "0x0CBCBD",
+    "ptrs": 1,
+    "jp": "パイロットのふく",
+    "it": "Abito da pilota"
+  },
+  {
+    "id": "0x0CBCCE",
+    "ptrs": 1,
+    "jp": "おひめさまのふく",
+    "it": "Abito princip."
+  },
+  {
+    "id": "0x0CBCDF",
+    "ptrs": 1,
+    "jp": "セーター・ピンク",
+    "it": "Maglione rosa"
+  },
+  {
+    "id": "0x0CBCF0",
+    "ptrs": 1,
+    "jp": "メイドさんのふく",
+    "it": "Abito cameriera"
+  },
+  {
+    "id": "0x0CBD01",
+    "ptrs": 1,
+    "jp": "ニットぼうピンク",
+    "it": "Berretto rosa"
+  },
+  {
+    "id": "0x0CBD12",
+    "ptrs": 1,
+    "jp": "シルクハットくろ",
+    "it": "Cilindro nero"
+  },
+  {
+    "id": "0x0CBD23",
+    "ptrs": 1,
+    "jp": "シルクハットしろ",
+    "it": "Cilindro bianco"
+  },
+  {
+    "id": "0x0CBD34",
+    "ptrs": 1,
+    "jp": "リボン・みずいろ",
+    "it": "Fiocco celeste"
+  },
+  {
+    "id": "0x0CBD45",
+    "ptrs": 1,
+    "jp": "ハチのショッカク",
+    "it": "Antenne d'ape"
+  },
+  {
+    "id": "0x0CBD56",
+    "ptrs": 1,
+    "jp": "おおまるミミみず",
+    "it": "Orecchie celesti"
+  },
+  {
+    "id": "0x0CBD67",
+    "ptrs": 1,
+    "jp": "おおまるミミちゃ",
+    "it": "Orecchie marroni"
+  },
+  {
+    "id": "0x0CBD78",
+    "ptrs": 1,
+    "jp": "ねこミミうすちゃ",
+    "it": "Orecchie gatto"
+  },
+  {
+    "id": "0x0CBD89",
+    "ptrs": 1,
+    "jp": "メイドさんピンク",
+    "it": "Cameriera rosa"
+  },
+  {
+    "id": "0x0CBD9A",
+    "ptrs": 1,
+    "jp": "アテンダントぼう",
+    "it": "Cappello hostess"
+  },
+  {
+    "id": "0x0CBDAB",
+    "ptrs": 1,
+    "jp": "ボンボンカラフル",
+    "it": "Pompon colorati"
+  },
+  {
+    "id": "0x0CBDBC",
+    "ptrs": 1,
+    "jp": "キャンディーあお",
+    "it": "Caramella blu"
+  },
+  {
+    "id": "0x0CBDCD",
+    "ptrs": 1,
+    "jp": "キャンディーにじ",
+    "it": "Caramella iride"
+  },
+  {
+    "id": "0x0CBDDE",
+    "ptrs": 1,
+    "jp": "ベレーぼう・あか",
+    "it": "Basco rosso"
+  },
+  {
+    "id": "0x0CBDEF",
+    "ptrs": 1,
+    "jp": "ベレーぼう・あお",
+    "it": "Basco blu"
+  },
+  {
+    "id": "0x0CBE00",
+    "ptrs": 1,
+    "jp": "めびなのかんむり",
+    "it": "Corona Hina"
+  },
+  {
+    "id": "0x0CBE11",
+    "ptrs": 1,
+    "jp": "ジャックランタン",
+    "it": "Zucca Halloween"
+  },
+  {
+    "id": "0x0CBE22",
+    "ptrs": 1,
+    "jp": "ロンパースピンク",
+    "it": "Tutina rosa"
+  },
+  {
+    "id": "0x0CBE33",
+    "ptrs": 1,
+    "jp": "ロンパースブルー",
+    "it": "Tutina blu"
+  },
+  {
+    "id": "0x0CBE55",
+    "ptrs": 1,
+    "jp": "ロンパースきいろ",
+    "it": "Tutina gialla"
+  },
+  {
+    "id": "0x0CBE66",
+    "ptrs": 1,
+    "jp": "ベビータイツもも",
+    "it": "Collant rosa"
+  },
+  {
+    "id": "0x0CBE77",
+    "ptrs": 1,
+    "jp": "ベビータイツあお",
+    "it": "Collant blu"
+  },
+  {
+    "id": "0x0CBE88",
+    "ptrs": 1,
+    "jp": "こアザラシ・しろ",
+    "it": "Fochetta bianca"
+  },
+  {
+    "id": "0x0CBE99",
+    "ptrs": 1,
+    "jp": "こアザラシ・ごま",
+    "it": "Fochetta grigia"
+  },
+  {
+    "id": "0x0CBEAA",
+    "ptrs": 1,
+    "jp": "キャンディーあか",
+    "it": "Caramella rossa"
+  },
+  {
+    "id": "0x0CBEBB",
+    "ptrs": 1,
+    "jp": "すこしまってね！",
+    "it": "Aspetta un po'!"
+  },
+  {
+    "id": "0x0CBECC",
+    "ptrs": 1,
+    "jp": "ひとりでさつえい",
+    "it": "Foto da solo"
+  },
+  {
+    "id": "0x0CBEDD",
+    "ptrs": 1,
+    "jp": "まっちゃみるくゴマ",
+    "it": "Goma Matcha Latte"
+  },
+  {
+    "id": "0x0CBEF0",
+    "ptrs": 1,
+    "jp": "やあ　こんにちは。",
+    "it": "Ehi, ciao!"
+  },
+  {
+    "id": "0x0CBF03",
+    "ptrs": 1,
+    "jp": "おみあいを　する？",
+    "it": "Vuoi un incontro?"
+  },
+  {
+    "id": "0x0CBF4F",
+    "ptrs": 1,
+    "jp": "おりこうな　せいかく",
+    "it": "Carattere saggio"
+  },
+  {
+    "id": "0x0CBF64",
+    "ptrs": 1,
+    "jp": "わんぱくな　せいかく",
+    "it": "Carattere vivace"
+  },
+  {
+    "id": "0x0CBF79",
+    "ptrs": 1,
+    "jp": "おおらかな　せいかく",
+    "it": "Carattere sereno"
+  },
+  {
+    "id": "0x0CBF8E",
+    "ptrs": 1,
+    "jp": "おっとりな　せいかく",
+    "it": "Carattere calmo"
+  },
+  {
+    "id": "0x0CBFA3",
+    "ptrs": 1,
+    "jp": "データをけしました。",
+    "it": "Dati eliminati."
+  },
+  {
+    "id": "0x0CBFB8",
+    "ptrs": 1,
+    "jp": "\nすててもいいですか？",
+    "it": "\nVuoi buttarlo?"
+  },
+  {
+    "id": "0x0CBFCE",
+    "ptrs": 1,
+    "jp": "マイペースな　せいかく",
+    "it": "Carattere libero"
+  },
+  {
+    "id": "0x0CBFE5",
+    "ptrs": 1,
+    "jp": "どんなこにそだつかな？",
+    "it": "Come crescerà?"
+  },
+  {
+    "id": "0x0CBFFC",
+    "ptrs": 1,
+    "jp": "だいじょうぶかな・・・",
+    "it": "Andrà tutto bene…"
+  },
+  {
+    "id": "0x0CC013",
+    "ptrs": 1,
+    "jp": "このコに　きめますか？",
+    "it": "Scegli questo qui?"
+  },
+  {
+    "id": "0x0CC02A",
+    "ptrs": 1,
+    "jp": "ろくおんをはじめるよ。",
+    "it": "Inizio registrazione."
+  },
+  {
+    "id": "0x0CC041",
+    "ptrs": 1,
+    "jp": "%sは\n%sがキライみたい。",
+    "it": "A %s\nnon piace %s."
+  },
+  {
+    "id": "0x0CC059",
+    "ptrs": 1,
+    "jp": "あまえんぼうな　せいかく",
+    "it": "Carattere coccolone"
+  },
+  {
+    "id": "0x0CC072",
+    "ptrs": 1,
+    "jp": "しゃこうてきな　せいかく",
+    "it": "Carattere socievole"
+  },
+  {
+    "id": "0x0CC08B",
+    "ptrs": 1,
+    "jp": "%s%sと\nさよならしますか？",
+    "it": "Vuoi salutare\n%s%s?"
+  },
+  {
+    "id": "0x0CC0A5",
+    "ptrs": 1,
+    "jp": "しゅるい：%s\nせいべつ：%s",
+    "it": "Tipo : %s\nSesso: %s"
+  },
+  {
+    "id": "0x0CC0BF",
+    "ptrs": 1,
+    "jp": "こものの\n%s\nをとりました！",
+    "it": "Hai preso l'oggetto:\n%s!"
+  },
+  {
+    "id": "0x0CC0DA",
+    "ptrs": 1,
+    "jp": "このコを　ひきとりますか？",
+    "it": "Adotti questo piccolo?"
+  },
+  {
+    "id": "0x0CC0F5",
+    "ptrs": 1,
+    "jp": "おわかれするコは　どっち？",
+    "it": "Chi vuoi salutare?"
+  },
+  {
+    "id": "0x0CC110",
+    "ptrs": 1,
+    "jp": "ろくおんした曲をどうする？",
+    "it": "Che fai con il brano?"
+  },
+  {
+    "id": "0x0CC12B",
+    "ptrs": 2,
+    "jp": "\nこれからも　よろしくね！\n",
+    "it": "\nRestiamo insieme!\n"
+  },
+  {
+    "id": "0x0CC146",
+    "ptrs": 1,
+    "jp": "げんきな　%sが\nうまれたよ！",
+    "it": "È nato un vivace\n%s!"
+  },
+  {
+    "id": "0x0CC162",
+    "ptrs": 1,
+    "jp": "きにいったコは\nどのコかな？",
+    "it": "Quale piccolino\npreferisci?"
+  },
+  {
+    "id": "0x0CC17E",
+    "ptrs": 1,
+    "jp": "たべものの\n%s\nをとりました！",
+    "it": "Hai preso il cibo:\n%s!"
+  },
+  {
+    "id": "0x0CC19B",
+    "ptrs": 1,
+    "jp": "このなまえでよろしいですか？",
+    "it": "Va bene questo nome?"
+  },
+  {
+    "id": "0x0CC1B8",
+    "ptrs": 1,
+    "jp": "この曲名で　よろしいですか？",
+    "it": "Va bene questo titolo?"
+  },
+  {
+    "id": "0x0CC1D5",
+    "ptrs": 1,
+    "jp": "このなまえで　よろしいですか？",
+    "it": "Va bene questo nome?"
+  },
+  {
+    "id": "0x0CC1F4",
+    "ptrs": 1,
+    "jp": "てんしのふくを\nもらいました。\n",
+    "it": "Ottenuto l'abito\nd'angelo.\n"
+  },
+  {
+    "id": "0x0CC213",
+    "ptrs": 1,
+    "jp": "このしゃしんをほぞんしますか？",
+    "it": "Salvi questa foto?"
+  },
+  {
+    "id": "0x0CC232",
+    "ptrs": 1,
+    "jp": "まめゴマを　タッチしてみてね。",
+    "it": "Prova a toccare il Mamegoma!"
+  },
+  {
+    "id": "0x0CC251",
+    "ptrs": 1,
+    "jp": "セーブします。\nよろしいですか？",
+    "it": "Vuoi salvare la partita?"
+  },
+  {
+    "id": "0x0CC271",
+    "ptrs": 1,
+    "jp": "ほんとうに　%sと\nおわかれする？",
+    "it": "Vuoi davvero salutare\n%s?"
+  },
+  {
+    "id": "0x0CC291",
+    "ptrs": 1,
+    "jp": "おとなになりました！\n%s\n%sです♪",
+    "it": "È diventato grande!\nÈ %s\n%s♪"
+  },
+  {
+    "id": "0x0CC2B2",
+    "ptrs": 1,
+    "jp": "きにいった　あいては\nどのコかな？",
+    "it": "Quale compagno\nti piace di più?"
+  },
+  {
+    "id": "0x0CC2D4",
+    "ptrs": 1,
+    "jp": "つうしんあいてを\nさがしています。",
+    "it": "Ricerca di un amico\nin corso..."
+  },
+  {
+    "id": "0x0CC2F6",
+    "ptrs": 1,
+    "jp": "つうしんが\nしゅうりょうしました。",
+    "it": "Comunicazione\nterminata."
+  },
+  {
+    "id": "0x0CC318",
+    "ptrs": 1,
+    "jp": "セーブしています。\nすこしまってね。",
+    "it": "Salvataggio...\nAttendi un attimo."
+  },
+  {
+    "id": "0x0CC33C",
+    "ptrs": 1,
+    "jp": "%sの「なかよしど」が\nさがりました。",
+    "it": "L'amicizia di %s\nè diminuita."
+  },
+  {
+    "id": "0x0CC360",
+    "ptrs": 1,
+    "jp": "%sの「なかよしど」が\nあがりました。",
+    "it": "L'amicizia di %s\nè aumentata."
+  },
+  {
+    "id": "0x0CC384",
+    "ptrs": 1,
+    "jp": "アクセサリーかおの\n%s\nをとりました！",
+    "it": "Hai preso l'acc. viso:\n%s!"
+  },
+  {
+    "id": "0x0CC3A9",
+    "ptrs": 1,
+    "jp": "ベビーがたべる　おいしい\nプリンだよ。",
+    "it": "Un delizioso budino\nper il cucciolo."
+  },
+  {
+    "id": "0x0CC3CF",
+    "ptrs": 1,
+    "jp": "おみあいの　あいてを\nえらんでみてね。",
+    "it": "Scegli il compagno\nper l'incontro."
+  },
+  {
+    "id": "0x0CC3F5",
+    "ptrs": 1,
+    "jp": "いいね\nなかなかよいコを　えらんだね！",
+    "it": "Bene!\nHai scelto davvero bene!"
+  },
+  {
+    "id": "0x0CC41B",
+    "ptrs": 1,
+    "jp": "もちろん　まめゴマも\nいっぱいいます。",
+    "it": "E ci sono anche tanti\nMamegoma!"
+  },
+  {
+    "id": "0x0CC441",
+    "ptrs": 1,
+    "jp": "いっしょにうたいたいこを　えらんでね\n",
+    "it": "Scegli con chi vuoi cantare.\n"
+  },
+  {
+    "id": "0x0CC467",
+    "ptrs": 1,
+    "jp": "%s%sが\nかえりました。\nまたあそぼうね♪",
+    "it": "%s%s è tornato\na casa. A presto♪"
+  },
+  {
+    "id": "0x0CC48E",
+    "ptrs": 1,
+    "jp": "インテリアテーブルの\n%s\nをとりました！",
+    "it": "Hai preso la tovaglia:\n%s!"
+  },
+  {
+    "id": "0x0CC4B5",
+    "ptrs": 1,
+    "jp": "インテリアかべがみの\n%s\nをとりました！",
+    "it": "Hai preso lo sfondo:\n%s!"
+  },
+  {
+    "id": "0x0CC4DC",
+    "ptrs": 1,
+    "jp": "アクセサリーからだの\n%s\nをとりました！",
+    "it": "Hai preso l'abito:\n%s!"
+  },
+  {
+    "id": "0x0CC503",
+    "ptrs": 1,
+    "jp": "アクセサリーあたまの\n%s\nをとりました！",
+    "it": "Hai preso il cappello:\n%s!"
+  },
+  {
+    "id": "0x0CC52A",
+    "ptrs": 1,
+    "jp": "アクセサリーベビーの\n%s\nをとりました！",
+    "it": "Hai preso l'acc. cucciolo:\n%s!"
+  },
+  {
+    "id": "0x0CC551",
+    "ptrs": 1,
+    "jp": "なまえ　：%s\nしゅるい：%s\nせいべつ：%s",
+    "it": "Nome : %s\nTipo : %s\nSesso: %s"
+  },
+  {
+    "id": "0x0CC578",
+    "ptrs": 1,
+    "jp": "１ねんかん\nそだててくれて\nありがとう！",
+    "it": "Grazie per questo\nanno insieme!"
+  },
+  {
+    "id": "0x0CC59F",
+    "ptrs": 1,
+    "jp": "このコを　おみあいあいてに\nきめますか？",
+    "it": "Scegli questo compagno\nper l'incontro?"
+  },
+  {
+    "id": "0x0CC5C7",
+    "ptrs": 1,
+    "jp": "かいぬし：%s\nなまえ　：%s\nしゅるい：%s\n",
+    "it": "Padrone: %s\nNome   : %s\nSpecie : %s\n"
+  },
+  {
+    "id": "0x0CC5EF",
+    "ptrs": 1,
+    "jp": "それじゃあ\nこのコの　なまえをきめてね。",
+    "it": "Ora scegli un nome\nper questo piccolo."
+  },
+  {
+    "id": "0x0CC617",
+    "ptrs": 1,
+    "jp": "おせわできる　まめゴマが\nいないみたい…。",
+    "it": "Nessun Mamegoma\nda accudire…"
+  },
+  {
+    "id": "0x0CC641",
+    "ptrs": 1,
+    "jp": "データがこわれているので\nさくじょします。",
+    "it": "Dati danneggiati.\nVerranno eliminati."
+  },
+  {
+    "id": "0x0CC66B",
+    "ptrs": 1,
+    "jp": "では　おうちで\nたのしみに　まっていてね。",
+    "it": "Allora aspetta a casa\ncon impazienza!"
+  },
+  {
+    "id": "0x0CC695",
+    "ptrs": 1,
+    "jp": "ちゃんと　おせわするから\nあんしんしてね！",
+    "it": "Me ne prenderò cura io,\nstai tranquillo!"
+  },
+  {
+    "id": "0x0CC6BF",
+    "ptrs": 1,
+    "jp": "%sの「なかよしど」が\nかわりませんでした。",
+    "it": "L'amicizia di %s\nnon è cambiata."
+  },
+  {
+    "id": "0x0CC6E9",
+    "ptrs": 1,
+    "jp": "%sの「なかよしど」が\nすこしあがりました。",
+    "it": "L'amicizia di %s\nè salita un po'."
+  },
+  {
+    "id": "0x0CC713",
+    "ptrs": 1,
+    "jp": "%sと\nくらしはじめて\n１ねんが　たちました。",
+    "it": "È passato 1 anno\nda quando vivi con %s."
+  },
+  {
+    "id": "0x0CC73E",
+    "ptrs": 1,
+    "jp": "てをタッチして　まめゴマを\nはなしてみてね。",
+    "it": "Tocca la mano per lasciare\nil Mamegoma."
+  },
+  {
+    "id": "0x0CC76A",
+    "ptrs": 1,
+    "jp": "ベビーが　すきな　バナナあじの\nミルクだよ。",
+    "it": "Latte alla banana,\namato dai cuccioli."
+  },
+  {
+    "id": "0x0CC796",
+    "ptrs": 1,
+    "jp": "ベビーが　すきな　イチゴあじの\nミルクだよ。",
+    "it": "Latte alla fragola,\namato dai cuccioli."
+  },
+  {
+    "id": "0x0CC7C2",
+    "ptrs": 1,
+    "jp": "データがこわれていたので\nさくじょしました。",
+    "it": "I dati danneggiati\nsono stati eliminati."
+  },
+  {
+    "id": "0x0CC7EE",
+    "ptrs": 1,
+    "jp": "それじゃあ\nうまれたコの　なまえをきめてね。",
+    "it": "Ora scegli un nome\nper il nuovo nato."
+  },
+  {
+    "id": "0x0CC81A",
+    "ptrs": 1,
+    "jp": "%sをけします。\nほんとうに　よろしいですか？",
+    "it": "Elimini %s?\nSei davvero sicuro?"
+  },
+  {
+    "id": "0x0CC846",
+    "ptrs": 1,
+    "jp": "%sと\nくらしはじめて\n１ねんが　たちました。\n",
+    "it": "È passato 1 anno\nda quando vivi con %s.\n"
+  },
+  {
+    "id": "0x0CC872",
+    "ptrs": 1,
+    "jp": "%sの「なかよしど」が\nたくさんあがりました。",
+    "it": "L'amicizia di %s\nè salita moltissimo!"
+  },
+  {
+    "id": "0x0CC89E",
+    "ptrs": 1,
+    "jp": "いっしょにあそぶ　ともだちを\nまっています。\n",
+    "it": "In attesa di amici\ncon cui giocare.\n"
+  },
+  {
+    "id": "0x0CC8CB",
+    "ptrs": 1,
+    "jp": "%sを　たべました。\n%sは\nまんぞくしたみたい。",
+    "it": "Ha mangiato %s.\n%s sembra\nsoddisfatto."
+  },
+  {
+    "id": "0x0CC8F8",
+    "ptrs": 1,
+    "jp": "%sを　のみました。\n%sは\nまんぞくしたみたい。",
+    "it": "Ha bevuto %s.\n%s sembra\nsoddisfatto."
+  },
+  {
+    "id": "0x0CC925",
+    "ptrs": 1,
+    "jp": "データを　よみこんでいます。\nすこしまってね。",
+    "it": "Caricamento dati...\nAttendi un attimo."
+  },
+  {
+    "id": "0x0CC953",
+    "ptrs": 1,
+    "jp": "ベビーが　すきな　コーヒーあじの\nミルクだよ。",
+    "it": "Latte al caffè,\namato dai cuccioli."
+  },
+  {
+    "id": "0x0CC981",
+    "ptrs": 1,
+    "jp": "データをけします。\nほんとうによろしいですか？",
+    "it": "Cancellare i dati?\nSei davvero sicuro?"
+  },
+  {
+    "id": "0x0CC9AF",
+    "ptrs": 1,
+    "jp": "ろくおんした曲を　けします。\nよろしいですか？",
+    "it": "Elimini il brano\nregistrato?"
+  },
+  {
+    "id": "0x0CC9DD",
+    "ptrs": 1,
+    "jp": "テーブルクロスと　かべがみを\nへんこうできます。",
+    "it": "Puoi cambiare tovaglia\ne carta da parati."
+  },
+  {
+    "id": "0x0CCA0D",
+    "ptrs": 1,
+    "jp": "そろそろ　%sちゃんは\nおみあいできる　じきだね。",
+    "it": "È ora che %s\nfaccia un incontro!"
+  },
+  {
+    "id": "0x0CCA3D",
+    "ptrs": 1,
+    "jp": "このないようで　とうろくします。\nよろしいですか？",
+    "it": "Confermi questi dati\nper la registrazione?"
+  },
+  {
+    "id": "0x0CCA6F",
+    "ptrs": 1,
+    "jp": "あまーい　スイカだよ。\nかわいいこに　そだちそう。",
+    "it": "Anguria dolcissima.\nCrescerà molto carino!"
+  },
+  {
+    "id": "0x0CCAA1",
+    "ptrs": 1,
+    "jp": "ベビーのための　えいようが\nつまった　おかゆだよ。",
+    "it": "Pappa nutriente\npensata per i cuccioli."
+  },
+  {
+    "id": "0x0CCAD3",
+    "ptrs": 1,
+    "jp": "やあ　いらっしゃい！\nゆっくり　あそんでいってね。",
+    "it": "Ciao, benvenuto!\nDivertiti pure!"
+  },
+  {
+    "id": "0x0CCB05",
+    "ptrs": 1,
+    "jp": "とっても　かわいい\nあかちゃんだね！\nおめでとう！！",
+    "it": "Che cucciolo\nadorabile!\nCongratulazioni!!"
+  },
+  {
+    "id": "0x0CCB38",
+    "ptrs": 1,
+    "jp": "とっても　いい曲だね。\n%sも\nこの曲が　すきみたい。",
+    "it": "Bellissimo brano!\nAnche a %s sembra\npiacere molto."
+  },
+  {
+    "id": "0x0CCB6B",
+    "ptrs": 1,
+    "jp": "えいよう　まんてんの\nベビーの　トマトジュースだよ。",
+    "it": "Succo di pomodoro\nnutriente per cuccioli."
+  },
+  {
+    "id": "0x0CCB9F",
+    "ptrs": 1,
+    "jp": "えいよう　まんてんの\nベビーの　やさいジュースだよ。",
+    "it": "Succo di verdure\nnutriente per cuccioli."
+  },
+  {
+    "id": "0x0CCBD3",
+    "ptrs": 1,
+    "jp": "ベビーのために　たべやすくした\nつぶした　まめだよ。",
+    "it": "Purea di fagioli\nfacile per i cuccioli."
+  },
+  {
+    "id": "0x0CCC07",
+    "ptrs": 1,
+    "jp": "ベビーのための　えいようが\nつまった　おとうふだよ。",
+    "it": "Tofu nutriente\npensato per i cuccioli."
+  },
+  {
+    "id": "0x0CCC6F",
+    "ptrs": 1,
+    "jp": "みずにすむ　いきものが\nたくさん　あつまっています。",
+    "it": "Qui vivono tantissime\ncreature acquatiche."
+  },
+  {
+    "id": "0x0CCCA3",
+    "ptrs": 1,
+    "jp": "てんしのふくが\nショップで　かえるように\nなりました。",
+    "it": "L'abito d'angelo ora\nè in vendita al negozio."
+  },
+  {
+    "id": "0x0CCCD8",
+    "ptrs": 1,
+    "jp": "%sさんが\nしゃしんを　とりました。\nすこしまっててね！",
+    "it": "%s ha scattato\nuna foto.\nAspetta un attimo!"
+  },
+  {
+    "id": "0x0CCD0D",
+    "ptrs": 1,
+    "jp": "テーブルをタッチして\nまめゴマをいどう　させてみてね。",
+    "it": "Tocca il tavolo per\nmuovere il Mamegoma!"
+  },
+  {
+    "id": "0x0CCD43",
+    "ptrs": 1,
+    "jp": "えいよう　まんてんの\nベビーの　オレンジジュースだよ。",
+    "it": "Succo d'arancia\nnutriente per cuccioli."
+  },
+  {
+    "id": "0x0CCD79",
+    "ptrs": 1,
+    "jp": "まめゴマをねかせて\nひを　すすめます。\nよろしいですか？",
+    "it": "Fai dormire il Mamegoma\ne passi al giorno dopo?"
+  },
+  {
+    "id": "0x0CCDB0",
+    "ptrs": 1,
+    "jp": "おいしそうな　カニかまだよ。\nかしこいこに　そだちそう。",
+    "it": "Delizioso surimi.\nCrescerà intelligente!"
+  },
+  {
+    "id": "0x0CCDE8",
+    "ptrs": 1,
+    "jp": "いっしょにあそぶ　ともだちが\nそろうのを　まっています。",
+    "it": "In attesa che arrivino\ngli amici per giocare."
+  },
+  {
+    "id": "0x0CCE20",
+    "ptrs": 1,
+    "jp": "ここは　きれいなみずが\nとっても　いっぱいある　わき水町",
+    "it": "Questa è Wakimizu, città\nricca di acque limpide."
+  },
+  {
+    "id": "0x0CCE58",
+    "ptrs": 1,
+    "jp": "テーブルをタッチすると\nまめゴマが　そこへいどうするよ。\n",
+    "it": "Tocca il tavolo e il Mamegoma\nverrà lì da te.\n"
+  },
+  {
+    "id": "0x0CCE91",
+    "ptrs": 1,
+    "jp": "ともだちが　そろったら\n「おみあいする」を\nタッチしてね。",
+    "it": "Quando ci sono tutti,\ntocca «Incontro»."
+  },
+  {
+    "id": "0x0CCECA",
+    "ptrs": 1,
+    "jp": "ミニゲームを　あそぶと\nクローバーマークが\nひとつへるよ。",
+    "it": "Giocando un minigioco\nperdi un quadrifoglio."
+  },
+  {
+    "id": "0x0CCF03",
+    "ptrs": 1,
+    "jp": "%s%sの\nぐあいがよくありません！\nゆっくり　やすませてね。",
+    "it": "%s%s non si sente\nbene!\nFallo riposare un po'."
+  },
+  {
+    "id": "0x0CCF77",
+    "ptrs": 1,
+    "jp": "ともだちが　そろったら\n「すいそうにいく」を\nタッチしてね。",
+    "it": "Quando ci sono tutti,\ntocca «Vai in vasca»."
+  },
+  {
+    "id": "0x0CCFB2",
+    "ptrs": 1,
+    "jp": "１ねんかん　とっても\nたいせつにそだててくれて\nありがとう！",
+    "it": "Grazie per avermi cresciuto\ncon amore per un anno!"
+  },
+  {
+    "id": "0x0CCFED",
+    "ptrs": 1,
+    "jp": "あ！\nすこしだけ　おぼえたみたい。\nもっと　きかせてみてね。",
+    "it": "Oh! Sembra averne\nimparato un po'.\nFaglielo riascoltare!"
+  },
+  {
+    "id": "0x0CD028",
+    "ptrs": 1,
+    "jp": "うん！\nだいぶわかったみたい。\nもうすこし　きかせてみてね。",
+    "it": "Sì! Quasi ci siamo.\nFaglielo ascoltare\nancora un po'!"
+  },
+  {
+    "id": "0x0CD063",
+    "ptrs": 1,
+    "jp": "つうしんエラーがおきました。\nつうしんメニューにもどります。",
+    "it": "Errore di connessione.\nTorno al menu wireless."
+  },
+  {
+    "id": "0x0CD09F",
+    "ptrs": 1,
+    "jp": "ろくおんじかんが０になりました。\nろくおんをストップします。",
+    "it": "Tempo scaduto!\nRegistrazione fermata."
+  },
+  {
+    "id": "0x0CD118",
+    "ptrs": 1,
+    "jp": "%s　どうしなので\nおみあい　できません。\nつうしんをやめます。",
+    "it": "Sono entrambi %s:\nniente incontro.\nConnessione chiusa."
+  },
+  {
+    "id": "0x0CD155",
+    "ptrs": 1,
+    "jp": "タッチペンを　はなさないで\nまめゴマに　たべものを\nあげよう。",
+    "it": "Senza alzare il pennino,\ndai il cibo al Mamegoma."
+  },
+  {
+    "id": "0x0CD192",
+    "ptrs": 1,
+    "jp": "なかよく　いっしょに\nうたえたね。\nまたいっしょに\nうたおうね。",
+    "it": "Che bel coro\ninsieme!\nCantiamo ancora\npresto!"
+  },
+  {
+    "id": "0x0CD1D0",
+    "ptrs": 1,
+    "jp": "おいしい　メレンゲだよ。\nあたまもよくなって\nかわいくなりそう。",
+    "it": "Meringa deliziosa.\nCrescerà carino\ne intelligente!"
+  },
+  {
+    "id": "0x0CD28D",
+    "ptrs": 1,
+    "jp": "ともだちが　そろったら\n「ゲームをはじめる」を　タッチ\nしてね。",
+    "it": "Quando ci sono tutti,\ntocca «Inizia gioco»."
+  },
+  {
+    "id": "0x0CD2CC",
+    "ptrs": 1,
+    "jp": "%sくんは\nもう　おみあいが　できるよ。\nおみあい　してみるかい？",
+    "it": "%s è pronto per\nun incontro!\nVuoi provare?"
+  },
+  {
+    "id": "0x0CD38D",
+    "ptrs": 1,
+    "jp": "ともだちが　そろったら\n「がっしょうをはじめる」を\nタッチしてね。",
+    "it": "Quando ci sono tutti,\ntocca «Inizia coro»."
+  },
+  {
+    "id": "0x0CD3CE",
+    "ptrs": 1,
+    "jp": "%sちゃんは\nもう　おみあいが　できるよ。\nおみあい　してみるかい？",
+    "it": "%s è pronta per\nun incontro!\nVuoi provare?"
+  },
+  {
+    "id": "0x0CD40F",
+    "ptrs": 1,
+    "jp": "しゃしんコンテストに\nしゃしんをとうこうします！\nよろしいですか？",
+    "it": "Invii questa foto al\nconcorso fotografico?"
+  },
+  {
+    "id": "0x0CD450",
+    "ptrs": 1,
+    "jp": "%sさんが\nしゃしんを　とりました。\nこのしゃしんをほぞんしますか？",
+    "it": "%s ha scattato una\nfoto. Vuoi salvarla?"
+  },
+  {
+    "id": "0x0CD491",
+    "ptrs": 1,
+    "jp": "おとなのあじ　いくらだよ。\nたくましくて　かわいいこに　なりそう。",
+    "it": "Uova di salmone.\nCrescerà forte\ne molto carino!"
+  },
+  {
+    "id": "0x0CD4D3",
+    "ptrs": 1,
+    "jp": "あまずっぱい　いちごだよ。\nたくましくて　かわいいこに\nそだちそう。",
+    "it": "Fragola agrodolce.\nCrescerà forte\ne molto carino!"
+  },
+  {
+    "id": "0x0CD516",
+    "ptrs": 1,
+    "jp": "データをけすと\nもとにもどせません。\nそれでも　データをけしますか？",
+    "it": "I dati cancellati non si\npossono recuperare.\nCancellare davvero?"
+  },
+  {
+    "id": "0x0CD622",
+    "ptrs": 1,
+    "jp": "ともだちが　そろったら\n「きねんさつえい所へいく」を\nタッチしてね。",
+    "it": "Quando ci sono tutti,\ntocca «Studio foto»."
+  },
+  {
+    "id": "0x0CD665",
+    "ptrs": 1,
+    "jp": "おともだちを　よんでいるひとを\nさがしています。\nすこし　まってね。",
+    "it": "Cerco un amico che\ninvita a giocare.\nAspetta un attimo."
+  },
+  {
+    "id": "0x0CD6A8",
+    "ptrs": 1,
+    "jp": "%s　か　%s\nどちらかと　おわかれしないと\nいけないよ。　いいですか？",
+    "it": "Devi salutare %s\no %s.\nVa bene?"
+  },
+  {
+    "id": "0x0CD6EB",
+    "ptrs": 1,
+    "jp": "やったぁ！\nこの曲を　おぼえたよ。\nつぎから　うたえるようになるよ。",
+    "it": "Evviva! Ha imparato\nil brano!\nOra potrà cantarlo!"
+  },
+  {
+    "id": "0x0CD7FD",
+    "ptrs": 1,
+    "jp": "とても　しんせんな　えだまめだよ。\nまめゴマの　きほんの　ごはんだよ。",
+    "it": "Edamame freschissimi.\nIl cibo base di ogni\nMamegoma."
+  },
+  {
+    "id": "0x0CD843",
+    "ptrs": 1,
+    "jp": "さいごまで　じょうずに\nうたえたね。\n%sの\nごきげんが　アップしました。",
+    "it": "Ha cantato bene fino\nalla fine!\nL'umore di %s è salito!"
+  },
+  {
+    "id": "0x0CD889",
+    "ptrs": 1,
+    "jp": "よくできました。\nまめゴマをよびたいときに\nテーブルをタッチしてみてね。",
+    "it": "Ben fatto! Quando vuoi\nchiamare il Mamegoma,\ntocca il tavolo."
+  },
+  {
+    "id": "0x0CD8D0",
+    "ptrs": 1,
+    "jp": "おへやいがいでも\nミニゲームを　１かいすると\nクローバーが　１つへるよ。",
+    "it": "Anche fuori stanza, ogni\nminigioco consuma\n1 quadrifoglio."
+  },
+  {
+    "id": "0x0CD95E",
+    "ptrs": 1,
+    "jp": "よくできました！\nまめゴマのかおを　みたいときは\nまめゴマをタッチしてね。",
+    "it": "Bravissimo! Per vedere il suo\nmusetto, tocca il Mamegoma."
+  },
+  {
+    "id": "0x0CD9A7",
+    "ptrs": 1,
+    "jp": "おへやで　まめゴマと\nあそんでいると　じかんで\nクローバーがへっていくよ。",
+    "it": "Giocando nella stanza,\ni quadrifogli calano\ncol passare del tempo."
+  },
+  {
+    "id": "0x0CD9F0",
+    "ptrs": 1,
+    "jp": "あまい　チョコレートだよ。\nとっても　あまくて　かわいいこに\nそだちそう。",
+    "it": "Cioccolato dolce.\nCrescerà dolcissimo\ne adorabile!"
+  },
+  {
+    "id": "0x0CDA82",
+    "ptrs": 1,
+    "jp": "あかちゃんが　うまれそうだよ！\nまめゴマアイランドへ\nいっしょに　いこう！",
+    "it": "Sta per nascere un\ncucciolo! Andiamo\nall'Isola Mamegoma!"
+  },
+  {
+    "id": "0x0CDACB",
+    "ptrs": 1,
+    "jp": "ふかして　やわらかくした\nふかしいもだよ。\nたくましいこに　そだちそうだよ。",
+    "it": "Patata dolce al vapore.\nCrescerà forte\ne pieno di energie!"
+  },
+  {
+    "id": "0x0CDB16",
+    "ptrs": 1,
+    "jp": "ミニゲームを　タッチすると\nあそびかたの　せつめいを\nみることが　できるよ。",
+    "it": "Tocca un minigioco per\nleggere le istruzioni."
+  },
+  {
+    "id": "0x0CDB61",
+    "ptrs": 1,
+    "jp": "おへやでは　まめゴマがじゆうに\nあそんでいる　すがたを\nみることができるよ。",
+    "it": "Nella stanza puoi osservare\nil Mamegoma giocare libero."
+  },
+  {
+    "id": "0x0CDBAC",
+    "ptrs": 1,
+    "jp": "とっても　ヘルシーで　えいようがある\nとうふだよ。\nかしこいこに　そだちそう。",
+    "it": "Tofu sano e nutriente.\nCrescerà molto\nintelligente!"
+  },
+  {
+    "id": "0x0CDC46",
+    "ptrs": 1,
+    "jp": "おいしそうな　チーズだよ。\nえいようが　いっぱいだから\nかしこいこに　そだつよ。",
+    "it": "Formaggio gustoso.\nRicco di nutrienti:\ncrescerà intelligente!"
+  },
+  {
+    "id": "0x0CDC95",
+    "ptrs": 1,
+    "jp": "みずみずしい　プチトマトだよ。\nえいよう　まんてんで\nかしこいこに　そだちそう。",
+    "it": "Pomodorino fresco.\nMolto nutriente:\ncrescerà intelligente!"
+  },
+  {
+    "id": "0x0CDCE4",
+    "ptrs": 1,
+    "jp": "とうふの　まめかわやの\nげんてい　おとうふ　プリンだよ。\nみんなに　だいにんき。",
+    "it": "Budino di tofu limitato\ndi Mamekawaya.\nAmato da tutti!"
+  },
+  {
+    "id": "0x0CDE6F",
+    "ptrs": 1,
+    "jp": "セーブにしっぱいしました。\n\nでんげんをＯＦＦにして\nカードをさしこみなおしてね。",
+    "it": "Salvataggio fallito.\n\nSpegni la console e\nreinserisci la scheda."
+  },
+  {
+    "id": "0x0CDEBF",
+    "ptrs": 1,
+    "jp": "はっぱが　おいしくて　ヘルシーな\nゆでキャベツだよ。\nたくましいこに　そだちそう。",
+    "it": "Cavolo bollito sano\ne gustoso.\nCrescerà molto forte!"
+  },
+  {
+    "id": "0x0CDF10",
+    "ptrs": 1,
+    "jp": "おぼえた曲を\nまめゴマが　うたうよ。\n\nさいごまで　うたうと\nごきげんが　あがるよ。",
+    "it": "Il Mamegoma canta\ni brani imparati.\n\nSe canta fino in fondo,\nl'umore salirà!"
+  },
+  {
+    "id": "0x0CDF61",
+    "ptrs": 1,
+    "jp": "おなじいろの　まめゴマが\n３びきいじょう　ならぶように\nまめゴマを　いれかえよう。",
+    "it": "Scambia i Mamegoma\nper allinearne 3 o più\ndello stesso colore."
+  },
+  {
+    "id": "0x0CDFB2",
+    "ptrs": 1,
+    "jp": "かおか　しっぽを\nながくタッチしてから\nうえに　スライドさせて\nつまみあげてみてね。",
+    "it": "Tieni premuto su muso o coda\ne scorri in alto per\nsollevarlo!"
+  },
+  {
+    "id": "0x0CE004",
+    "ptrs": 2,
+    "jp": "上画面に出ている　まめゴマと\nおなじいろの　まめゴマを\nタッチして　けしていこう！\n",
+    "it": "Tocca i Mamegoma dello\nstesso colore di quello\nsullo schermo superiore!\n"
+  },
+  {
+    "id": "0x0CE056",
+    "ptrs": 1,
+    "jp": "\n\n%s%sが\nおうぼしてくれた　しゃしんは\nざんねんしょうでした。\nまた　おうぼしてね！",
+    "it": "\n\nLa foto di %s%s\nha vinto il premio\ndi consolazione.\nRiprova presto!"
+  },
+  {
+    "id": "0x0CE0A8",
+    "ptrs": 1,
+    "jp": "まっしろな　はんぺんだよ。\nえいようが　いっぱいだから\nたくましいこに　そだちそう。",
+    "it": "Hanpen candidissimo.\nRicco di nutrienti:\ncrescerà molto forte!"
+  },
+  {
+    "id": "0x0CE0FB",
+    "ptrs": 1,
+    "jp": "ねばねばした　なっとうだよ。\nヘルシーで　おいしいよ。\nたくましいこに　そだつかも。",
+    "it": "Natto filante.\nSano e gustoso:\nforse crescerà forte!"
+  },
+  {
+    "id": "0x0CE14E",
+    "ptrs": 1,
+    "jp": "とても　しんせんな　なまクリーム。\nあまくて　おいしいよ。\nかわいいこに　そだつよ。",
+    "it": "Panna fresca montata.\nDolce e golosa:\ncrescerà molto carino!"
+  },
+  {
+    "id": "0x0CE1A1",
+    "ptrs": 1,
+    "jp": "ちいさな　うずらのたまごだよ。\nえいようが　いっぱい。\nたくましいこに　そだちそう。",
+    "it": "Uovo di quaglia.\nRicco di nutrienti:\ncrescerà molto forte!"
+  },
+  {
+    "id": "0x0CE1F4",
+    "ptrs": 1,
+    "jp": "まめゴマ　せんよう　フードだよ。\nえいようも　あるから　たくましいこに\nそだちそう。",
+    "it": "Cibo per Mamegoma.\nMolto nutriente:\ncrescerà bello forte!"
+  },
+  {
+    "id": "0x0CE247",
+    "ptrs": 1,
+    "jp": "%sくん\nもう　おみあいが　できるよ。{PAGE}おみあいするときは\nぼくに　はなしかけてね。\n",
+    "it": "%s-kun\nora è pronto per un incontro!{PAGE}Quando vuoi farlo,\nvieni a parlarmi!\n"
+  },
+  {
+    "id": "0x0CE29A",
+    "ptrs": 1,
+    "jp": "ろくおんした曲を\nさいせいします。\n\nストップで　えんそうを\nとめることが　できます。",
+    "it": "Riproduce il brano\nregistrato.\n\nTocca Stop per\nfermare la musica."
+  },
+  {
+    "id": "0x0CE2ED",
+    "ptrs": 1,
+    "jp": "あまくて　おいしい　ケーキだよ。\nあたまにも　いいみたい。\nかわいいこに　そだちそう。",
+    "it": "Torta dolce e buona.\nFa bene alla mente:\ncrescerà molto carino!"
+  },
+  {
+    "id": "0x0CE342",
+    "ptrs": 1,
+    "jp": "プルプルで　とろけそうな　プリン。\nまめゴマも　だいすき。\nかしこいこに　そだちそう。",
+    "it": "Budino morbido.\nI Mamegoma lo adorano:\ncrescerà intelligente!"
+  },
+  {
+    "id": "0x0CE397",
+    "ptrs": 1,
+    "jp": "ベビーが　だいすきな　ミルク。\nどんなこでも　だいじょうぶ。\nみんな　ゴクゴクのむよ。",
+    "it": "Latte amato dai cuccioli.\nAdatto a tutti:\nlo bevono d'un fiato!"
+  },
+  {
+    "id": "0x0CE3EC",
+    "ptrs": 1,
+    "jp": "%sさんちの\n%s%sが\nあそびにきたよ！\nうちの　%s%sは\nなかよく　することが　できるかな？",
+    "it": "Da casa di %s\nè arrivato %s%s!\nIl nostro %s%s\nsaprà farci amicizia?"
+  },
+  {
+    "id": "0x0CE441",
+    "ptrs": 1,
+    "jp": "%sちゃん\nもう　おみあいが　できるよ。{PAGE}おみあいするときは\nぼくに　はなしかけてね。\n",
+    "it": "%s-chan\nora è pronta per un incontro!{PAGE}Quando vuoi farlo,\nvieni a parlarmi!\n"
+  },
+  {
+    "id": "0x0CE496",
+    "ptrs": 1,
+    "jp": "いろいろなテーマの　おへやで\nさつえいができるよ。\nさつえいする　おへやを\nえらんでね。",
+    "it": "Puoi scattare foto in\nstanze a tema diverse.\nScegli la stanza\nche preferisci."
+  },
+  {
+    "id": "0x0CE4EC",
+    "ptrs": 1,
+    "jp": "%sをけします。\nまめゴマがおぼえていても\nけすと　わすれてしまいます。\nよろしいですか？",
+    "it": "Elimini %s?\nSe il Mamegoma lo sa,\nlo dimenticherà.\nProcedere?"
+  },
+  {
+    "id": "0x0CE542",
+    "ptrs": 1,
+    "jp": "まめゴマに曲を　きかせるよ。\n\nなんども曲を　きかせると\nまめゴマが　うたをおぼえるよ。",
+    "it": "Fai ascoltare un brano\nal Mamegoma.\n\nAscoltandolo più volte,\nlo imparerà a memoria!"
+  },
+  {
+    "id": "0x0CE598",
+    "ptrs": 1,
+    "jp": "やきたての　クッキーだよ。\nほんのり　あまくて　おいしいから\nかわいいこに　そだつかも。",
+    "it": "Biscotto appena sfornato.\nDolce al punto giusto:\nforse crescerà carino!"
+  },
+  {
+    "id": "0x0CE5EF",
+    "ptrs": 1,
+    "jp": "あかくて　みずみずしい　さくらんぼ。\nみためも　かわいいから\nかわいいこに　そだちそう。",
+    "it": "Ciliegia rossa e succosa.\nÈ così carina che\ncrescerà adorabile!"
+  },
+  {
+    "id": "0x0CE646",
+    "ptrs": 1,
+    "jp": "とっても　おいしい　ちゃまめだよ。\nまめゴマの　こうぶつだから\nどんなこも　よろこぶよ。",
+    "it": "Edamame bruni squisiti.\nI preferiti dei Mamegoma:\npiacciono a tutti!"
+  },
+  {
+    "id": "0x0CE69D",
+    "ptrs": 1,
+    "jp": "しんせんな　パイナップルだよ。\nあまずっぱくて　おいしいよ。\nかわいいこに　そだつかも。",
+    "it": "Ananas fresco.\nAgrodolce e squisito:\nforse crescerà carino!"
+  },
+  {
+    "id": "0x0CE6F4",
+    "ptrs": 1,
+    "jp": "とうふの　まめかわやの　げんてい\nおからケーキだよ。\nヘルシーで　みんなに　だいにんき。",
+    "it": "Torta okara limitata\ndi Mamekawaya.\nSana e amatissima!"
+  },
+  {
+    "id": "0x0CE74B",
+    "ptrs": 1,
+    "jp": "まめゴマはタッチすると\nこっちをむくよ。\nマイクに　いきをふきかけても\nはんのうするよ。\n",
+    "it": "Toccalo per farlo girare\nverso di te. Reagisce anche\nse soffi nel microfono!\n"
+  },
+  {
+    "id": "0x0CE7A2",
+    "ptrs": 1,
+    "jp": "ちいさく　きった　チンゲンサイだよ。\nヘルシーで　おいしいよ。\nかしこいこに　そだつかも。",
+    "it": "Pak choi a pezzetti.\nSano e buono:\nforse crescerà saggio!"
+  },
+  {
+    "id": "0x0CE7FB",
+    "ptrs": 1,
+    "jp": "ゆでた　じゃがいもだよ。\nしょくもつせんいが　いっぱい。\nたくましいこに　そだちそうだよ。",
+    "it": "Patata lessa.\nRicca di fibre:\ncrescerà molto forte!"
+  },
+  {
+    "id": "0x0CE854",
+    "ptrs": 1,
+    "jp": "データのよみこみに\nしっぱいしました。\nでんげんをＯＦＦにして\nカードをさしこみなおしてね。",
+    "it": "Caricamento dati\nfallito.\nSpegni la console e\nreinserisci la scheda."
+  },
+  {
+    "id": "0x0CE8AE",
+    "ptrs": 1,
+    "jp": "データのさくじょに\nしっぱいしました。\nでんげんをＯＦＦにして\nカードをさしこみなおしてね。",
+    "it": "Eliminazione dati\nfallita.\nSpegni la console e\nreinserisci la scheda."
+  },
+  {
+    "id": "0x0CE908",
+    "ptrs": 1,
+    "jp": "きれいな　いろの　にんじんだよ。\nジュースにしても　おいしいよ。\nかしこいこに　そだちそう。",
+    "it": "Carota dal bel colore.\nBuona anche in succo:\ncrescerà intelligente!"
+  },
+  {
+    "id": "0x0CE963",
+    "ptrs": 1,
+    "jp": "しゃしんをとったり\nごはんを　あげたり\nうたをうたったり　できるよ。\nいろいろためして　みてね。",
+    "it": "Puoi fare foto, dare da\nmangiare, cantare e\nmolto altro.\nProva tutto!"
+  },
+  {
+    "id": "0x0CE9C1",
+    "ptrs": 1,
+    "jp": "しゃしんを　とうこうしました。\nげつまつに　はっぴょうがあるよ。\nにゅうしょう　すると　いいね。",
+    "it": "Foto inviata!\nI risultati arrivano\na fine mese.\nIn bocca al lupo!"
+  },
+  {
+    "id": "0x0CEA20",
+    "ptrs": 1,
+    "jp": "うたいたい曲を　えらんでね。\nじぶんのまめゴマがおぼえていない\n曲は　うたうことが　できないよ。",
+    "it": "Scegli un brano.\nIl Mamegoma può cantare\nsolo i brani imparati."
+  },
+  {
+    "id": "0x0CEA7F",
+    "ptrs": 1,
+    "jp": "みんなでうたう　曲を\nえらんでね。\nつくった曲も　うたえるよ。\nおぼえていない曲は　うたえないよ。",
+    "it": "Scegli il brano del coro.\nValgono anche i tuoi,\nma solo se li conosce!"
+  },
+  {
+    "id": "0x0CEADF",
+    "ptrs": 1,
+    "jp": "いま　しゃしんコンテストを\nやっているよ。{PAGE}アルバムをひらくと\nしゃしんを　とうこう　できるよ。",
+    "it": "È in corso il Concorso\nFotografico!{PAGE}Apri l'Album per inviare\nla tua foto."
+  },
+  {
+    "id": "0x0CEB3F",
+    "ptrs": 1,
+    "jp": "しょうきん\n５０００Ｇ　かくとく！\nいいしゃしんが　とれて\nよかったね。\nごきげんが\nあがりました。",
+    "it": "Premio: 5000G!\nOttimo scatto,\ncomplimenti!\nL'umore è salito."
+  },
+  {
+    "id": "0x0CEB9F",
+    "ptrs": 1,
+    "jp": "クローバーがなくならなくても\nねるボタンを　タッチすると\nつぎのしゅうへ　ひづけを\nすすめられるよ。",
+    "it": "Anche se restano quadrifogli,\nil tasto Dormi ti fa passare\nalla settimana dopo."
+  },
+  {
+    "id": "0x0CEC01",
+    "ptrs": 1,
+    "jp": "とうふの　まめかわやの　えいよう\nまんてんな　とくせい　とうふ。\nどんな　まめゴマも　だいすきだよ。",
+    "it": "Tofu speciale nutriente\ndi Mamekawaya.\nTutti i Mamegoma lo amano!"
+  },
+  {
+    "id": "0x0CEC64",
+    "ptrs": 1,
+    "jp": "よくできました！\nまめゴマのてを　もちあげると\nまめゴマを　ころがせるよ。\nいろいろ　ためしてみてね。",
+    "it": "Ben fatto! Se sollevi la\nzampina del Mamegoma puoi\nfarlo rotolare! Prova!"
+  },
+  {
+    "id": "0x0CECC8",
+    "ptrs": 1,
+    "jp": "こうきゅうな　マグロのさしみだよ。\nあたまにも　からだにも　いいから\nかしこくて　たくましくなりそう。",
+    "it": "Sashimi di tonno pregiato.\nFa bene a mente e corpo:\ncrescerà forte e saggio!"
+  },
+  {
+    "id": "0x0CED2D",
+    "ptrs": 1,
+    "jp": "ろくおんじかんが　０になると\nろくおんが　おわります。\nストップを　タッチすると\nろくおんが　とまるよ。",
+    "it": "La registrazione finisce\na tempo 0.\nTocca Stop per fermarla\nquando vuoi."
+  },
+  {
+    "id": "0x0CED93",
+    "ptrs": 1,
+    "jp": "つくった曲が　いっぱいで\nろくおんが　できないよ。\nろくおんしたいときは\nつくった曲を　どれかけしてね。",
+    "it": "Memoria brani piena!\nElimina un brano creato\nprima di registrarne\nuno nuovo."
+  },
+  {
+    "id": "0x0CEDF9",
+    "ptrs": 1,
+    "jp": "曲の　なまえを　つけてね。\n８もじまで　いれられるよ。\nなまえをつけると　つくった曲に\nとうろくされるよ。",
+    "it": "Dai un titolo al brano\n(max 8 caratteri).\nVerrà salvato tra i\ntuoi brani creati."
+  },
+  {
+    "id": "0x0CEE61",
+    "ptrs": 1,
+    "jp": "まめゴマの　かおか　しっぽを\nながくタッチしてから\nうえに　スライドさせると\nつまみあげることが　できるよ。",
+    "it": "Tieni premuto su muso o coda\ne scorri in alto per\nprenderlo in mano."
+  },
+  {
+    "id": "0x0CEECB",
+    "ptrs": 1,
+    "jp": "なかよし度１００％になり\nあなたにとって\nさいこうのお友だちになりました！\nこれからもだいじにしてあげてね♪",
+    "it": "Amicizia al 100%!\nOra siete migliori amici\nper la pelle!\nAbbine sempre cura♪"
+  },
+  {
+    "id": "0x0CEF35",
+    "ptrs": 1,
+    "jp": "まめゴマのしゃしんをぼしゅう！\nテーマにあった\nしゃしんを　とうこうしてね。\nみんなのしゃしん　まってるよ。",
+    "it": "Cerchiamo foto Mamegoma!\nInvia uno scatto in tema.\nAspettiamo le foto\ndi tutti voi!"
+  },
+  {
+    "id": "0x0CEF9F",
+    "ptrs": 1,
+    "jp": "こものを　はいちします。\nこもので　まめゴマが\nたのしそうに　あそぶよ。\n４つまで　どうじに\nはいちできるよ。",
+    "it": "Posiziona gli oggetti:\nil Mamegoma ci giocherà\nfelice!\nPuoi metterne fino a 4\nalla volta."
+  },
+  {
+    "id": "0x0CF00A",
+    "ptrs": 1,
+    "jp": "まめゴマとおなじいろの　えだまめを\nスライドして　あげよう。\nちがういろの　えだまめを　あげると\nいやがるよ。",
+    "it": "Trascina l'edamame dello\nstesso colore del Mamegoma.\nSe il colore è diverso,\nnon gli piacerà!"
+  },
+  {
+    "id": "0x0CF076",
+    "ptrs": 1,
+    "jp": "\nおめでとうございます。\n%s%sが\nおうぼしてくれた　しゃしんは\nブロンズゴマしょうでした。\nまた　おうぼしてね！",
+    "it": "\nCongratulazioni!\nLa foto di %s%s\nha vinto il Premio\nGoma di Bronzo!\nPartecipa ancora!"
+  },
+  {
+    "id": "0x0CF0E2",
+    "ptrs": 1,
+    "jp": "「おなか」がすいてきたら\nごはんをあげてね。\nたべものによって　まめゴマの\nせいちょうのしかたが\nかわってくるよ。",
+    "it": "Quando ha «Fame»,\ndagli da mangiare!\nLa crescita del Mamegoma\ncambia in base al cibo\nche gli dai."
+  },
+  {
+    "id": "0x0CF151",
+    "ptrs": 1,
+    "jp": "クローバーが　なくなると\nまめゴマは　ねむくなっちゃうよ。\nまめゴマが　ねちゃったら\nねるボタンを　タッチしてね。",
+    "it": "Finiti i quadrifogli, avrà\nsonno. Quando dorme,\ntocca il tasto Dormi."
+  },
+  {
+    "id": "0x0CF1C1",
+    "ptrs": 1,
+    "jp": "しょうきん\n２０００Ｇ　かくとく！\nコンテストに　にゅうしょうして\nうれしいね。\nごきげんが\nすこし　あがりました。",
+    "it": "Premio: 2000G!\nChe bello vincere un\npremio al concorso!\nL'umore è salito un po'."
+  },
+  {
+    "id": "0x0CF231",
+    "ptrs": 1,
+    "jp": "おみあいに　せいこうしました！\n%s%sも　おおよろこび！\nどんなベビーが　たんじょうするか\nたのしみに　まっていてね。",
+    "it": "Incontro riuscito!\n%s%s è felicissimo!\nAspetta con gioia di\nscoprire il cucciolo!"
+  },
+  {
+    "id": "0x0CF2A3",
+    "ptrs": 1,
+    "jp": "つくった曲に　とうろくされたよ。\nまめゴマに　きかせてあげてね。\nまめゴマが　おぼえて\nうたってくれるようになるよ。",
+    "it": "Salvato nei tuoi brani!\nFallo ascoltare al\nMamegoma così imparerà\na cantarlo per te."
+  },
+  {
+    "id": "0x0CF315",
+    "ptrs": 2,
+    "jp": "まめをとばして　ホールに入れよう。\nまめをタッチペンで\nスライドさせて　とばしてね。\nまめがなくなったら　おわりだよ。\n",
+    "it": "Lancia i fagioli in buca!\nTrascinali col pennino\nper lanciarli.\nFiniti i fagioli, finisce!\n"
+  },
+  {
+    "id": "0x0CF38A",
+    "ptrs": 1,
+    "jp": "きりかえボタンで\nアクセサリーや　おへやを\nへんこうできるよ。\nアルバムから　しゃしんを\nコンテストにとうこうできるよ。",
+    "it": "Usa il tasto cambia per\naccessori e stanze.\nDall'album puoi inviare\nle foto al concorso."
+  },
+  {
+    "id": "0x0CF3FF",
+    "ptrs": 1,
+    "jp": "しょうきん\n５００Ｇ　かくとく！\nざんねんしょうだけど\nちょっと　うれしいみたい。\nごきげんも　ちょっとだけ\nあがりました。",
+    "it": "Premio: 500G!\nAnche se di consolazione,\nè contento lo stesso.\nL'umore è salito un po'."
+  },
+  {
+    "id": "0x0CF477",
+    "ptrs": 1,
+    "jp": "しょうきん\n１００００Ｇ　かくとく！\nとてもすごい　しゃしんで\nみんな　よろこんでるよ。\nごきげんが\nすごく　あがりました。",
+    "it": "Premio: 10000G!\nUna foto strepitosa,\nsono tutti entusiasti!\nL'umore è salito tanto!"
+  },
+  {
+    "id": "0x0CF4EF",
+    "ptrs": 1,
+    "jp": "まめゴマに　アクセサリーをつけて\nオシャレをしてみましょう！\n［カスタム］が　ついている\nものは　すきないろに\nへんこうできるよ。",
+    "it": "Metti gli accessori al\nMamegoma per renderlo\ncarino! Quelli [Custom]\npossono cambiare colore."
+  },
+  {
+    "id": "0x0CF56E",
+    "ptrs": 1,
+    "jp": "「とうろくする」\nえんそうを　とうろくします。\n「きく」\nえんそうをきいて　かくにんします。\n「けす」\nろくおんした曲を　けします。",
+    "it": "«Salva»: registra il brano.\n«Ascolta»: riascolta la\ntua esecuzione.\n«Elimina»: cancella il\nbrano registrato."
+  },
+  {
+    "id": "0x0CF5EE",
+    "ptrs": 1,
+    "jp": "カメラボタンを　タッチすると\nさつえいできるよ。\nさつえいまいすうに　きをつけてね。\nやめるで　さつえいをやめて\nつうしんメニューへ　もどるよ。",
+    "it": "Tocca la fotocamera per\nscattare (occhio al limite\ndi foto!). Tocca Esci per\ntornare al menu wireless."
+  },
+  {
+    "id": "0x0CF67B",
+    "ptrs": 1,
+    "jp": "よくできました。\nつまみあげたら　タッチしたほうへ\nまめゴマを　いどうできるよ。\nてのアイコンを　タッチすると\nまめゴマを　はなすことができるよ。",
+    "it": "Ben fatto! Quando lo tieni\nsollevato, tocca dove vuoi\nspostarlo. Tocca la mano\nper lasciarlo giù."
+  },
+  {
+    "id": "0x0CF70A",
+    "ptrs": 1,
+    "jp": "おめでとうございます。\n%s%sが\nおうぼしてくれた　しゃしんは\nシルバーゴマしょうに\nにゅうせんしました。\nつぎは　ゴールドゴマしょうを\nねらってね！",
+    "it": "Congratulazioni!\nLa foto di %s%s\nha vinto il Premio\nGoma d'Argento!\nLa prossima volta punta\nal Goma d'Oro!"
+  },
+  {
+    "id": "0x0CF799",
+    "ptrs": 1,
+    "jp": "おめでとうございます。\n%s%sが\nおうぼしてくれた　しゃしんは\nなんと　ゴールドゴマしょうに\nかがやきました。\nすばらしい　しゃしんを\nありがとう！！",
+    "it": "Congratulazioni!\nLa foto di %s%s\nha vinto il Premio\nGoma d'Oro!\nGrazie per questo\nscatto meraviglioso!!"
+  },
+  {
+    "id": "0x0CF828",
+    "ptrs": 1,
+    "jp": "マイクのせっていをします。\nあかいエリアに　はいる　つよさで\nいきを　ふきかけてね。\nまわりのおとがしずかなら「しずか」\nうるさいなら「うるさい」にしてね。",
+    "it": "Imposta il microfono.\nSoffia fino a entrare\nnella zona rossa.\nScegli «Silenzio» o\n«Rumore» secondo l'ambiente."
+  },
+  {
+    "id": "0x0CF8C1",
+    "ptrs": 1,
+    "jp": "けんばんで　えんそうしてね。\nろくおんボタンを　タッチすると\nえんそうを　ろくおん　できるよ。\nろくおんした曲を　とうろくすると\nまめゴマに　きかせられるよ。",
+    "it": "Suona la tastiera!\nTocca Registra per salvare\nla melodia: registrandola,\npotrai farla ascoltare\nal tuo Mamegoma."
+  },
+  {
+    "id": "0x0CF95C",
+    "ptrs": 1,
+    "jp": "曲をえらんで　きかせてあげよう！\nまめゴマが　うたをおぼえて\nうたってくれるようになるよ。\n\n$1曲をつくる$0を　タッチすると\nピアノを　ひいて\nじぶんで　曲がつくれるよ。",
+    "it": "Scegli un brano da fargli\nascoltare! Lo imparerà e\nlo canterà per te.\n\nTocca $1Crea brano$0 per\ncomporre la tua melodia\nal piano!"
+  },
+  {
+    "id": "0x0CFA01",
+    "ptrs": 1,
+    "jp": "すいちゅうレースで　ともだちと\nあそびます。\n４人まで　いっしょに　あそべるよ。\nひとりが「おともだちをよぶ」を\nえらんで　ほかのひとは\n「あそびにいく」を　えらんでね。",
+    "it": "Gara di nuoto con gli\namici (fino a 4 giocatori).\nUno sceglie «Invita amici»\ne gli altri scelgono\n«Unisciti»."
+  },
+  {
+    "id": "0x0CFAA7",
+    "ptrs": 1,
+    "jp": "おんがく：「おんがく」のあり／なし\nこうか音：「こうか音」のあり／なし\nオートセーブ：\nオートのときは（あり）\nじぶんでセーブしたいときは（なし）\nマイク：マイクのせっていをします",
+    "it": "Musica: attiva/disattiva\nEffetti: attiva/disattiva\nSalvataggio auto:\nAutomatico (Sì) / Manuale (No)\nMicrofono: sensibilità."
+  },
+  {
+    "id": "0x0CFB57",
+    "ptrs": 1,
+    "jp": "下画面を　タッチすると\nたべものが　あらわれるよ。\nたべものを　まめゴマの　くちまで\nはこんで　たべさせて　あげてね。\nごはんを　ぜんぶ　たべおわるまで\nそのまま　タッチしつづけてね。",
+    "it": "Tocca lo schermo inferiore\nper far apparire il cibo.\nPortalo alla sua bocca\nper farlo mangiare.\nTieni premuto finché\nnon ha finito tutto!"
+  },
+  {
+    "id": "0x0CFC0B",
+    "ptrs": 1,
+    "jp": "ともだちと　おみあいをします。\nおなじ　せいべつのときは\nおみあいが　できないから\nきをつけてね。\nひとりが「おともだちをよぶ」を\nえらんで　もうひとりは\n「あそびにいく」を　えらんでね。",
+    "it": "Fai un incontro tra amici!\nAttenzione: non funziona\ntra stesso sesso.\nUno sceglie «Invita amici»\ne l'altro «Unisciti»."
+  },
+  {
+    "id": "0x0CFCC2",
+    "ptrs": 1,
+    "jp": "すいそうのなかを　まめゴマが\nじゆうに　およぐよ。\n十字ボタンで　カメラを\nいどうすることが　できるよ。\n下画面を　タッチしたり\nマイクに　いきを　ふきかけると\nまめゴマが　こっちをむくよ。",
+    "it": "Il Mamegoma nuota libero\nnella vasca. Muovi la\nvisuale con la croce.\nTocca lo schermo o soffia\nnel microfono per farlo\ngirare verso di te!"
+  },
+  {
+    "id": "0x0CFD7B",
+    "ptrs": 1,
+    "jp": "こものを　おけるばしょは　４つだよ。\nこものを　タッチしたまま\nスライドさせると　いどうできるよ。\nだした　こものを　しまうときは\nみぎしたの　アイテムボックス\nのうえに　こものをおいてね。",
+    "it": "Ci sono 4 spazi per gli\noggetti. Trascinali per\nspostarli.\nPer riporne uno, portalo\nsul baule oggetti in\nbasso a destra."
+  },
+  {
+    "id": "0x0CFE35",
+    "ptrs": 1,
+    "jp": "ともだちと　きねんさつえいを\nします。\nひとりが「おともだちをよぶ」を\nえらんで　もうひとりは\n「あそびにいく」を　えらんでね。\nアルバムが　いっぱいだと　さつえい\nできないから　ちゅういしてね。",
+    "it": "Scatta foto ricordo con\nun amico! Uno sceglie\n«Invita amici» e l'altro\n«Unisciti».\nAttenzione: non puoi fare\nfoto se l'album è pieno."
+  },
+  {
+    "id": "0x0CFEF4",
+    "ptrs": 1,
+    "jp": "ちかくにいるともだちと　つうしんで\nあそぶことが　できるよ。\nつうしんで　あそびたい　ボタンを\nタッチでえらんでね。\nつうしんでは　アルバムが\nひらけないから　さきにアルバムの\nせいりを　しておこうね。",
+    "it": "Gioca in wireless con gli\namici vicini! Tocca la\nmodalità scelta.\nQui l'album non si apre,\nquindi fai spazio prima\ndi iniziare."
+  },
+  {
+    "id": "0x0CFFB9",
+    "ptrs": 1,
+    "jp": "ともだちと　８人まで　いっしょに\nうたを　うたいます。\nひとりが「おともだちをよぶ」を\nえらんで　ほかのひとは\n「あそびにいく」をえらんでね。\n曲を　おぼえていないと\n「おともだちをよぶ」はえらべないよ。",
+    "it": "Canta in coro fino a 8\ngiocatori! Uno sceglie\n«Invita amici», gli altri\n«Unisciti».\nServe sapere un brano per\ninvitare gli amici."
+  },
+  {
+    "id": "0x0D0080",
+    "ptrs": 1,
+    "jp": "ともだちといっしょに　すいそうで\nおよぐことが　できるよ。\nひとりが「おともだちをよぶ」を\nえらんで　もうひとりは\n「あそびにいく」を　えらんでね。\nアルバムが　いっぱいだと　さつえい\nできないから　ちゅういしてね。",
+    "it": "Nuota nella vasca con un\namico! Uno sceglie\n«Invita amici» e l'altro\n«Unisciti».\nAttenzione: non puoi fare\nfoto se l'album è pieno."
+  },
+  {
+    "id": "0x0D0158",
+    "ptrs": 4,
+    "jp": "dnxｌ",
+    "it": "dnxｌ"
+  },
+  {
+    "id": "0x0D0490",
+    "ptrs": 5,
+    "jp": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん゛゜ぁぃぅぇぉゃゅょっーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンァィゥェォャュョッＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ＋－×！？＠＆０１２３４５６７８９　がぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポ",
+    "it": "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん゛゜ぁぃぅぇぉゃゅょっーアイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワヲンァィゥェォャュョッＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ＋－×！？＠＆０１２３４５６７８９　がぎぐげござじずぜぞだぢづでどばびぶべぼぱぴぷぺぽガギグゲゴザジズゼゾダヂヅデドバビブベボパピプペポ"
+  },
+  {
+    "id": "0x0D0A8A",
+    "ptrs": 2,
+    "jp": "|/L_|小_",
+    "it": "|/L_|小_"
+  },
+  {
+    "id": "0x0DB594",
+    "ptrs": 2,
+    "jp": "<88><46>",
+    "it": "<88><46>"
+  },
+  {
+    "id": "0x0E1C94",
+    "ptrs": 1,
+    "jp": "まめ太",
+    "it": "Mameta"
+  },
+  {
+    "id": "0x0E453F",
+    "ptrs": 7,
+    "jp": "皃",
+    "it": "皃"
+  },
+  {
+    "id": "0x0E7F50",
+    "ptrs": 1,
+    "jp": "$ <84><E5>$",
+    "it": "$ <84><E5>$"
+  }
+]
