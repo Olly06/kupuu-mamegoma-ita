@@ -384,16 +384,22 @@ def patch_room_cat(raw: bytes) -> bytes:
     )
 
     # 3. bg_1 (Top screen Home HUD labels: がつ, しゅう, なかよし, ごきげん, おなか on BOTH cards!)
+    # Use _patch_nscr_pattern so pink gingham bar and yellow polka-dot cards stay 100% seamless!
     nscr, ncgr, nclr = subs[1], subs[2], subs[3]
-    pink_bar = (255, 140, 175, 255)
-    cream_bg = (255, 245, 190, 255)
     brown_txt = (195, 85, 55, 255)
-    _patch_nscr_region(nscr, ncgr, nclr, (44, 192, 75, 207), pink_bar, "M.", fill=white, outline=brown_txt)
-    _patch_nscr_region(nscr, ncgr, nclr, (92, 192, 123, 207), pink_bar, "S.", fill=white, outline=brown_txt)
+    pink_gingham = (200, 192, 215, 207)   # clean 16x16 pink gingham on top bar
+    yellow_polka = (16, 296, 31, 311)     # clean 16x16 yellow polka dots inside card
+    bg1_edits = [
+        ((44, 192, 75, 209), pink_gingham, "Mese",  white, brown_txt, 1),
+        ((92, 192, 123, 209), pink_gingham, "Sett.", white, brown_txt, 1),
+    ]
     for dx in (0, 120):
-        _patch_nscr_region(nscr, ncgr, nclr, (16 + dx, 282, 63 + dx, 294), cream_bg, "Amicizia", fill=brown_txt, outline=white)
-        _patch_nscr_region(nscr, ncgr, nclr, (16 + dx, 314, 63 + dx, 326), cream_bg, "Umore", fill=brown_txt, outline=white)
-        _patch_nscr_region(nscr, ncgr, nclr, (16 + dx, 346, 63 + dx, 358), cream_bg, "Fame", fill=brown_txt, outline=white)
+        bg1_edits.extend([
+            ((16 + dx, 280, 63 + dx, 294), yellow_polka, "Amicizia", brown_txt, white, 1),
+            ((16 + dx, 312, 63 + dx, 326), yellow_polka, "Umore",    brown_txt, white, 1),
+            ((16 + dx, 344, 63 + dx, 358), yellow_polka, "Fame",     brown_txt, white, 1),
+        ])
+    _patch_nscr_pattern(nscr, ncgr, nclr, bg1_edits)
 
     return pack_cat(subs)
 
@@ -702,6 +708,59 @@ def patch_option_cat(raw: bytes) -> bytes:
     return pack_cat(subs)
 
 
+def patch_album_cat(raw: bytes) -> bytes:
+    """Patch album.cat (Album): seamless backgrounds + native glossy buttons."""
+    subs = unpack_cat(raw)
+    white = (255, 255, 255, 255)
+    blue_txt = (45, 130, 225, 255)
+    red_txt = (210, 55, 55, 255)
+    pink_txt = (230, 60, 145, 255)
+    grey_txt = (120, 150, 170, 255)
+    orange_txt = (230, 115, 20, 255)
+    sky_txt = (50, 155, 240, 255)
+    yellow_txt = (255, 235, 40, 255)
+
+    # 1. spr_9: ALL glossy pill buttons with native row gradient
+    ncer, ncgr, nclr = subs[9], subs[10], subs[11]
+    _replace_cell_label(ncer, ncgr, nclr, [0],      (7, 5, 48, 18), white, "Indietro",   white, blue_txt, gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [1],      (7, 5, 48, 18), white, "Elimina",    white, red_txt,  gradient_x=6)
+    _replace_cell_label(ncer, ncgr, nclr, [2, 3],   (8, 6, 89, 19), white, "Invia foto", white, pink_txt, gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [4],      (8, 6, 89, 19), white, "Invia foto", white, grey_txt, gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [21],     (8, 6, 50, 19), white, "Sì",         white, pink_txt, gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [22],     (8, 6, 50, 19), white, "No",         white, blue_txt, gradient_x=7)
+    _replace_cell_label(ncer, ncgr, nclr, [23],     (7, 5, 48, 18), white, "Elimina",    white, grey_txt, gradient_x=6)
+
+    # 2. bg_0 (256x768): clouds + photo contest banner
+    white_cloud = (20, 286, 35, 297)  # clean pure white inside cloud
+    pink_banner = (242, 578, 249, 585)  # clean pure light-pink on contest banner
+    blue_frame  = (66, 652, 71, 657)  # clean pure sky-blue inside theme frame
+    _patch_nscr_pattern(
+        subs[0], subs[1], subs[2],
+        [
+            ((54, 276, 202, 304), white_cloud, "Attendi un attimo!",   sky_txt,    orange_txt, 1),
+            ((54, 468, 212, 496), white_cloud, "Nessuna foto!",        sky_txt,    orange_txt, 1),
+            ((16, 578, 240, 595), pink_banner, "AVVISO ISOLA MAMEGOMA", pink_txt,  white,      1),
+            ((34, 596, 222, 622), pink_banner, "CONCORSO FOTO",        yellow_txt, pink_txt,   2),
+            ((68, 636, 188, 654), blue_frame,  "TEMA DEL MESE",        pink_txt,   white,      1),
+        ],
+    )
+
+    # 3. bg_3 (256x896): 'アルバム' header, '/ 7ページ' bar, '写真をとりました！' sunburst
+    orange_polka = (8, 0, 23, 15)     # clean orange polka dots at top-left
+    orange_bar   = (70, 31, 85, 42)   # clean solid orange inside page bar
+    yellow_sun   = (124, 330, 131, 337) # clean bright yellow inside sunburst center
+    _patch_nscr_pattern(
+        subs[3], subs[4], subs[5],
+        [
+            ((76, 2, 180, 25),    orange_polka, "ALBUM",          white,   sky_txt,    2),
+            ((114, 30, 174, 44),  orange_bar,   "/ 7 Pag.",       white,   orange_txt, 1),
+            ((48, 342, 208, 368), yellow_sun,   "Foto scattata!", sky_txt, orange_txt, 1),
+        ],
+    )
+
+    return pack_cat(subs)
+
+
 GFX_PATCHERS = {
     "title.cat": patch_title_cat,
     "load.cat": patch_load_cat,
@@ -709,4 +768,5 @@ GFX_PATCHERS = {
     "room.cat": patch_room_cat,
     "note.cat": patch_note_cat,
     "option.cat": patch_option_cat,
+    "album.cat": patch_album_cat,
 }

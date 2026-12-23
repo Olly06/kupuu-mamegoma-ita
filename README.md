@@ -13,7 +13,7 @@ Progetto di localizzazione italiana per **Kupuu!! Mamegoma!** (Nintendo DS, `MAM
   - `font3d.cat`: vocali accentate clonate dal font 3D nativo.
   - Patch ARM32 in `arm9.bin`: spaziatura dialoghi 8px (`cols × 1,5`), targhetta speaker 8px centrata, tastiera predefinita sul tab `ABC`.
 - **Grafica UI (`.cat`):**
-  - `title.cat` (*TOCCA QUI!*), `load.cat` (menu principale/salvataggi), `misland.cat` (mappa Isola Mamegoma), `room.cat` (HUD stanza + pulsanti barra inferiore e Sì/No), `note.cat` (Diario completo, 6 pagine), `option.cat` (Opzioni e Microfono).
+  - `title.cat` (*TOCCA QUI!*), `load.cat` (menu principale/salvataggi), `misland.cat` (mappa Isola Mamegoma), `room.cat` (HUD stanza `Mese`/`Sett.` + pulsanti barra inferiore e Sì/No), `note.cat` (Diario completo, 6 pagine), `option.cat` (Opzioni e Microfono), `album.cat` (Album e Concorso Fotografico).
 
 ## Build
 
@@ -31,3 +31,4 @@ La ROM tradotta viene generata in `out/Kupuu_Mamegoma_ITA.nds`.
 
 - **`v1.0.0`** — Traduzione completa di tutti i testi, font NFTR/3D con accenti italiani, patch spaziatura box dialogo e targhetta speaker.
 - **`v2.0.0`** — Tastiera `ABC` di default, ultime 26 stringhe ARM9 e traduzione grafica UI (titolo, menu principale, stanza/home, mappa Isola Mamegoma, Diario e Opzioni).
+- **`v2.3.0`** — Schermo superiore stanza seamless (`Mese`/`Sett.`, pois/quadretti nativi), pulsanti lucidi senza overlay e schermata Album (`album.cat`) tradotta.
