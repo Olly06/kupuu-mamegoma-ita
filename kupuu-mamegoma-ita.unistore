@@ -1,0 +1,45 @@
+{
+  "storeInfo": {
+    "title": "Kupuu!! Mamegoma! ITA",
+    "author": "Olly06",
+    "description": "Traduzione italiana di Kupuu!! Mamegoma! (NDS — B53J)",
+    "url": "https://raw.githubusercontent.com/Olly06/kupuu-mamegoma-ita/main/kupuu-mamegoma-ita.unistore",
+    "file": "kupuu-mamegoma-ita.unistore",
+    "revision": 1,
+    "version": 3
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "Kupuu!! Mamegoma! (ITA)",
+        "author": "Olly06",
+        "description": "Localizzazione italiana 100% (v3.0.0): testi, font con accenti e grafica UI tradotta. Avviare con TWiLight Menu++.",
+        "category": [
+          "game"
+        ],
+        "console": [
+          "DS"
+        ],
+        "icon_index": -1,
+        "sheet_index": -1,
+        "version": "v3.0.0"
+      },
+      "ROM in /roms/nds/ (TWiLight Menu++)": [
+        {
+          "type": "downloadFile",
+          "file": "https://github.com/Olly06/kupuu-mamegoma-ita/releases/download/v3.0.0/Kupuu_Mamegoma_ITA.nds",
+          "output": "sdmc:/roms/nds/Kupuu_Mamegoma_ITA.nds",
+          "message": "Scaricamento Kupuu_Mamegoma_ITA.nds in /roms/nds/..."
+        }
+      ],
+      "ROM in cartella %NDS%": [
+        {
+          "type": "downloadFile",
+          "file": "https://github.com/Olly06/kupuu-mamegoma-ita/releases/download/v3.0.0/Kupuu_Mamegoma_ITA.nds",
+          "output": "%NDS%/Kupuu_Mamegoma_ITA.nds",
+          "message": "Scaricamento Kupuu_Mamegoma_ITA.nds in %NDS%/..."
+        }
+      ]
+    }
+  ]
+}

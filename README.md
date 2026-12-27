@@ -15,6 +15,18 @@ Progetto di localizzazione italiana per **Kupuu!! Mamegoma!** (Nintendo DS, `MAM
 - **Grafica UI (`.cat`):**
   - `title.cat` (*TOCCA QUI!*), `load.cat` (menu principale/salvataggi), `misland.cat` (mappa Isola Mamegoma), `room.cat` (HUD stanza `Mese`/`Sett.` + pulsanti barra inferiore e Sì/No), `note.cat` (Diario completo, 6 pagine), `option.cat` (Opzioni e Microfono), `album.cat` (Album e Concorso Fotografico), `item.cat` (Borsa), `songmenu.cat` / `compose.cat` / `songname.cat` / `singing.cat` (Canto e Crea brano con tasti Do–Si).
 
+## Download su Nintendo 3DS (Universal-Updater)
+
+> **Nota:** Essendo una ROM Nintendo DS (`.nds`), **FBI** non supporta l'installazione diretta via QR code. Usa **Universal-Updater** per scaricarla direttamente sulla SD del 3DS e poi avviala con **TWiLight Menu++**.
+> *(La repository deve essere pubblica affinché Universal-Updater possa accedere al file senza autenticazione GitHub.)*
+
+1. Apri **Universal-Updater** sul 3DS.
+2. Vai su **Settings (Ingranaggio) -> Select UniStore -> `+` (Add)**.
+3. Seleziona l'icona **QR Code** e inquadra il codice qui sotto (oppure inserisci l'URL di `kupuu-mamegoma-ita.unistore`).
+4. Apri lo store **Kupuu!! Mamegoma! ITA**, seleziona il gioco e scegli **ROM in `/roms/nds/` (TWiLight Menu++)**.
+
+![QR Code Universal-Updater](qr-universal-updater.png)
+
 ## Build
 
 Posiziona la ROM originale giapponese in `rom/Kupuu!! Mamegoma! (Japan).nds`, poi:
@@ -33,3 +45,4 @@ La ROM tradotta viene generata in `out/Kupuu_Mamegoma_ITA.nds`.
 - **`v2.0.0`** — Tastiera `ABC` di default, ultime 26 stringhe ARM9 e traduzione grafica UI (titolo, menu principale, stanza/home, mappa Isola Mamegoma, Diario e Opzioni).
 - **`v2.3.0`** — Schermo superiore stanza seamless (`Mese`/`Sett.`, pois/quadretti nativi), pulsanti lucidi senza overlay e schermata Album (`album.cat`) tradotta.
 - **`v2.4.0`** — Traduzione completa Borsa (`item.cat`), Canto (`songmenu.cat`), Crea brano (`compose.cat`, `songname.cat`, `singing.cat`, note Do–Si) e compattazione testi schermata Canto.
+- **`v3.0.0`** — Localizzazione italiana UI completa al 100% su tutti i 45 archivi `.cat` e distribuzione ROM via GitHub Release + UniStore per Universal-Updater.
