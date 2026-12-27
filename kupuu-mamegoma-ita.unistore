@@ -5,7 +5,9 @@
     "description": "Traduzione italiana di Kupuu!! Mamegoma! (NDS — B53J)",
     "url": "https://raw.githubusercontent.com/Olly06/kupuu-mamegoma-ita/main/kupuu-mamegoma-ita.unistore",
     "file": "kupuu-mamegoma-ita.unistore",
-    "revision": 1,
+    "sheetURL": "https://raw.githubusercontent.com/Olly06/kupuu-mamegoma-ita/main/kupuu-mamegoma-ita.t3x",
+    "sheet": "kupuu-mamegoma-ita.t3x",
+    "revision": 2,
     "version": 3
   },
   "storeContent": [
@@ -20,8 +22,8 @@
         "console": [
           "DS"
         ],
-        "icon_index": -1,
-        "sheet_index": -1,
+        "icon_index": 0,
+        "sheet_index": 0,
         "version": "v3.0.0"
       },
       "ROM in /roms/nds/ (TWiLight Menu++)": [
