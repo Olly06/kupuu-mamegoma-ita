@@ -1,35 +1,66 @@
-# Kupuu!! Mamegoma! (NDS — B53J) — Traduzione Italiana
+<div align="center">
 
-Progetto di localizzazione italiana per **Kupuu!! Mamegoma!** (Nintendo DS, `MAMEGOMADS3` / `B53J`), testato su hardware reale (3DS + TWiLight Menu++).
+# 🦭 Kupuu!! Mamegoma! — Traduzione Italiana
 
-## Cosa è tradotto
+**Localizzazione italiana completa (100%) per Nintendo DS (`MAMEGOMADS3` / `B53J`)**
 
-- **Testi (`1.239 / 1.239` stringhe + 26 stringhe in-place in `arm9.bin`):**
-  - `sasaki.db` (`translations/sasaki.json`): 40/40 stringhe guida/tutorial.
-  - `event.db` (`translations/event.json`): 406/406 dialoghi ed eventi.
-  - `arm9.bin` (`translations/arm9.json`): 793/793 stringhe UI, oggetti, cibo, minigiochi, menu + 26 stringhe in-place.
-- **Font e rendering:**
-  - `sjis12.NFTR` & `sjis10.NFTR`: alfabeto latino proporzionale + vocali accentate italiane (`àèéìòùÀÈÉÌÒÙ`).
-  - `font3d.cat`: vocali accentate clonate dal font 3D nativo.
-  - Patch ARM32 in `arm9.bin`: spaziatura dialoghi 8px (`cols × 1,5`), targhetta speaker 8px centrata, tastiera predefinita sul tab `ABC`.
-- **Grafica UI (`.cat`):**
-  - `title.cat` (*TOCCA QUI!*), `load.cat` (menu principale/salvataggi), `misland.cat` (mappa Isola Mamegoma), `room.cat` (HUD stanza `Mese`/`Sett.` + pulsanti barra inferiore e Sì/No), `note.cat` (Diario completo, 6 pagine), `option.cat` (Opzioni e Microfono), `album.cat` (Album e Concorso Fotografico), `item.cat` (Borsa), `songmenu.cat` / `compose.cat` / `songname.cat` / `singing.cat` (Canto e Crea brano con tasti Do–Si).
+[![Release](https://img.shields.io/github/v/release/Olly06/kupuu-mamegoma-ita?style=for-the-badge&color=4ea8de)](https://github.com/Olly06/kupuu-mamegoma-ita/releases/latest)
+![Platform](https://img.shields.io/badge/Platform-Nintendo%20DS%20%2F%203DS-e63946?style=for-the-badge)
+![Localization](https://img.shields.io/badge/Italiano-100%25-2a9d8f?style=for-the-badge)
+![Tested](https://img.shields.io/badge/Hardware-3DS%20%2B%20TWiLight%20Menu%2B%2B-6c757d?style=for-the-badge)
 
-## Download su Nintendo 3DS (Universal-Updater)
+</div>
 
-> **Nota:** Essendo una ROM Nintendo DS (`.nds`), **FBI** non supporta l'installazione diretta via QR code. Usa **Universal-Updater** per scaricarla direttamente sulla SD del 3DS e poi avviala con **TWiLight Menu++**.
-> *(La repository deve essere pubblica affinché Universal-Updater possa accedere al file senza autenticazione GitHub.)*
+---
 
-1. Apri **Universal-Updater** sul 3DS.
-2. Vai su **Settings (Ingranaggio) -> Select UniStore -> `+` (Add)**.
-3. Seleziona l'icona **QR Code** e inquadra il codice qui sotto (oppure inserisci l'URL di `kupuu-mamegoma-ita.unistore`).
+## 📥 Download e Installazione
+
+### Nintendo 3DS — Universal-Updater (Consigliato)
+
+<div align="center">
+  <img src="qr-universal-updater.png" alt="QR Code Universal-Updater" width="220" />
+  <br />
+  <sub>Scansiona con <b>Universal-Updater</b> per scaricare la ROM direttamente sulla scheda SD del 3DS</sub>
+</div>
+
+<br />
+
+1. Apri **Universal-Updater** sul tuo Nintendo 3DS.
+2. Vai su **Settings (Ingranaggio)** → **Select UniStore** → **`+` (Add)**.
+3. Tocca l'icona **QR Code** e inquadra il codice qui sopra *(in alternativa inserisci l'URL di [`kupuu-mamegoma-ita.unistore`](https://raw.githubusercontent.com/Olly06/kupuu-mamegoma-ita/main/kupuu-mamegoma-ita.unistore))*.
 4. Apri lo store **Kupuu!! Mamegoma! ITA**, seleziona il gioco e scegli **ROM in `/roms/nds/` (TWiLight Menu++)**.
+5. Avvia il gioco da **TWiLight Menu++**.
 
-![QR Code Universal-Updater](qr-universal-updater.png)
+> [!NOTE]
+> Trattandosi di una ROM Nintendo DS (`.nds`), **FBI** non supporta l'installazione diretta via QR code. **Universal-Updater** scarica il file direttamente nella cartella corretta sulla SD senza dover estrarre la microSD.
 
-## Build
+### Download Diretto (SD manuale / Emulatori)
 
-Posiziona la ROM originale giapponese in `rom/Kupuu!! Mamegoma! (Japan).nds`, poi:
+Scarica la ROM già patchata dalla pagina delle release:
+
+➡️ **[Scarica `Kupuu_Mamegoma_ITA.nds` (v3.0.0)](https://github.com/Olly06/kupuu-mamegoma-ita/releases/download/v3.0.0/Kupuu_Mamegoma_ITA.nds)**
+
+---
+
+## ✨ Cosa è tradotto
+
+| Area | Copertura | Dettagli |
+| :--- | :---: | :--- |
+| **Guida & Tutorial** (`sasaki.db`) | `40 / 40` | `translations/sasaki.json` |
+| **Dialoghi & Eventi** (`event.db`) | `406 / 406` | `translations/event.json` |
+| **UI, Oggetti, Cibo & Minigiochi** (`arm9.bin`) | `793 / 793` + 26 in-place | `translations/arm9.json` |
+| **Grafica UI** (`.cat`) | `45 / 45` archivi | Titolo, menu salvataggi, mappa Isola Mamegoma, HUD stanza, Diario, Opzioni/Microfono, Album & Concorso, Borsa, Canto & Crea brano (note Do–Si) |
+| **Font & Rendering** | Completo | `sjis12.NFTR` & `sjis10.NFTR` proporzionali + accenti italiani (`àèéìòùÀÈÉÌÒÙ`), `font3d.cat` con vocali accentate |
+| **Patch ARM32** (`arm9.bin`) | Attive | Spaziatura dialoghi 8px (`cols × 1,5`), targhetta speaker 8px centrata, tastiera predefinita sul tab `ABC` |
+
+---
+
+## 🛠️ Build da sorgente
+
+Se vuoi compilare la ROM localmente a partire dalla ROM giapponese originale:
+
+1. Posiziona la ROM originale in `rom/Kupuu!! Mamegoma! (Japan).nds`.
+2. Crea l'ambiente Python ed esegui la build:
 
 ```bash
 python3 -m venv .venv
@@ -37,12 +68,15 @@ python3 -m venv .venv
 PYTHONPATH=. .venv/bin/python -m tools.build
 ```
 
-La ROM tradotta viene generata in `out/Kupuu_Mamegoma_ITA.nds`.
+La ROM tradotta verrà generata in `out/Kupuu_Mamegoma_ITA.nds`.
 
-## Versioni
+---
 
-- **`v1.0.0`** — Traduzione completa di tutti i testi, font NFTR/3D con accenti italiani, patch spaziatura box dialogo e targhetta speaker.
-- **`v2.0.0`** — Tastiera `ABC` di default, ultime 26 stringhe ARM9 e traduzione grafica UI (titolo, menu principale, stanza/home, mappa Isola Mamegoma, Diario e Opzioni).
-- **`v2.3.0`** — Schermo superiore stanza seamless (`Mese`/`Sett.`, pois/quadretti nativi), pulsanti lucidi senza overlay e schermata Album (`album.cat`) tradotta.
+## 📋 Versioni
+
+- **`v3.0.0`** — Localizzazione italiana UI completa al 100% su tutti i 45 archivi `.cat`, distribuzione ROM via GitHub Release e supporto UniStore/QR code per Universal-Updater.
 - **`v2.4.0`** — Traduzione completa Borsa (`item.cat`), Canto (`songmenu.cat`), Crea brano (`compose.cat`, `songname.cat`, `singing.cat`, note Do–Si) e compattazione testi schermata Canto.
-- **`v3.0.0`** — Localizzazione italiana UI completa al 100% su tutti i 45 archivi `.cat` e distribuzione ROM via GitHub Release + UniStore per Universal-Updater.
+- **`v2.3.1`** — Fix 3 righe invio foto concorso e allineamento `/ 7 Pag.` in Album.
+- **`v2.3.0`** — Schermo superiore stanza seamless (`Mese`/`Sett.`, pois/quadretti nativi), pulsanti lucidi senza overlay e schermata Album (`album.cat`) tradotta.
+- **`v2.0.0`** — Tastiera `ABC` di default, ultime 26 stringhe ARM9 e traduzione grafica UI (titolo, menu principale, stanza/home, mappa Isola Mamegoma, Diario e Opzioni).
+- **`v1.0.0`** — Traduzione completa di tutti i testi, font NFTR/3D con accenti italiani, patch spaziatura box dialogo e targhetta speaker.
